@@ -1,0 +1,1093 @@
+date,region,service,sessions,rebuffer_ratio_pct,avg_bitrate_mbps,video_start_failures_pct,source
+2026-06-15,London,SkyGo/NOW VOD,378514,0.294,7.9,0.492,kamara_synthetic
+2026-06-15,North West,SkyGo/NOW VOD,384748,0.274,6.75,0.375,kamara_synthetic
+2026-06-15,Midlands,SkyGo/NOW VOD,735950,0.298,6.69,0.436,kamara_synthetic
+2026-06-15,Scotland,SkyGo/NOW VOD,458281,0.299,7.39,0.306,kamara_synthetic
+2026-06-15,South West,SkyGo/NOW VOD,633347,0.227,6.86,0.557,kamara_synthetic
+2026-06-15,Yorkshire,SkyGo/NOW VOD,303659,0.286,8.15,0.325,kamara_synthetic
+2026-06-16,London,SkyGo/NOW VOD,778066,0.342,7.05,0.396,kamara_synthetic
+2026-06-16,North West,SkyGo/NOW VOD,807988,0.286,7.03,0.42,kamara_synthetic
+2026-06-16,Midlands,SkyGo/NOW VOD,192021,0.28,7.42,0.574,kamara_synthetic
+2026-06-16,Scotland,SkyGo/NOW VOD,750810,0.227,7.57,0.493,kamara_synthetic
+2026-06-16,South West,SkyGo/NOW VOD,830519,0.26,8.08,0.566,kamara_synthetic
+2026-06-16,Yorkshire,SkyGo/NOW VOD,748307,0.261,6.75,0.346,kamara_synthetic
+2026-06-17,London,SkyGo/NOW VOD,757750,0.27,7.79,0.364,kamara_synthetic
+2026-06-17,North West,SkyGo/NOW VOD,359585,0.258,7.14,0.49,kamara_synthetic
+2026-06-17,Midlands,SkyGo/NOW VOD,742257,0.348,8.12,0.418,kamara_synthetic
+2026-06-17,Scotland,SkyGo/NOW VOD,529880,0.243,7.68,0.519,kamara_synthetic
+2026-06-17,South West,SkyGo/NOW VOD,210009,0.247,7.99,0.377,kamara_synthetic
+2026-06-17,Yorkshire,SkyGo/NOW VOD,453922,0.334,7.76,0.427,kamara_synthetic
+2026-06-18,London,SkyGo/NOW VOD,740463,0.276,7.37,0.531,kamara_synthetic
+2026-06-18,North West,SkyGo/NOW VOD,713422,0.328,6.76,0.477,kamara_synthetic
+2026-06-18,Midlands,SkyGo/NOW VOD,190477,0.274,6.51,0.483,kamara_synthetic
+2026-06-18,Scotland,SkyGo/NOW VOD,568475,0.32,6.99,0.582,kamara_synthetic
+2026-06-18,South West,SkyGo/NOW VOD,542130,0.318,7.74,0.384,kamara_synthetic
+2026-06-18,Yorkshire,SkyGo/NOW VOD,879057,0.252,6.9,0.33,kamara_synthetic
+2026-06-19,London,SkyGo/NOW VOD,707342,0.273,7.77,0.574,kamara_synthetic
+2026-06-19,North West,SkyGo/NOW VOD,318673,0.225,7.5,0.531,kamara_synthetic
+2026-06-19,Midlands,SkyGo/NOW VOD,272222,0.252,6.65,0.414,kamara_synthetic
+2026-06-19,Scotland,SkyGo/NOW VOD,681846,0.276,7.36,0.438,kamara_synthetic
+2026-06-19,South West,SkyGo/NOW VOD,736118,0.235,8.15,0.574,kamara_synthetic
+2026-06-19,Yorkshire,SkyGo/NOW VOD,478623,0.251,6.92,0.574,kamara_synthetic
+2026-06-20,London,SkyGo/NOW VOD,255601,0.256,8.02,0.526,kamara_synthetic
+2026-06-20,North West,SkyGo/NOW VOD,714752,0.253,6.88,0.59,kamara_synthetic
+2026-06-20,Midlands,SkyGo/NOW VOD,804107,0.234,7.25,0.308,kamara_synthetic
+2026-06-20,Scotland,SkyGo/NOW VOD,839516,0.243,6.71,0.523,kamara_synthetic
+2026-06-20,South West,SkyGo/NOW VOD,825084,0.298,7.91,0.461,kamara_synthetic
+2026-06-20,Yorkshire,SkyGo/NOW VOD,182508,0.329,6.72,0.493,kamara_synthetic
+2026-06-21,London,SkyGo/NOW VOD,442850,0.257,7.01,0.478,kamara_synthetic
+2026-06-21,North West,SkyGo/NOW VOD,642767,0.228,6.53,0.301,kamara_synthetic
+2026-06-21,Midlands,SkyGo/NOW VOD,740632,0.348,7.84,0.461,kamara_synthetic
+2026-06-21,Scotland,SkyGo/NOW VOD,551676,0.257,7.71,0.434,kamara_synthetic
+2026-06-21,South West,SkyGo/NOW VOD,525743,0.272,7.29,0.476,kamara_synthetic
+2026-06-21,Yorkshire,SkyGo/NOW VOD,668403,0.316,6.91,0.327,kamara_synthetic
+2026-06-22,London,SkyGo/NOW VOD,824607,0.316,6.81,0.389,kamara_synthetic
+2026-06-22,North West,SkyGo/NOW VOD,766117,0.251,6.65,0.324,kamara_synthetic
+2026-06-22,Midlands,SkyGo/NOW VOD,701179,0.3,7.99,0.463,kamara_synthetic
+2026-06-22,Scotland,SkyGo/NOW VOD,451681,0.337,7.8,0.357,kamara_synthetic
+2026-06-22,South West,SkyGo/NOW VOD,543546,0.259,6.68,0.464,kamara_synthetic
+2026-06-22,Yorkshire,SkyGo/NOW VOD,401502,0.349,7.67,0.412,kamara_synthetic
+2026-06-23,London,SkyGo/NOW VOD,349271,0.338,6.79,0.373,kamara_synthetic
+2026-06-23,North West,SkyGo/NOW VOD,771405,0.324,7.02,0.45,kamara_synthetic
+2026-06-23,Midlands,SkyGo/NOW VOD,570272,0.23,6.74,0.526,kamara_synthetic
+2026-06-23,Scotland,SkyGo/NOW VOD,883132,0.253,8.09,0.443,kamara_synthetic
+2026-06-23,South West,SkyGo/NOW VOD,349267,0.249,6.57,0.345,kamara_synthetic
+2026-06-23,Yorkshire,SkyGo/NOW VOD,670119,0.332,6.69,0.46,kamara_synthetic
+2026-06-24,London,SkyGo/NOW VOD,640448,0.222,7.84,0.423,kamara_synthetic
+2026-06-24,North West,SkyGo/NOW VOD,740941,0.244,7.7,0.333,kamara_synthetic
+2026-06-24,Midlands,SkyGo/NOW VOD,188396,0.255,7.83,0.564,kamara_synthetic
+2026-06-24,Scotland,SkyGo/NOW VOD,610104,0.281,7.2,0.59,kamara_synthetic
+2026-06-24,South West,SkyGo/NOW VOD,720604,0.338,7.65,0.496,kamara_synthetic
+2026-06-24,Yorkshire,SkyGo/NOW VOD,605301,0.244,6.9,0.324,kamara_synthetic
+2026-06-25,London,SkyGo/NOW VOD,609608,0.275,7.93,0.462,kamara_synthetic
+2026-06-25,North West,SkyGo/NOW VOD,337916,0.35,6.86,0.572,kamara_synthetic
+2026-06-25,Midlands,SkyGo/NOW VOD,274898,0.302,6.91,0.45,kamara_synthetic
+2026-06-25,Scotland,SkyGo/NOW VOD,444246,0.251,7.78,0.577,kamara_synthetic
+2026-06-25,South West,SkyGo/NOW VOD,803765,0.25,6.79,0.42,kamara_synthetic
+2026-06-25,Yorkshire,SkyGo/NOW VOD,711274,0.243,7.62,0.599,kamara_synthetic
+2026-06-26,London,SkyGo/NOW VOD,865307,0.249,7.56,0.591,kamara_synthetic
+2026-06-26,North West,SkyGo/NOW VOD,822590,0.327,6.9,0.383,kamara_synthetic
+2026-06-26,Midlands,SkyGo/NOW VOD,795770,0.337,7.46,0.599,kamara_synthetic
+2026-06-26,Scotland,SkyGo/NOW VOD,689091,0.249,7.43,0.335,kamara_synthetic
+2026-06-26,South West,SkyGo/NOW VOD,526321,0.256,6.92,0.539,kamara_synthetic
+2026-06-26,Yorkshire,SkyGo/NOW VOD,774230,0.238,7.19,0.508,kamara_synthetic
+2026-06-27,London,SkyGo/NOW VOD,582026,0.238,7.84,0.399,kamara_synthetic
+2026-06-27,North West,SkyGo/NOW VOD,345416,0.295,7.33,0.516,kamara_synthetic
+2026-06-27,Midlands,SkyGo/NOW VOD,282230,0.333,7.9,0.417,kamara_synthetic
+2026-06-27,Scotland,SkyGo/NOW VOD,868116,0.318,6.95,0.523,kamara_synthetic
+2026-06-27,South West,SkyGo/NOW VOD,665351,0.229,6.74,0.383,kamara_synthetic
+2026-06-27,Yorkshire,SkyGo/NOW VOD,304988,0.279,7.1,0.479,kamara_synthetic
+2026-06-28,London,SkyGo/NOW VOD,704706,0.278,7.96,0.326,kamara_synthetic
+2026-06-28,North West,SkyGo/NOW VOD,592718,0.221,7.24,0.491,kamara_synthetic
+2026-06-28,Midlands,SkyGo/NOW VOD,758995,0.326,7.68,0.337,kamara_synthetic
+2026-06-28,Scotland,SkyGo/NOW VOD,454588,0.302,7.33,0.467,kamara_synthetic
+2026-06-28,South West,SkyGo/NOW VOD,458936,0.233,7.16,0.414,kamara_synthetic
+2026-06-28,Yorkshire,SkyGo/NOW VOD,398100,0.295,6.56,0.379,kamara_synthetic
+2026-06-29,London,SkyGo/NOW VOD,319977,0.274,7.48,0.396,kamara_synthetic
+2026-06-29,North West,SkyGo/NOW VOD,394290,0.291,6.64,0.367,kamara_synthetic
+2026-06-29,Midlands,SkyGo/NOW VOD,247379,0.257,7.59,0.499,kamara_synthetic
+2026-06-29,Scotland,SkyGo/NOW VOD,196444,0.33,7.96,0.365,kamara_synthetic
+2026-06-29,South West,SkyGo/NOW VOD,517831,0.239,7.01,0.573,kamara_synthetic
+2026-06-29,Yorkshire,SkyGo/NOW VOD,471081,0.295,6.51,0.572,kamara_synthetic
+2026-06-30,London,SkyGo/NOW VOD,767489,0.304,8.06,0.452,kamara_synthetic
+2026-06-30,North West,SkyGo/NOW VOD,581795,0.26,7.38,0.525,kamara_synthetic
+2026-06-30,Midlands,SkyGo/NOW VOD,372973,0.328,7.71,0.373,kamara_synthetic
+2026-06-30,Scotland,SkyGo/NOW VOD,779200,0.315,7.9,0.31,kamara_synthetic
+2026-06-30,South West,SkyGo/NOW VOD,191895,0.264,7.57,0.488,kamara_synthetic
+2026-06-30,Yorkshire,SkyGo/NOW VOD,262469,0.241,6.84,0.477,kamara_synthetic
+2026-07-01,London,SkyGo/NOW VOD,344258,0.294,8.08,0.389,kamara_synthetic
+2026-07-01,North West,SkyGo/NOW VOD,785727,0.318,7.57,0.445,kamara_synthetic
+2026-07-01,Midlands,SkyGo/NOW VOD,695837,0.226,6.9,0.526,kamara_synthetic
+2026-07-01,Scotland,SkyGo/NOW VOD,310346,0.327,6.86,0.391,kamara_synthetic
+2026-07-01,South West,SkyGo/NOW VOD,310186,0.232,7.75,0.312,kamara_synthetic
+2026-07-01,Yorkshire,SkyGo/NOW VOD,733168,0.244,6.86,0.512,kamara_synthetic
+2026-07-02,London,SkyGo/NOW VOD,864613,0.265,7.01,0.455,kamara_synthetic
+2026-07-02,North West,SkyGo/NOW VOD,541842,0.305,7.95,0.57,kamara_synthetic
+2026-07-02,Midlands,SkyGo/NOW VOD,566659,0.28,6.51,0.589,kamara_synthetic
+2026-07-02,Scotland,SkyGo/NOW VOD,444810,0.327,6.53,0.336,kamara_synthetic
+2026-07-02,South West,SkyGo/NOW VOD,497110,0.289,6.73,0.591,kamara_synthetic
+2026-07-02,Yorkshire,SkyGo/NOW VOD,248721,0.254,7.92,0.54,kamara_synthetic
+2026-07-03,London,SkyGo/NOW VOD,494351,0.318,7.84,0.421,kamara_synthetic
+2026-07-03,North West,SkyGo/NOW VOD,540145,0.233,7.77,0.456,kamara_synthetic
+2026-07-03,Midlands,SkyGo/NOW VOD,868001,0.273,7.15,0.579,kamara_synthetic
+2026-07-03,Scotland,SkyGo/NOW VOD,429001,0.343,7.32,0.453,kamara_synthetic
+2026-07-03,South West,SkyGo/NOW VOD,607420,0.23,7.24,0.442,kamara_synthetic
+2026-07-03,Yorkshire,SkyGo/NOW VOD,400668,0.333,7.95,0.431,kamara_synthetic
+2026-07-04,London,SkyGo/NOW VOD,744860,0.309,7.81,0.548,kamara_synthetic
+2026-07-04,North West,SkyGo/NOW VOD,693934,0.303,6.98,0.549,kamara_synthetic
+2026-07-04,Midlands,SkyGo/NOW VOD,619823,0.241,8.09,0.523,kamara_synthetic
+2026-07-04,Scotland,SkyGo/NOW VOD,210935,0.328,7.75,0.367,kamara_synthetic
+2026-07-04,South West,SkyGo/NOW VOD,899160,0.327,6.81,0.395,kamara_synthetic
+2026-07-04,Yorkshire,SkyGo/NOW VOD,256951,0.321,6.79,0.453,kamara_synthetic
+2026-07-05,London,SkyGo/NOW VOD,637371,0.234,7.22,0.324,kamara_synthetic
+2026-07-05,North West,SkyGo/NOW VOD,190903,0.285,7.95,0.44,kamara_synthetic
+2026-07-05,Midlands,SkyGo/NOW VOD,530940,0.3,7.26,0.496,kamara_synthetic
+2026-07-05,Scotland,SkyGo/NOW VOD,689960,0.251,8.14,0.522,kamara_synthetic
+2026-07-05,South West,SkyGo/NOW VOD,243260,0.264,6.54,0.594,kamara_synthetic
+2026-07-05,Yorkshire,SkyGo/NOW VOD,626867,0.323,7.48,0.431,kamara_synthetic
+2026-07-06,London,SkyGo/NOW VOD,555038,0.231,7.72,0.34,kamara_synthetic
+2026-07-06,North West,SkyGo/NOW VOD,383664,0.297,7.77,0.421,kamara_synthetic
+2026-07-06,Midlands,SkyGo/NOW VOD,629451,0.311,7.88,0.547,kamara_synthetic
+2026-07-06,Scotland,SkyGo/NOW VOD,228436,0.297,7.55,0.308,kamara_synthetic
+2026-07-06,South West,SkyGo/NOW VOD,280026,0.251,7.49,0.516,kamara_synthetic
+2026-07-06,Yorkshire,SkyGo/NOW VOD,859792,0.322,6.92,0.531,kamara_synthetic
+2026-07-07,London,SkyGo/NOW VOD,281758,0.292,7.99,0.387,kamara_synthetic
+2026-07-07,North West,SkyGo/NOW VOD,767118,0.265,6.97,0.515,kamara_synthetic
+2026-07-07,Midlands,SkyGo/NOW VOD,637257,0.313,7.01,0.303,kamara_synthetic
+2026-07-07,Scotland,SkyGo/NOW VOD,859691,0.325,7.43,0.36,kamara_synthetic
+2026-07-07,South West,SkyGo/NOW VOD,723718,0.279,8.06,0.447,kamara_synthetic
+2026-07-07,Yorkshire,SkyGo/NOW VOD,876008,0.298,7.17,0.322,kamara_synthetic
+2026-07-08,London,SkyGo/NOW VOD,413530,0.31,7.37,0.423,kamara_synthetic
+2026-07-08,North West,SkyGo/NOW VOD,542778,0.274,6.92,0.39,kamara_synthetic
+2026-07-08,Midlands,SkyGo/NOW VOD,521611,0.337,7.82,0.475,kamara_synthetic
+2026-07-08,Scotland,SkyGo/NOW VOD,843181,0.293,6.6,0.361,kamara_synthetic
+2026-07-08,South West,SkyGo/NOW VOD,870035,0.224,7.33,0.411,kamara_synthetic
+2026-07-08,Yorkshire,SkyGo/NOW VOD,228941,0.286,8.13,0.355,kamara_synthetic
+2026-07-09,London,SkyGo/NOW VOD,545109,0.255,6.69,0.422,kamara_synthetic
+2026-07-09,North West,SkyGo/NOW VOD,659802,0.326,6.7,0.313,kamara_synthetic
+2026-07-09,Midlands,SkyGo/NOW VOD,248946,0.241,6.83,0.438,kamara_synthetic
+2026-07-09,Scotland,SkyGo/NOW VOD,413939,0.312,7.24,0.442,kamara_synthetic
+2026-07-09,South West,SkyGo/NOW VOD,587255,0.345,7.97,0.562,kamara_synthetic
+2026-07-09,Yorkshire,SkyGo/NOW VOD,390194,0.268,6.56,0.556,kamara_synthetic
+2026-07-10,London,SkyGo/NOW VOD,308972,0.3,7.79,0.5,kamara_synthetic
+2026-07-10,North West,SkyGo/NOW VOD,801163,0.245,7.31,0.395,kamara_synthetic
+2026-07-10,Midlands,SkyGo/NOW VOD,735749,0.306,6.59,0.354,kamara_synthetic
+2026-07-10,Scotland,SkyGo/NOW VOD,814605,0.33,6.85,0.474,kamara_synthetic
+2026-07-10,South West,SkyGo/NOW VOD,880191,0.336,7.33,0.396,kamara_synthetic
+2026-07-10,Yorkshire,SkyGo/NOW VOD,315300,0.246,8.12,0.509,kamara_synthetic
+2026-07-11,London,SkyGo/NOW VOD,476976,0.287,7.89,0.408,kamara_synthetic
+2026-07-11,North West,SkyGo/NOW VOD,589790,0.257,8.04,0.323,kamara_synthetic
+2026-07-11,Midlands,SkyGo/NOW VOD,618339,0.317,6.89,0.325,kamara_synthetic
+2026-07-11,Scotland,SkyGo/NOW VOD,887134,0.33,6.65,0.556,kamara_synthetic
+2026-07-11,South West,SkyGo/NOW VOD,214225,0.223,6.6,0.331,kamara_synthetic
+2026-07-11,Yorkshire,SkyGo/NOW VOD,259217,0.235,7.91,0.504,kamara_synthetic
+2026-07-12,London,SkyGo/NOW VOD,735803,0.262,7.36,0.342,kamara_synthetic
+2026-07-12,North West,SkyGo/NOW VOD,234385,0.328,6.54,0.421,kamara_synthetic
+2026-07-12,Midlands,SkyGo/NOW VOD,581713,0.254,7.9,0.339,kamara_synthetic
+2026-07-12,Scotland,SkyGo/NOW VOD,506430,0.261,7.51,0.312,kamara_synthetic
+2026-07-12,South West,SkyGo/NOW VOD,798662,0.297,7.77,0.374,kamara_synthetic
+2026-07-12,Yorkshire,SkyGo/NOW VOD,308450,0.342,6.57,0.546,kamara_synthetic
+2026-07-13,London,SkyGo/NOW VOD,386002,0.335,7.79,0.373,kamara_synthetic
+2026-07-13,North West,SkyGo/NOW VOD,814275,0.268,7.0,0.372,kamara_synthetic
+2026-07-13,Midlands,SkyGo/NOW VOD,847201,0.293,6.57,0.437,kamara_synthetic
+2026-07-13,Scotland,SkyGo/NOW VOD,180394,0.248,6.86,0.333,kamara_synthetic
+2026-07-13,South West,SkyGo/NOW VOD,842111,0.267,7.6,0.33,kamara_synthetic
+2026-07-13,Yorkshire,SkyGo/NOW VOD,893469,0.311,7.76,0.396,kamara_synthetic
+2026-07-14,London,SkyGo/NOW VOD,475015,0.238,6.58,0.452,kamara_synthetic
+2026-07-14,North West,SkyGo/NOW VOD,476412,0.276,6.88,0.419,kamara_synthetic
+2026-07-14,Midlands,SkyGo/NOW VOD,809379,0.271,6.71,0.566,kamara_synthetic
+2026-07-14,Scotland,SkyGo/NOW VOD,424312,0.296,6.72,0.421,kamara_synthetic
+2026-07-14,South West,SkyGo/NOW VOD,527094,0.295,7.46,0.42,kamara_synthetic
+2026-07-14,Yorkshire,SkyGo/NOW VOD,822748,0.255,7.38,0.526,kamara_synthetic
+2026-07-15,London,SkyGo/NOW VOD,640017,0.296,7.46,0.425,kamara_synthetic
+2026-07-15,North West,SkyGo/NOW VOD,271921,0.235,7.12,0.477,kamara_synthetic
+2026-07-15,Midlands,SkyGo/NOW VOD,412611,0.342,8.01,0.398,kamara_synthetic
+2026-07-15,Scotland,SkyGo/NOW VOD,656632,0.258,7.74,0.361,kamara_synthetic
+2026-07-15,South West,SkyGo/NOW VOD,576703,0.337,6.83,0.574,kamara_synthetic
+2026-07-15,Yorkshire,SkyGo/NOW VOD,577037,0.258,7.17,0.524,kamara_synthetic
+2026-07-16,London,SkyGo/NOW VOD,259949,0.297,7.96,0.584,kamara_synthetic
+2026-07-16,North West,SkyGo/NOW VOD,835528,0.332,7.25,0.447,kamara_synthetic
+2026-07-16,Midlands,SkyGo/NOW VOD,857977,0.32,6.93,0.527,kamara_synthetic
+2026-07-16,Scotland,SkyGo/NOW VOD,793527,0.249,6.52,0.331,kamara_synthetic
+2026-07-16,South West,SkyGo/NOW VOD,280449,0.27,7.28,0.551,kamara_synthetic
+2026-07-16,Yorkshire,SkyGo/NOW VOD,515681,0.251,7.06,0.595,kamara_synthetic
+2026-07-17,London,SkyGo/NOW VOD,578394,0.224,8.0,0.596,kamara_synthetic
+2026-07-17,North West,SkyGo/NOW VOD,400019,0.318,7.22,0.383,kamara_synthetic
+2026-07-17,Midlands,SkyGo/NOW VOD,730888,0.284,7.62,0.329,kamara_synthetic
+2026-07-17,Scotland,SkyGo/NOW VOD,464493,0.242,6.88,0.31,kamara_synthetic
+2026-07-17,South West,SkyGo/NOW VOD,479633,0.286,7.99,0.302,kamara_synthetic
+2026-07-17,Yorkshire,SkyGo/NOW VOD,224116,0.282,7.44,0.357,kamara_synthetic
+2026-07-18,London,SkyGo/NOW VOD,631410,0.319,7.59,0.409,kamara_synthetic
+2026-07-18,North West,SkyGo/NOW VOD,300990,0.336,7.73,0.549,kamara_synthetic
+2026-07-18,Midlands,SkyGo/NOW VOD,491310,0.329,6.98,0.311,kamara_synthetic
+2026-07-18,Scotland,SkyGo/NOW VOD,878469,0.265,7.22,0.456,kamara_synthetic
+2026-07-18,South West,SkyGo/NOW VOD,576007,0.286,7.07,0.32,kamara_synthetic
+2026-07-18,Yorkshire,SkyGo/NOW VOD,370964,0.233,7.43,0.437,kamara_synthetic
+2026-07-19,London,SkyGo/NOW VOD,498881,0.321,7.64,0.569,kamara_synthetic
+2026-07-19,North West,SkyGo/NOW VOD,765260,0.285,7.72,0.314,kamara_synthetic
+2026-07-19,Midlands,SkyGo/NOW VOD,750561,0.276,7.12,0.427,kamara_synthetic
+2026-07-19,Scotland,SkyGo/NOW VOD,386446,0.243,7.26,0.304,kamara_synthetic
+2026-07-19,South West,SkyGo/NOW VOD,674834,0.291,7.61,0.474,kamara_synthetic
+2026-07-19,Yorkshire,SkyGo/NOW VOD,291594,0.315,7.96,0.477,kamara_synthetic
+2026-07-20,London,SkyGo/NOW VOD,350650,0.271,7.97,0.537,kamara_synthetic
+2026-07-20,North West,SkyGo/NOW VOD,708666,0.265,7.58,0.339,kamara_synthetic
+2026-07-20,Midlands,SkyGo/NOW VOD,698651,0.337,7.26,0.358,kamara_synthetic
+2026-07-20,Scotland,SkyGo/NOW VOD,423992,0.3,7.55,0.332,kamara_synthetic
+2026-07-20,South West,SkyGo/NOW VOD,317058,0.242,7.67,0.462,kamara_synthetic
+2026-07-20,Yorkshire,SkyGo/NOW VOD,413175,0.233,8.04,0.56,kamara_synthetic
+2026-07-21,London,SkyGo/NOW VOD,684046,0.245,7.91,0.478,kamara_synthetic
+2026-07-21,North West,SkyGo/NOW VOD,467285,0.34,6.57,0.468,kamara_synthetic
+2026-07-21,Midlands,SkyGo/NOW VOD,450787,0.299,6.8,0.304,kamara_synthetic
+2026-07-21,Scotland,SkyGo/NOW VOD,796452,0.272,7.85,0.57,kamara_synthetic
+2026-07-21,South West,SkyGo/NOW VOD,856856,0.34,6.57,0.566,kamara_synthetic
+2026-07-21,Yorkshire,SkyGo/NOW VOD,610521,0.347,7.72,0.428,kamara_synthetic
+2026-07-22,London,SkyGo/NOW VOD,364143,0.268,7.53,0.427,kamara_synthetic
+2026-07-22,North West,SkyGo/NOW VOD,738797,0.228,6.65,0.497,kamara_synthetic
+2026-07-22,Midlands,SkyGo/NOW VOD,605739,0.248,8.12,0.337,kamara_synthetic
+2026-07-22,Scotland,SkyGo/NOW VOD,481494,0.325,6.97,0.563,kamara_synthetic
+2026-07-22,South West,SkyGo/NOW VOD,575368,0.242,6.7,0.576,kamara_synthetic
+2026-07-22,Yorkshire,SkyGo/NOW VOD,245462,0.242,7.34,0.428,kamara_synthetic
+2026-07-23,London,SkyGo/NOW VOD,840992,0.277,7.01,0.42,kamara_synthetic
+2026-07-23,North West,SkyGo/NOW VOD,846477,0.298,7.85,0.569,kamara_synthetic
+2026-07-23,Midlands,SkyGo/NOW VOD,338753,0.246,7.96,0.511,kamara_synthetic
+2026-07-23,Scotland,SkyGo/NOW VOD,738542,0.282,6.91,0.484,kamara_synthetic
+2026-07-23,South West,SkyGo/NOW VOD,837074,0.248,7.75,0.351,kamara_synthetic
+2026-07-23,Yorkshire,SkyGo/NOW VOD,424488,0.237,7.42,0.379,kamara_synthetic
+2026-07-24,London,SkyGo/NOW VOD,597901,0.24,6.94,0.467,kamara_synthetic
+2026-07-24,North West,SkyGo/NOW VOD,326325,0.276,7.56,0.44,kamara_synthetic
+2026-07-24,Midlands,SkyGo/NOW VOD,421956,0.23,7.81,0.553,kamara_synthetic
+2026-07-24,Scotland,SkyGo/NOW VOD,433326,0.239,6.87,0.549,kamara_synthetic
+2026-07-24,South West,SkyGo/NOW VOD,576608,0.313,6.56,0.355,kamara_synthetic
+2026-07-24,Yorkshire,SkyGo/NOW VOD,725967,0.286,6.6,0.352,kamara_synthetic
+2026-07-25,London,SkyGo/NOW VOD,526344,0.33,6.78,0.506,kamara_synthetic
+2026-07-25,North West,SkyGo/NOW VOD,532836,0.324,6.64,0.563,kamara_synthetic
+2026-07-25,Midlands,SkyGo/NOW VOD,512315,0.297,8.1,0.554,kamara_synthetic
+2026-07-25,Scotland,SkyGo/NOW VOD,648918,0.221,7.67,0.552,kamara_synthetic
+2026-07-25,South West,SkyGo/NOW VOD,898817,0.251,7.35,0.48,kamara_synthetic
+2026-07-25,Yorkshire,SkyGo/NOW VOD,339506,0.308,6.77,0.392,kamara_synthetic
+2026-07-26,London,SkyGo/NOW VOD,739189,0.272,8.18,0.476,kamara_synthetic
+2026-07-26,North West,SkyGo/NOW VOD,779549,0.268,7.67,0.564,kamara_synthetic
+2026-07-26,Midlands,SkyGo/NOW VOD,642831,0.231,6.57,0.377,kamara_synthetic
+2026-07-26,Scotland,SkyGo/NOW VOD,556243,0.301,8.06,0.338,kamara_synthetic
+2026-07-26,South West,SkyGo/NOW VOD,855951,0.342,8.02,0.57,kamara_synthetic
+2026-07-26,Yorkshire,SkyGo/NOW VOD,198718,0.279,7.37,0.378,kamara_synthetic
+2026-07-27,London,SkyGo/NOW VOD,533680,0.232,6.57,0.596,kamara_synthetic
+2026-07-27,North West,SkyGo/NOW VOD,558349,0.322,6.7,0.417,kamara_synthetic
+2026-07-27,Midlands,SkyGo/NOW VOD,306809,0.331,7.79,0.597,kamara_synthetic
+2026-07-27,Scotland,SkyGo/NOW VOD,250477,0.277,6.84,0.301,kamara_synthetic
+2026-07-27,South West,SkyGo/NOW VOD,829647,0.241,6.62,0.399,kamara_synthetic
+2026-07-27,Yorkshire,SkyGo/NOW VOD,442533,0.315,6.65,0.475,kamara_synthetic
+2026-07-28,London,SkyGo/NOW VOD,644367,0.275,7.78,0.544,kamara_synthetic
+2026-07-28,North West,SkyGo/NOW VOD,262368,0.243,7.22,0.33,kamara_synthetic
+2026-07-28,Midlands,SkyGo/NOW VOD,615476,0.244,6.65,0.585,kamara_synthetic
+2026-07-28,Scotland,SkyGo/NOW VOD,523175,0.236,7.89,0.555,kamara_synthetic
+2026-07-28,South West,SkyGo/NOW VOD,762657,0.233,6.88,0.534,kamara_synthetic
+2026-07-28,Yorkshire,SkyGo/NOW VOD,688121,0.297,8.04,0.573,kamara_synthetic
+2026-07-29,London,SkyGo/NOW VOD,555457,0.266,7.26,0.512,kamara_synthetic
+2026-07-29,North West,SkyGo/NOW VOD,655272,0.348,6.54,0.393,kamara_synthetic
+2026-07-29,Midlands,SkyGo/NOW VOD,516736,0.317,7.95,0.464,kamara_synthetic
+2026-07-29,Scotland,SkyGo/NOW VOD,215217,0.28,7.99,0.38,kamara_synthetic
+2026-07-29,South West,SkyGo/NOW VOD,183279,0.225,8.11,0.533,kamara_synthetic
+2026-07-29,Yorkshire,SkyGo/NOW VOD,700390,0.272,7.16,0.548,kamara_synthetic
+2026-07-30,London,SkyGo/NOW VOD,586720,0.338,7.97,0.576,kamara_synthetic
+2026-07-30,North West,SkyGo/NOW VOD,809201,0.249,7.95,0.546,kamara_synthetic
+2026-07-30,Midlands,SkyGo/NOW VOD,714184,0.307,7.22,0.577,kamara_synthetic
+2026-07-30,Scotland,SkyGo/NOW VOD,872328,0.311,6.61,0.435,kamara_synthetic
+2026-07-30,South West,SkyGo/NOW VOD,517256,0.25,8.12,0.585,kamara_synthetic
+2026-07-30,Yorkshire,SkyGo/NOW VOD,751895,0.338,6.7,0.395,kamara_synthetic
+2026-07-31,London,SkyGo/NOW VOD,383607,0.301,7.96,0.586,kamara_synthetic
+2026-07-31,North West,SkyGo/NOW VOD,754709,0.271,6.79,0.316,kamara_synthetic
+2026-07-31,Midlands,SkyGo/NOW VOD,553241,0.281,7.52,0.574,kamara_synthetic
+2026-07-31,Scotland,SkyGo/NOW VOD,437166,0.222,7.34,0.341,kamara_synthetic
+2026-07-31,South West,SkyGo/NOW VOD,660902,0.331,8.08,0.418,kamara_synthetic
+2026-07-31,Yorkshire,SkyGo/NOW VOD,283015,0.278,7.24,0.363,kamara_synthetic
+2026-08-01,London,SkyGo/NOW VOD,484398,0.292,7.57,0.544,kamara_synthetic
+2026-08-01,North West,SkyGo/NOW VOD,225903,0.223,7.08,0.401,kamara_synthetic
+2026-08-01,Midlands,SkyGo/NOW VOD,570358,0.326,7.9,0.401,kamara_synthetic
+2026-08-01,Scotland,SkyGo/NOW VOD,213490,0.261,6.59,0.334,kamara_synthetic
+2026-08-01,South West,SkyGo/NOW VOD,427639,0.285,7.2,0.409,kamara_synthetic
+2026-08-01,Yorkshire,SkyGo/NOW VOD,635693,0.268,8.17,0.505,kamara_synthetic
+2026-08-02,London,SkyGo/NOW VOD,286538,0.296,6.53,0.433,kamara_synthetic
+2026-08-02,North West,SkyGo/NOW VOD,570723,0.23,7.7,0.482,kamara_synthetic
+2026-08-02,Midlands,SkyGo/NOW VOD,414013,0.263,7.6,0.454,kamara_synthetic
+2026-08-02,Scotland,SkyGo/NOW VOD,444026,0.332,7.22,0.324,kamara_synthetic
+2026-08-02,South West,SkyGo/NOW VOD,238024,0.3,7.71,0.432,kamara_synthetic
+2026-08-02,Yorkshire,SkyGo/NOW VOD,814829,0.311,8.03,0.412,kamara_synthetic
+2026-08-03,London,SkyGo/NOW VOD,847321,0.23,7.62,0.563,kamara_synthetic
+2026-08-03,North West,SkyGo/NOW VOD,234636,0.312,7.99,0.454,kamara_synthetic
+2026-08-03,Midlands,SkyGo/NOW VOD,664305,0.308,7.81,0.34,kamara_synthetic
+2026-08-03,Scotland,SkyGo/NOW VOD,617672,0.241,7.66,0.472,kamara_synthetic
+2026-08-03,South West,SkyGo/NOW VOD,202941,0.257,8.05,0.576,kamara_synthetic
+2026-08-03,Yorkshire,SkyGo/NOW VOD,601709,0.289,6.62,0.323,kamara_synthetic
+2026-08-04,London,SkyGo/NOW VOD,405709,0.264,6.53,0.506,kamara_synthetic
+2026-08-04,North West,SkyGo/NOW VOD,655645,0.266,7.43,0.428,kamara_synthetic
+2026-08-04,Midlands,SkyGo/NOW VOD,481533,0.321,6.81,0.361,kamara_synthetic
+2026-08-04,Scotland,SkyGo/NOW VOD,548798,0.261,7.51,0.544,kamara_synthetic
+2026-08-04,South West,SkyGo/NOW VOD,570508,0.272,7.4,0.325,kamara_synthetic
+2026-08-04,Yorkshire,SkyGo/NOW VOD,893508,0.314,7.92,0.589,kamara_synthetic
+2026-08-05,London,SkyGo/NOW VOD,294605,0.285,6.88,0.464,kamara_synthetic
+2026-08-05,North West,SkyGo/NOW VOD,565739,0.305,7.18,0.321,kamara_synthetic
+2026-08-05,Midlands,SkyGo/NOW VOD,726564,0.242,7.1,0.592,kamara_synthetic
+2026-08-05,Scotland,SkyGo/NOW VOD,337486,0.326,6.68,0.349,kamara_synthetic
+2026-08-05,South West,SkyGo/NOW VOD,703520,0.264,7.4,0.515,kamara_synthetic
+2026-08-05,Yorkshire,SkyGo/NOW VOD,342645,0.349,7.38,0.511,kamara_synthetic
+2026-08-06,London,SkyGo/NOW VOD,639733,0.305,7.37,0.332,kamara_synthetic
+2026-08-06,North West,SkyGo/NOW VOD,789206,0.306,6.67,0.515,kamara_synthetic
+2026-08-06,Midlands,SkyGo/NOW VOD,461173,0.315,8.03,0.554,kamara_synthetic
+2026-08-06,Scotland,SkyGo/NOW VOD,441244,0.329,6.89,0.445,kamara_synthetic
+2026-08-06,South West,SkyGo/NOW VOD,344977,0.223,7.89,0.561,kamara_synthetic
+2026-08-06,Yorkshire,SkyGo/NOW VOD,751969,0.344,7.33,0.401,kamara_synthetic
+2026-08-07,London,SkyGo/NOW VOD,266145,0.336,8.02,0.52,kamara_synthetic
+2026-08-07,North West,SkyGo/NOW VOD,299583,0.227,7.83,0.457,kamara_synthetic
+2026-08-07,Midlands,SkyGo/NOW VOD,219972,0.272,6.59,0.353,kamara_synthetic
+2026-08-07,Scotland,SkyGo/NOW VOD,420352,0.275,7.84,0.532,kamara_synthetic
+2026-08-07,South West,SkyGo/NOW VOD,477305,0.285,7.13,0.475,kamara_synthetic
+2026-08-07,Yorkshire,SkyGo/NOW VOD,395426,0.233,6.52,0.571,kamara_synthetic
+2026-08-08,London,SkyGo/NOW VOD,270259,0.295,6.59,0.54,kamara_synthetic
+2026-08-08,North West,SkyGo/NOW VOD,655624,0.294,6.66,0.563,kamara_synthetic
+2026-08-08,Midlands,SkyGo/NOW VOD,622483,0.242,7.08,0.345,kamara_synthetic
+2026-08-08,Scotland,SkyGo/NOW VOD,836194,0.347,6.64,0.59,kamara_synthetic
+2026-08-08,South West,SkyGo/NOW VOD,483961,0.327,7.02,0.502,kamara_synthetic
+2026-08-08,Yorkshire,SkyGo/NOW VOD,552610,0.281,6.74,0.569,kamara_synthetic
+2026-08-09,London,SkyGo/NOW VOD,571589,0.293,7.7,0.322,kamara_synthetic
+2026-08-09,North West,SkyGo/NOW VOD,486027,0.299,7.66,0.564,kamara_synthetic
+2026-08-09,Midlands,SkyGo/NOW VOD,297152,0.325,7.56,0.437,kamara_synthetic
+2026-08-09,Scotland,SkyGo/NOW VOD,681564,0.268,7.67,0.303,kamara_synthetic
+2026-08-09,South West,SkyGo/NOW VOD,609282,0.256,7.42,0.425,kamara_synthetic
+2026-08-09,Yorkshire,SkyGo/NOW VOD,771687,0.225,6.77,0.481,kamara_synthetic
+2026-08-10,London,SkyGo/NOW VOD,206861,0.223,6.55,0.474,kamara_synthetic
+2026-08-10,North West,SkyGo/NOW VOD,237727,0.239,7.67,0.335,kamara_synthetic
+2026-08-10,Midlands,SkyGo/NOW VOD,399106,0.324,7.0,0.306,kamara_synthetic
+2026-08-10,Scotland,SkyGo/NOW VOD,187810,0.266,6.92,0.491,kamara_synthetic
+2026-08-10,South West,SkyGo/NOW VOD,710142,0.286,8.08,0.325,kamara_synthetic
+2026-08-10,Yorkshire,SkyGo/NOW VOD,832798,0.303,7.26,0.381,kamara_synthetic
+2026-08-11,London,SkyGo/NOW VOD,182081,0.222,7.75,0.352,kamara_synthetic
+2026-08-11,North West,SkyGo/NOW VOD,486419,0.269,7.53,0.373,kamara_synthetic
+2026-08-11,Midlands,SkyGo/NOW VOD,432598,0.316,7.19,0.421,kamara_synthetic
+2026-08-11,Scotland,SkyGo/NOW VOD,532466,0.299,8.02,0.405,kamara_synthetic
+2026-08-11,South West,SkyGo/NOW VOD,566179,0.258,7.56,0.405,kamara_synthetic
+2026-08-11,Yorkshire,SkyGo/NOW VOD,885242,0.268,7.63,0.335,kamara_synthetic
+2026-08-12,London,SkyGo/NOW VOD,723201,0.285,6.66,0.579,kamara_synthetic
+2026-08-12,North West,SkyGo/NOW VOD,547756,0.233,6.98,0.555,kamara_synthetic
+2026-08-12,Midlands,SkyGo/NOW VOD,246628,0.252,8.16,0.495,kamara_synthetic
+2026-08-12,Scotland,SkyGo/NOW VOD,795051,0.324,6.86,0.401,kamara_synthetic
+2026-08-12,South West,SkyGo/NOW VOD,372066,0.335,7.15,0.438,kamara_synthetic
+2026-08-12,Yorkshire,SkyGo/NOW VOD,291456,0.238,7.0,0.361,kamara_synthetic
+2026-08-13,London,SkyGo/NOW VOD,870610,0.341,7.65,0.449,kamara_synthetic
+2026-08-13,North West,SkyGo/NOW VOD,815310,0.326,7.44,0.538,kamara_synthetic
+2026-08-13,Midlands,SkyGo/NOW VOD,685226,0.339,7.62,0.384,kamara_synthetic
+2026-08-13,Scotland,SkyGo/NOW VOD,449638,0.324,8.03,0.304,kamara_synthetic
+2026-08-13,South West,SkyGo/NOW VOD,677537,0.307,6.96,0.465,kamara_synthetic
+2026-08-13,Yorkshire,SkyGo/NOW VOD,197839,0.339,7.74,0.348,kamara_synthetic
+2026-08-14,London,SkyGo/NOW VOD,502188,0.334,7.41,0.355,kamara_synthetic
+2026-08-14,North West,SkyGo/NOW VOD,536540,0.252,7.73,0.508,kamara_synthetic
+2026-08-14,Midlands,SkyGo/NOW VOD,529585,0.248,7.05,0.325,kamara_synthetic
+2026-08-14,Scotland,SkyGo/NOW VOD,502398,0.325,6.7,0.362,kamara_synthetic
+2026-08-14,South West,SkyGo/NOW VOD,517795,0.298,6.92,0.335,kamara_synthetic
+2026-08-14,Yorkshire,SkyGo/NOW VOD,235052,0.258,8.05,0.481,kamara_synthetic
+2026-08-15,London,SkyGo/NOW VOD,874586,0.341,6.89,0.529,kamara_synthetic
+2026-08-15,North West,SkyGo/NOW VOD,344468,0.33,6.91,0.56,kamara_synthetic
+2026-08-15,Midlands,SkyGo/NOW VOD,287888,0.296,8.0,0.457,kamara_synthetic
+2026-08-15,Scotland,SkyGo/NOW VOD,826762,0.301,6.63,0.582,kamara_synthetic
+2026-08-15,South West,SkyGo/NOW VOD,375206,0.278,6.83,0.541,kamara_synthetic
+2026-08-15,Yorkshire,SkyGo/NOW VOD,853256,0.295,8.16,0.421,kamara_synthetic
+2026-08-16,London,SkyGo/NOW VOD,330775,0.345,7.43,0.362,kamara_synthetic
+2026-08-16,North West,SkyGo/NOW VOD,435490,0.244,6.86,0.583,kamara_synthetic
+2026-08-16,Midlands,SkyGo/NOW VOD,308080,0.223,7.38,0.563,kamara_synthetic
+2026-08-16,Scotland,SkyGo/NOW VOD,578029,0.325,6.62,0.381,kamara_synthetic
+2026-08-16,South West,SkyGo/NOW VOD,343197,0.24,7.78,0.346,kamara_synthetic
+2026-08-16,Yorkshire,SkyGo/NOW VOD,844467,0.265,7.44,0.401,kamara_synthetic
+2026-08-17,London,SkyGo/NOW VOD,711779,0.345,7.74,0.581,kamara_synthetic
+2026-08-17,North West,SkyGo/NOW VOD,598546,0.24,7.11,0.5,kamara_synthetic
+2026-08-17,Midlands,SkyGo/NOW VOD,228328,0.348,7.3,0.424,kamara_synthetic
+2026-08-17,Scotland,SkyGo/NOW VOD,377198,0.336,8.06,0.597,kamara_synthetic
+2026-08-17,South West,SkyGo/NOW VOD,658337,0.31,7.15,0.56,kamara_synthetic
+2026-08-17,Yorkshire,SkyGo/NOW VOD,847015,0.302,7.94,0.458,kamara_synthetic
+2026-08-18,London,SkyGo/NOW VOD,719280,0.31,7.8,0.346,kamara_synthetic
+2026-08-18,North West,SkyGo/NOW VOD,728520,0.228,7.86,0.45,kamara_synthetic
+2026-08-18,Midlands,SkyGo/NOW VOD,279258,0.323,7.58,0.552,kamara_synthetic
+2026-08-18,Scotland,SkyGo/NOW VOD,729612,0.221,7.5,0.507,kamara_synthetic
+2026-08-18,South West,SkyGo/NOW VOD,621595,0.308,6.7,0.415,kamara_synthetic
+2026-08-18,Yorkshire,SkyGo/NOW VOD,718241,0.336,7.04,0.541,kamara_synthetic
+2026-08-19,London,SkyGo/NOW VOD,872135,0.329,8.16,0.476,kamara_synthetic
+2026-08-19,North West,SkyGo/NOW VOD,232443,0.228,6.61,0.403,kamara_synthetic
+2026-08-19,Midlands,SkyGo/NOW VOD,471342,0.221,7.45,0.46,kamara_synthetic
+2026-08-19,Scotland,SkyGo/NOW VOD,614189,0.244,6.95,0.513,kamara_synthetic
+2026-08-19,South West,SkyGo/NOW VOD,506961,0.272,6.51,0.402,kamara_synthetic
+2026-08-19,Yorkshire,SkyGo/NOW VOD,213212,0.261,6.79,0.37,kamara_synthetic
+2026-08-20,London,SkyGo/NOW VOD,421237,0.319,7.82,0.424,kamara_synthetic
+2026-08-20,North West,SkyGo/NOW VOD,896736,0.341,7.09,0.471,kamara_synthetic
+2026-08-20,Midlands,SkyGo/NOW VOD,196456,0.279,8.09,0.321,kamara_synthetic
+2026-08-20,Scotland,SkyGo/NOW VOD,445640,0.269,7.37,0.448,kamara_synthetic
+2026-08-20,South West,SkyGo/NOW VOD,274174,0.273,7.31,0.416,kamara_synthetic
+2026-08-20,Yorkshire,SkyGo/NOW VOD,356396,0.23,6.95,0.444,kamara_synthetic
+2026-08-21,London,SkyGo/NOW VOD,882427,0.327,7.42,0.358,kamara_synthetic
+2026-08-21,North West,SkyGo/NOW VOD,281683,0.242,6.91,0.341,kamara_synthetic
+2026-08-21,Midlands,SkyGo/NOW VOD,723352,0.307,7.99,0.459,kamara_synthetic
+2026-08-21,Scotland,SkyGo/NOW VOD,299636,0.336,8.0,0.363,kamara_synthetic
+2026-08-21,South West,SkyGo/NOW VOD,375068,0.308,8.08,0.566,kamara_synthetic
+2026-08-21,Yorkshire,SkyGo/NOW VOD,799481,0.302,7.45,0.471,kamara_synthetic
+2026-08-22,London,SkyGo/NOW VOD,333775,0.339,6.78,0.427,kamara_synthetic
+2026-08-22,North West,SkyGo/NOW VOD,272925,0.33,6.88,0.448,kamara_synthetic
+2026-08-22,Midlands,SkyGo/NOW VOD,618429,0.272,6.86,0.351,kamara_synthetic
+2026-08-22,Scotland,SkyGo/NOW VOD,747705,0.328,6.73,0.381,kamara_synthetic
+2026-08-22,South West,SkyGo/NOW VOD,539928,0.274,8.06,0.513,kamara_synthetic
+2026-08-22,Yorkshire,SkyGo/NOW VOD,350692,0.319,7.98,0.532,kamara_synthetic
+2026-08-23,London,SkyGo/NOW VOD,567083,0.346,7.79,0.522,kamara_synthetic
+2026-08-23,North West,SkyGo/NOW VOD,378697,0.333,6.84,0.564,kamara_synthetic
+2026-08-23,Midlands,SkyGo/NOW VOD,379061,0.247,7.96,0.438,kamara_synthetic
+2026-08-23,Scotland,SkyGo/NOW VOD,303329,0.331,8.16,0.366,kamara_synthetic
+2026-08-23,South West,SkyGo/NOW VOD,598084,0.296,6.81,0.393,kamara_synthetic
+2026-08-23,Yorkshire,SkyGo/NOW VOD,324878,0.314,7.37,0.555,kamara_synthetic
+2026-08-24,London,SkyGo/NOW VOD,500609,0.225,7.95,0.444,kamara_synthetic
+2026-08-24,North West,SkyGo/NOW VOD,825543,0.26,8.08,0.489,kamara_synthetic
+2026-08-24,Midlands,SkyGo/NOW VOD,518017,0.347,6.63,0.389,kamara_synthetic
+2026-08-24,Scotland,SkyGo/NOW VOD,470713,0.331,7.73,0.425,kamara_synthetic
+2026-08-24,South West,SkyGo/NOW VOD,464049,0.298,7.78,0.5,kamara_synthetic
+2026-08-24,Yorkshire,SkyGo/NOW VOD,286718,0.237,7.44,0.554,kamara_synthetic
+2026-08-25,London,SkyGo/NOW VOD,391454,0.34,6.7,0.405,kamara_synthetic
+2026-08-25,North West,SkyGo/NOW VOD,812204,0.302,6.98,0.51,kamara_synthetic
+2026-08-25,Midlands,SkyGo/NOW VOD,854673,0.283,7.17,0.391,kamara_synthetic
+2026-08-25,Scotland,SkyGo/NOW VOD,344475,0.274,6.65,0.432,kamara_synthetic
+2026-08-25,South West,SkyGo/NOW VOD,709077,0.222,8.12,0.312,kamara_synthetic
+2026-08-25,Yorkshire,SkyGo/NOW VOD,302236,0.264,7.35,0.401,kamara_synthetic
+2026-08-26,London,SkyGo/NOW VOD,397240,0.287,6.85,0.331,kamara_synthetic
+2026-08-26,North West,SkyGo/NOW VOD,847611,0.273,7.39,0.304,kamara_synthetic
+2026-08-26,Midlands,SkyGo/NOW VOD,555933,0.32,8.15,0.383,kamara_synthetic
+2026-08-26,Scotland,SkyGo/NOW VOD,820733,0.289,7.15,0.414,kamara_synthetic
+2026-08-26,South West,SkyGo/NOW VOD,368900,0.287,6.56,0.338,kamara_synthetic
+2026-08-26,Yorkshire,SkyGo/NOW VOD,792045,0.275,7.94,0.471,kamara_synthetic
+2026-08-27,London,SkyGo/NOW VOD,497673,0.306,8.12,0.546,kamara_synthetic
+2026-08-27,North West,SkyGo/NOW VOD,396612,0.328,7.64,0.556,kamara_synthetic
+2026-08-27,Midlands,SkyGo/NOW VOD,285141,0.261,7.64,0.327,kamara_synthetic
+2026-08-27,Scotland,SkyGo/NOW VOD,313553,0.255,6.62,0.561,kamara_synthetic
+2026-08-27,South West,SkyGo/NOW VOD,613548,0.28,6.98,0.374,kamara_synthetic
+2026-08-27,Yorkshire,SkyGo/NOW VOD,543152,0.222,8.04,0.448,kamara_synthetic
+2026-08-28,London,SkyGo/NOW VOD,853537,0.289,7.29,0.594,kamara_synthetic
+2026-08-28,North West,SkyGo/NOW VOD,639936,0.241,6.93,0.449,kamara_synthetic
+2026-08-28,Midlands,SkyGo/NOW VOD,218383,0.297,7.07,0.301,kamara_synthetic
+2026-08-28,Scotland,SkyGo/NOW VOD,287777,0.301,7.61,0.501,kamara_synthetic
+2026-08-28,South West,SkyGo/NOW VOD,726668,0.284,6.82,0.532,kamara_synthetic
+2026-08-28,Yorkshire,SkyGo/NOW VOD,816129,0.325,7.5,0.407,kamara_synthetic
+2026-08-29,London,SkyGo/NOW VOD,859270,0.226,7.05,0.561,kamara_synthetic
+2026-08-29,North West,SkyGo/NOW VOD,453158,0.318,7.01,0.49,kamara_synthetic
+2026-08-29,Midlands,SkyGo/NOW VOD,707040,0.316,7.73,0.6,kamara_synthetic
+2026-08-29,Scotland,SkyGo/NOW VOD,275385,0.295,7.89,0.538,kamara_synthetic
+2026-08-29,South West,SkyGo/NOW VOD,680157,0.232,7.51,0.424,kamara_synthetic
+2026-08-29,Yorkshire,SkyGo/NOW VOD,561776,0.248,6.65,0.314,kamara_synthetic
+2026-08-30,London,SkyGo/NOW VOD,583627,0.237,6.94,0.415,kamara_synthetic
+2026-08-30,North West,SkyGo/NOW VOD,509642,0.266,6.99,0.502,kamara_synthetic
+2026-08-30,Midlands,SkyGo/NOW VOD,296004,0.233,7.19,0.454,kamara_synthetic
+2026-08-30,Scotland,SkyGo/NOW VOD,500244,0.246,7.55,0.441,kamara_synthetic
+2026-08-30,South West,SkyGo/NOW VOD,287655,0.31,8.02,0.338,kamara_synthetic
+2026-08-30,Yorkshire,SkyGo/NOW VOD,776910,0.344,7.98,0.56,kamara_synthetic
+2026-08-31,London,SkyGo/NOW VOD,460518,0.244,7.12,0.572,kamara_synthetic
+2026-08-31,North West,SkyGo/NOW VOD,304848,0.301,7.4,0.488,kamara_synthetic
+2026-08-31,Midlands,SkyGo/NOW VOD,408635,0.324,6.86,0.379,kamara_synthetic
+2026-08-31,Scotland,SkyGo/NOW VOD,687612,0.283,7.02,0.353,kamara_synthetic
+2026-08-31,South West,SkyGo/NOW VOD,881930,0.337,6.94,0.46,kamara_synthetic
+2026-08-31,Yorkshire,SkyGo/NOW VOD,390186,0.24,7.08,0.385,kamara_synthetic
+2026-09-01,London,SkyGo/NOW VOD,351974,0.22,8.19,0.568,kamara_synthetic
+2026-09-01,North West,SkyGo/NOW VOD,526910,0.222,7.86,0.54,kamara_synthetic
+2026-09-01,Midlands,SkyGo/NOW VOD,423321,0.329,8.13,0.489,kamara_synthetic
+2026-09-01,Scotland,SkyGo/NOW VOD,602600,0.307,7.45,0.464,kamara_synthetic
+2026-09-01,South West,SkyGo/NOW VOD,851363,0.266,7.66,0.455,kamara_synthetic
+2026-09-01,Yorkshire,SkyGo/NOW VOD,647469,0.291,6.51,0.302,kamara_synthetic
+2026-09-02,London,SkyGo/NOW VOD,250363,0.333,8.0,0.468,kamara_synthetic
+2026-09-02,North West,SkyGo/NOW VOD,446730,0.339,6.52,0.361,kamara_synthetic
+2026-09-02,Midlands,SkyGo/NOW VOD,797573,0.23,7.54,0.422,kamara_synthetic
+2026-09-02,Scotland,SkyGo/NOW VOD,516997,0.35,7.55,0.415,kamara_synthetic
+2026-09-02,South West,SkyGo/NOW VOD,288454,0.279,7.18,0.59,kamara_synthetic
+2026-09-02,Yorkshire,SkyGo/NOW VOD,782826,0.228,6.85,0.434,kamara_synthetic
+2026-09-03,London,SkyGo/NOW VOD,187357,0.312,7.18,0.574,kamara_synthetic
+2026-09-03,North West,SkyGo/NOW VOD,573505,0.229,7.62,0.554,kamara_synthetic
+2026-09-03,Midlands,SkyGo/NOW VOD,895642,0.269,6.75,0.39,kamara_synthetic
+2026-09-03,Scotland,SkyGo/NOW VOD,628078,0.234,7.26,0.495,kamara_synthetic
+2026-09-03,South West,SkyGo/NOW VOD,324479,0.327,7.25,0.51,kamara_synthetic
+2026-09-03,Yorkshire,SkyGo/NOW VOD,751046,0.292,7.31,0.35,kamara_synthetic
+2026-09-04,London,SkyGo/NOW VOD,600252,0.249,7.45,0.519,kamara_synthetic
+2026-09-04,North West,SkyGo/NOW VOD,686244,0.304,7.39,0.323,kamara_synthetic
+2026-09-04,Midlands,SkyGo/NOW VOD,524698,0.244,7.84,0.419,kamara_synthetic
+2026-09-04,Scotland,SkyGo/NOW VOD,480789,0.285,7.41,0.446,kamara_synthetic
+2026-09-04,South West,SkyGo/NOW VOD,685570,0.275,7.78,0.471,kamara_synthetic
+2026-09-04,Yorkshire,SkyGo/NOW VOD,250830,0.332,8.13,0.538,kamara_synthetic
+2026-09-05,London,SkyGo/NOW VOD,884231,0.278,6.51,0.394,kamara_synthetic
+2026-09-05,North West,SkyGo/NOW VOD,615357,0.302,7.96,0.562,kamara_synthetic
+2026-09-05,Midlands,SkyGo/NOW VOD,339126,0.277,7.17,0.46,kamara_synthetic
+2026-09-05,Scotland,SkyGo/NOW VOD,579488,0.326,7.15,0.349,kamara_synthetic
+2026-09-05,South West,SkyGo/NOW VOD,670886,0.322,7.25,0.312,kamara_synthetic
+2026-09-05,Yorkshire,SkyGo/NOW VOD,436785,0.248,6.78,0.468,kamara_synthetic
+2026-09-06,London,SkyGo/NOW VOD,881975,0.268,7.88,0.477,kamara_synthetic
+2026-09-06,North West,SkyGo/NOW VOD,667234,0.286,7.32,0.321,kamara_synthetic
+2026-09-06,Midlands,SkyGo/NOW VOD,360077,0.296,7.37,0.528,kamara_synthetic
+2026-09-06,Scotland,SkyGo/NOW VOD,631190,0.303,7.31,0.361,kamara_synthetic
+2026-09-06,South West,SkyGo/NOW VOD,677991,0.292,7.22,0.587,kamara_synthetic
+2026-09-06,Yorkshire,SkyGo/NOW VOD,590033,0.244,6.88,0.529,kamara_synthetic
+2026-09-07,London,SkyGo/NOW VOD,455682,0.24,6.87,0.46,kamara_synthetic
+2026-09-07,North West,SkyGo/NOW VOD,215061,0.331,7.7,0.532,kamara_synthetic
+2026-09-07,Midlands,SkyGo/NOW VOD,758754,0.237,7.17,0.438,kamara_synthetic
+2026-09-07,Scotland,SkyGo/NOW VOD,690467,0.346,7.94,0.452,kamara_synthetic
+2026-09-07,South West,SkyGo/NOW VOD,690311,0.257,7.78,0.472,kamara_synthetic
+2026-09-07,Yorkshire,SkyGo/NOW VOD,282623,0.304,7.04,0.423,kamara_synthetic
+2026-09-08,London,SkyGo/NOW VOD,761379,0.348,7.21,0.315,kamara_synthetic
+2026-09-08,North West,SkyGo/NOW VOD,207327,0.288,6.59,0.489,kamara_synthetic
+2026-09-08,Midlands,SkyGo/NOW VOD,245615,0.264,7.77,0.303,kamara_synthetic
+2026-09-08,Scotland,SkyGo/NOW VOD,655438,0.267,7.69,0.428,kamara_synthetic
+2026-09-08,South West,SkyGo/NOW VOD,385337,0.222,6.88,0.356,kamara_synthetic
+2026-09-08,Yorkshire,SkyGo/NOW VOD,628711,0.315,7.61,0.307,kamara_synthetic
+2026-09-09,London,SkyGo/NOW VOD,473914,0.249,8.0,0.532,kamara_synthetic
+2026-09-09,North West,SkyGo/NOW VOD,559161,0.277,7.86,0.375,kamara_synthetic
+2026-09-09,Midlands,SkyGo/NOW VOD,354072,0.309,6.66,0.461,kamara_synthetic
+2026-09-09,Scotland,SkyGo/NOW VOD,846514,0.249,6.85,0.472,kamara_synthetic
+2026-09-09,South West,SkyGo/NOW VOD,660298,0.331,6.92,0.357,kamara_synthetic
+2026-09-09,Yorkshire,SkyGo/NOW VOD,744891,0.272,7.21,0.466,kamara_synthetic
+2026-09-10,London,SkyGo/NOW VOD,539864,0.266,6.73,0.567,kamara_synthetic
+2026-09-10,North West,SkyGo/NOW VOD,605274,0.228,6.9,0.371,kamara_synthetic
+2026-09-10,Midlands,SkyGo/NOW VOD,790619,0.266,6.87,0.574,kamara_synthetic
+2026-09-10,Scotland,SkyGo/NOW VOD,784509,0.349,6.61,0.485,kamara_synthetic
+2026-09-10,South West,SkyGo/NOW VOD,583674,0.232,7.83,0.464,kamara_synthetic
+2026-09-10,Yorkshire,SkyGo/NOW VOD,199834,0.321,7.36,0.383,kamara_synthetic
+2026-09-11,London,SkyGo/NOW VOD,749296,0.263,7.94,0.336,kamara_synthetic
+2026-09-11,North West,SkyGo/NOW VOD,792006,0.343,7.42,0.527,kamara_synthetic
+2026-09-11,Midlands,SkyGo/NOW VOD,609273,0.286,6.59,0.516,kamara_synthetic
+2026-09-11,Scotland,SkyGo/NOW VOD,296965,0.3,8.07,0.42,kamara_synthetic
+2026-09-11,South West,SkyGo/NOW VOD,692568,0.282,6.55,0.392,kamara_synthetic
+2026-09-11,Yorkshire,SkyGo/NOW VOD,280582,0.221,6.52,0.359,kamara_synthetic
+2026-09-12,London,SkyGo/NOW VOD,378572,0.332,8.16,0.543,kamara_synthetic
+2026-09-12,North West,SkyGo/NOW VOD,624908,0.245,8.01,0.353,kamara_synthetic
+2026-09-12,Midlands,SkyGo/NOW VOD,758321,0.294,7.52,0.477,kamara_synthetic
+2026-09-12,Scotland,SkyGo/NOW VOD,420824,0.235,7.79,0.546,kamara_synthetic
+2026-09-12,South West,SkyGo/NOW VOD,675657,0.309,6.86,0.386,kamara_synthetic
+2026-09-12,Yorkshire,SkyGo/NOW VOD,878410,0.309,6.67,0.452,kamara_synthetic
+2026-09-13,London,SkyGo/NOW VOD,389591,0.222,7.61,0.455,kamara_synthetic
+2026-09-13,North West,SkyGo/NOW VOD,503348,0.332,6.8,0.319,kamara_synthetic
+2026-09-13,Midlands,SkyGo/NOW VOD,709531,0.273,7.51,0.321,kamara_synthetic
+2026-09-13,Scotland,SkyGo/NOW VOD,767683,0.228,6.93,0.582,kamara_synthetic
+2026-09-13,South West,SkyGo/NOW VOD,218800,0.31,8.09,0.549,kamara_synthetic
+2026-09-13,Yorkshire,SkyGo/NOW VOD,548545,0.25,6.63,0.575,kamara_synthetic
+2026-09-14,London,SkyGo/NOW VOD,828024,0.295,7.29,0.569,kamara_synthetic
+2026-09-14,North West,SkyGo/NOW VOD,225714,0.249,6.96,0.334,kamara_synthetic
+2026-09-14,Midlands,SkyGo/NOW VOD,621029,0.284,6.61,0.364,kamara_synthetic
+2026-09-14,Scotland,SkyGo/NOW VOD,673359,0.256,8.1,0.435,kamara_synthetic
+2026-09-14,South West,SkyGo/NOW VOD,651395,0.307,7.45,0.488,kamara_synthetic
+2026-09-14,Yorkshire,SkyGo/NOW VOD,829001,0.285,7.83,0.51,kamara_synthetic
+2026-09-15,London,SkyGo/NOW VOD,404375,0.251,7.25,0.354,kamara_synthetic
+2026-09-15,North West,SkyGo/NOW VOD,725829,0.275,7.45,0.334,kamara_synthetic
+2026-09-15,Midlands,SkyGo/NOW VOD,754336,0.253,7.86,0.306,kamara_synthetic
+2026-09-15,Scotland,SkyGo/NOW VOD,240837,0.287,6.6,0.466,kamara_synthetic
+2026-09-15,South West,SkyGo/NOW VOD,619064,0.244,7.92,0.524,kamara_synthetic
+2026-09-15,Yorkshire,SkyGo/NOW VOD,789979,0.248,6.8,0.313,kamara_synthetic
+2026-09-16,London,SkyGo/NOW VOD,311295,0.291,7.12,0.56,kamara_synthetic
+2026-09-16,North West,SkyGo/NOW VOD,593232,0.227,7.69,0.558,kamara_synthetic
+2026-09-16,Midlands,SkyGo/NOW VOD,572757,0.295,7.5,0.521,kamara_synthetic
+2026-09-16,Scotland,SkyGo/NOW VOD,721305,0.259,7.96,0.458,kamara_synthetic
+2026-09-16,South West,SkyGo/NOW VOD,345245,0.252,7.04,0.396,kamara_synthetic
+2026-09-16,Yorkshire,SkyGo/NOW VOD,265821,0.253,7.1,0.319,kamara_synthetic
+2026-09-17,London,SkyGo/NOW VOD,665625,0.232,8.09,0.559,kamara_synthetic
+2026-09-17,North West,SkyGo/NOW VOD,716207,0.232,6.5,0.569,kamara_synthetic
+2026-09-17,Midlands,SkyGo/NOW VOD,740451,0.236,7.07,0.456,kamara_synthetic
+2026-09-17,Scotland,SkyGo/NOW VOD,830680,0.277,7.08,0.441,kamara_synthetic
+2026-09-17,South West,SkyGo/NOW VOD,276661,0.225,6.8,0.381,kamara_synthetic
+2026-09-17,Yorkshire,SkyGo/NOW VOD,750191,0.292,8.2,0.418,kamara_synthetic
+2026-09-18,London,SkyGo/NOW VOD,653682,0.298,8.18,0.303,kamara_synthetic
+2026-09-18,North West,SkyGo/NOW VOD,253669,0.274,7.59,0.377,kamara_synthetic
+2026-09-18,Midlands,SkyGo/NOW VOD,699940,0.238,7.23,0.307,kamara_synthetic
+2026-09-18,Scotland,SkyGo/NOW VOD,854788,0.314,7.44,0.566,kamara_synthetic
+2026-09-18,South West,SkyGo/NOW VOD,611676,0.235,6.78,0.59,kamara_synthetic
+2026-09-18,Yorkshire,SkyGo/NOW VOD,601300,0.342,7.95,0.537,kamara_synthetic
+2026-09-19,London,SkyGo/NOW VOD,288235,0.306,6.84,0.406,kamara_synthetic
+2026-09-19,North West,SkyGo/NOW VOD,871758,0.349,6.93,0.479,kamara_synthetic
+2026-09-19,Midlands,SkyGo/NOW VOD,255918,0.331,6.59,0.515,kamara_synthetic
+2026-09-19,Scotland,SkyGo/NOW VOD,558960,0.305,6.58,0.408,kamara_synthetic
+2026-09-19,South West,SkyGo/NOW VOD,429012,0.302,7.78,0.316,kamara_synthetic
+2026-09-19,Yorkshire,SkyGo/NOW VOD,264176,0.338,6.53,0.429,kamara_synthetic
+2026-09-20,London,SkyGo/NOW VOD,221302,0.252,7.91,0.416,kamara_synthetic
+2026-09-20,North West,SkyGo/NOW VOD,613541,0.27,7.09,0.585,kamara_synthetic
+2026-09-20,Midlands,SkyGo/NOW VOD,436200,0.347,7.05,0.35,kamara_synthetic
+2026-09-20,Scotland,SkyGo/NOW VOD,838510,0.33,6.87,0.332,kamara_synthetic
+2026-09-20,South West,SkyGo/NOW VOD,364025,0.301,7.21,0.562,kamara_synthetic
+2026-09-20,Yorkshire,SkyGo/NOW VOD,250123,0.229,6.9,0.557,kamara_synthetic
+2026-09-21,London,SkyGo/NOW VOD,504864,0.318,7.96,0.363,kamara_synthetic
+2026-09-21,North West,SkyGo/NOW VOD,193001,0.315,7.26,0.484,kamara_synthetic
+2026-09-21,Midlands,SkyGo/NOW VOD,224861,0.276,7.24,0.452,kamara_synthetic
+2026-09-21,Scotland,SkyGo/NOW VOD,347135,0.272,6.55,0.573,kamara_synthetic
+2026-09-21,South West,SkyGo/NOW VOD,835936,0.289,8.14,0.372,kamara_synthetic
+2026-09-21,Yorkshire,SkyGo/NOW VOD,653174,0.222,6.71,0.494,kamara_synthetic
+2026-09-22,London,SkyGo/NOW VOD,279072,0.27,6.55,0.307,kamara_synthetic
+2026-09-22,North West,SkyGo/NOW VOD,889099,0.237,7.29,0.564,kamara_synthetic
+2026-09-22,Midlands,SkyGo/NOW VOD,262975,0.328,7.5,0.301,kamara_synthetic
+2026-09-22,Scotland,SkyGo/NOW VOD,346075,0.286,6.99,0.595,kamara_synthetic
+2026-09-22,South West,SkyGo/NOW VOD,295930,0.336,8.19,0.319,kamara_synthetic
+2026-09-22,Yorkshire,SkyGo/NOW VOD,299792,0.318,7.92,0.508,kamara_synthetic
+2026-09-23,London,SkyGo/NOW VOD,839250,0.339,7.69,0.55,kamara_synthetic
+2026-09-23,North West,SkyGo/NOW VOD,516954,0.283,7.03,0.393,kamara_synthetic
+2026-09-23,Midlands,SkyGo/NOW VOD,276559,0.272,7.59,0.572,kamara_synthetic
+2026-09-23,Scotland,SkyGo/NOW VOD,893882,0.33,8.06,0.497,kamara_synthetic
+2026-09-23,South West,SkyGo/NOW VOD,882715,0.347,8.18,0.597,kamara_synthetic
+2026-09-23,Yorkshire,SkyGo/NOW VOD,745357,0.344,8.11,0.445,kamara_synthetic
+2026-09-24,London,SkyGo/NOW VOD,578151,0.334,7.95,0.58,kamara_synthetic
+2026-09-24,North West,SkyGo/NOW VOD,705258,0.221,7.4,0.363,kamara_synthetic
+2026-09-24,Midlands,SkyGo/NOW VOD,320281,0.237,7.48,0.49,kamara_synthetic
+2026-09-24,Scotland,SkyGo/NOW VOD,228599,0.317,7.08,0.492,kamara_synthetic
+2026-09-24,South West,SkyGo/NOW VOD,242936,0.344,7.9,0.448,kamara_synthetic
+2026-09-24,Yorkshire,SkyGo/NOW VOD,723427,0.229,7.73,0.328,kamara_synthetic
+2026-09-25,London,SkyGo/NOW VOD,405253,0.245,6.58,0.465,kamara_synthetic
+2026-09-25,North West,SkyGo/NOW VOD,534119,0.235,7.78,0.493,kamara_synthetic
+2026-09-25,Midlands,SkyGo/NOW VOD,219355,0.346,7.48,0.305,kamara_synthetic
+2026-09-25,Scotland,SkyGo/NOW VOD,575732,0.227,7.16,0.58,kamara_synthetic
+2026-09-25,South West,SkyGo/NOW VOD,394907,0.314,7.35,0.453,kamara_synthetic
+2026-09-25,Yorkshire,SkyGo/NOW VOD,521082,0.23,7.63,0.491,kamara_synthetic
+2026-09-26,London,SkyGo/NOW VOD,592907,0.306,7.17,0.422,kamara_synthetic
+2026-09-26,North West,SkyGo/NOW VOD,630071,0.337,7.09,0.321,kamara_synthetic
+2026-09-26,Midlands,SkyGo/NOW VOD,346789,0.309,8.09,0.495,kamara_synthetic
+2026-09-26,Scotland,SkyGo/NOW VOD,468809,0.272,6.71,0.502,kamara_synthetic
+2026-09-26,South West,SkyGo/NOW VOD,262250,0.316,7.05,0.477,kamara_synthetic
+2026-09-26,Yorkshire,SkyGo/NOW VOD,613473,0.235,7.88,0.596,kamara_synthetic
+2026-09-27,London,SkyGo/NOW VOD,231083,0.278,6.95,0.318,kamara_synthetic
+2026-09-27,North West,SkyGo/NOW VOD,588653,0.295,6.87,0.591,kamara_synthetic
+2026-09-27,Midlands,SkyGo/NOW VOD,427912,0.281,7.71,0.371,kamara_synthetic
+2026-09-27,Scotland,SkyGo/NOW VOD,386099,0.257,8.08,0.519,kamara_synthetic
+2026-09-27,South West,SkyGo/NOW VOD,887326,0.347,6.64,0.541,kamara_synthetic
+2026-09-27,Yorkshire,SkyGo/NOW VOD,202776,0.266,7.95,0.528,kamara_synthetic
+2026-09-28,London,SkyGo/NOW VOD,593771,0.308,8.04,0.486,kamara_synthetic
+2026-09-28,North West,SkyGo/NOW VOD,233196,0.243,7.86,0.409,kamara_synthetic
+2026-09-28,Midlands,SkyGo/NOW VOD,244028,0.227,8.04,0.373,kamara_synthetic
+2026-09-28,Scotland,SkyGo/NOW VOD,255425,0.327,6.87,0.418,kamara_synthetic
+2026-09-28,South West,SkyGo/NOW VOD,799795,0.22,8.07,0.372,kamara_synthetic
+2026-09-28,Yorkshire,SkyGo/NOW VOD,384482,0.241,6.97,0.458,kamara_synthetic
+2026-09-29,London,SkyGo/NOW VOD,510599,0.29,8.01,0.388,kamara_synthetic
+2026-09-29,North West,SkyGo/NOW VOD,228445,0.336,7.56,0.365,kamara_synthetic
+2026-09-29,Midlands,SkyGo/NOW VOD,518501,0.228,7.91,0.385,kamara_synthetic
+2026-09-29,Scotland,SkyGo/NOW VOD,293257,0.22,6.88,0.55,kamara_synthetic
+2026-09-29,South West,SkyGo/NOW VOD,464785,0.279,7.89,0.457,kamara_synthetic
+2026-09-29,Yorkshire,SkyGo/NOW VOD,721982,0.336,7.94,0.467,kamara_synthetic
+2026-09-30,London,SkyGo/NOW VOD,748466,0.243,7.92,0.312,kamara_synthetic
+2026-09-30,North West,SkyGo/NOW VOD,854628,0.262,6.72,0.52,kamara_synthetic
+2026-09-30,Midlands,SkyGo/NOW VOD,383234,0.309,7.86,0.377,kamara_synthetic
+2026-09-30,Scotland,SkyGo/NOW VOD,310303,0.326,7.95,0.386,kamara_synthetic
+2026-09-30,South West,SkyGo/NOW VOD,299068,0.235,7.61,0.412,kamara_synthetic
+2026-09-30,Yorkshire,SkyGo/NOW VOD,858177,0.306,6.93,0.587,kamara_synthetic
+2026-10-01,London,SkyGo/NOW VOD,810524,0.237,7.95,0.489,kamara_synthetic
+2026-10-01,North West,SkyGo/NOW VOD,196615,0.288,7.57,0.319,kamara_synthetic
+2026-10-01,Midlands,SkyGo/NOW VOD,341486,0.258,6.57,0.47,kamara_synthetic
+2026-10-01,Scotland,SkyGo/NOW VOD,503409,0.291,6.55,0.573,kamara_synthetic
+2026-10-01,South West,SkyGo/NOW VOD,197268,0.243,7.75,0.446,kamara_synthetic
+2026-10-01,Yorkshire,SkyGo/NOW VOD,254998,0.272,7.96,0.514,kamara_synthetic
+2026-10-02,London,SkyGo/NOW VOD,751156,0.285,6.55,0.373,kamara_synthetic
+2026-10-02,North West,SkyGo/NOW VOD,361470,0.3,6.9,0.533,kamara_synthetic
+2026-10-02,Midlands,SkyGo/NOW VOD,584684,0.267,7.77,0.575,kamara_synthetic
+2026-10-02,Scotland,SkyGo/NOW VOD,300819,0.241,8.09,0.375,kamara_synthetic
+2026-10-02,South West,SkyGo/NOW VOD,764416,0.3,6.75,0.32,kamara_synthetic
+2026-10-02,Yorkshire,SkyGo/NOW VOD,602259,0.346,7.22,0.386,kamara_synthetic
+2026-10-03,London,SkyGo/NOW VOD,405139,0.332,8.14,0.481,kamara_synthetic
+2026-10-03,North West,SkyGo/NOW VOD,312653,0.255,6.84,0.572,kamara_synthetic
+2026-10-03,Midlands,SkyGo/NOW VOD,586736,0.331,6.78,0.438,kamara_synthetic
+2026-10-03,Scotland,SkyGo/NOW VOD,635132,0.225,7.93,0.472,kamara_synthetic
+2026-10-03,South West,SkyGo/NOW VOD,606377,0.345,7.85,0.489,kamara_synthetic
+2026-10-03,Yorkshire,SkyGo/NOW VOD,378463,0.228,7.64,0.396,kamara_synthetic
+2026-10-04,London,SkyGo/NOW VOD,658491,0.251,7.54,0.502,kamara_synthetic
+2026-10-04,North West,SkyGo/NOW VOD,733794,0.349,7.26,0.448,kamara_synthetic
+2026-10-04,Midlands,SkyGo/NOW VOD,813352,0.235,7.55,0.562,kamara_synthetic
+2026-10-04,Scotland,SkyGo/NOW VOD,292197,0.336,6.51,0.594,kamara_synthetic
+2026-10-04,South West,SkyGo/NOW VOD,625493,0.279,8.04,0.47,kamara_synthetic
+2026-10-04,Yorkshire,SkyGo/NOW VOD,183699,0.257,6.8,0.406,kamara_synthetic
+2026-10-05,London,SkyGo/NOW VOD,634086,0.318,7.67,0.422,kamara_synthetic
+2026-10-05,North West,SkyGo/NOW VOD,397196,0.262,7.02,0.407,kamara_synthetic
+2026-10-05,Midlands,SkyGo/NOW VOD,182120,0.29,8.1,0.488,kamara_synthetic
+2026-10-05,Scotland,SkyGo/NOW VOD,743437,0.286,6.74,0.571,kamara_synthetic
+2026-10-05,South West,SkyGo/NOW VOD,749531,0.229,6.59,0.46,kamara_synthetic
+2026-10-05,Yorkshire,SkyGo/NOW VOD,697569,0.279,7.01,0.51,kamara_synthetic
+2026-10-06,London,SkyGo/NOW VOD,538729,0.263,6.52,0.353,kamara_synthetic
+2026-10-06,North West,SkyGo/NOW VOD,196101,0.344,7.51,0.319,kamara_synthetic
+2026-10-06,Midlands,SkyGo/NOW VOD,631681,0.226,7.94,0.545,kamara_synthetic
+2026-10-06,Scotland,SkyGo/NOW VOD,284550,0.264,7.04,0.37,kamara_synthetic
+2026-10-06,South West,SkyGo/NOW VOD,536828,0.283,6.57,0.373,kamara_synthetic
+2026-10-06,Yorkshire,SkyGo/NOW VOD,236202,0.309,6.98,0.575,kamara_synthetic
+2026-10-07,London,SkyGo/NOW VOD,354829,0.34,8.09,0.383,kamara_synthetic
+2026-10-07,North West,SkyGo/NOW VOD,833916,0.334,7.93,0.501,kamara_synthetic
+2026-10-07,Midlands,SkyGo/NOW VOD,867681,0.315,7.24,0.54,kamara_synthetic
+2026-10-07,Scotland,SkyGo/NOW VOD,854558,0.321,6.7,0.538,kamara_synthetic
+2026-10-07,South West,SkyGo/NOW VOD,518545,0.31,6.76,0.392,kamara_synthetic
+2026-10-07,Yorkshire,SkyGo/NOW VOD,193405,0.242,7.48,0.537,kamara_synthetic
+2026-10-08,London,SkyGo/NOW VOD,820322,0.259,7.41,0.531,kamara_synthetic
+2026-10-08,North West,SkyGo/NOW VOD,340077,0.336,8.06,0.31,kamara_synthetic
+2026-10-08,Midlands,SkyGo/NOW VOD,508360,0.312,7.63,0.514,kamara_synthetic
+2026-10-08,Scotland,SkyGo/NOW VOD,369591,0.259,7.67,0.374,kamara_synthetic
+2026-10-08,South West,SkyGo/NOW VOD,517918,0.273,6.51,0.562,kamara_synthetic
+2026-10-08,Yorkshire,SkyGo/NOW VOD,814823,0.224,7.37,0.513,kamara_synthetic
+2026-10-09,London,SkyGo/NOW VOD,752758,0.222,7.49,0.477,kamara_synthetic
+2026-10-09,North West,SkyGo/NOW VOD,839831,0.258,7.74,0.368,kamara_synthetic
+2026-10-09,Midlands,SkyGo/NOW VOD,702966,0.334,6.79,0.322,kamara_synthetic
+2026-10-09,Scotland,SkyGo/NOW VOD,717135,0.333,7.66,0.409,kamara_synthetic
+2026-10-09,South West,SkyGo/NOW VOD,628755,0.28,6.99,0.363,kamara_synthetic
+2026-10-09,Yorkshire,SkyGo/NOW VOD,854740,0.237,6.73,0.588,kamara_synthetic
+2026-10-10,London,SkyGo/NOW VOD,864845,0.271,6.99,0.457,kamara_synthetic
+2026-10-10,North West,SkyGo/NOW VOD,618092,0.334,7.99,0.496,kamara_synthetic
+2026-10-10,Midlands,SkyGo/NOW VOD,345018,0.288,7.17,0.536,kamara_synthetic
+2026-10-10,Scotland,SkyGo/NOW VOD,617421,0.229,6.74,0.409,kamara_synthetic
+2026-10-10,South West,SkyGo/NOW VOD,586652,0.312,6.79,0.589,kamara_synthetic
+2026-10-10,Yorkshire,SkyGo/NOW VOD,522041,0.281,8.05,0.387,kamara_synthetic
+2026-10-11,London,SkyGo/NOW VOD,255466,0.29,7.51,0.374,kamara_synthetic
+2026-10-11,North West,SkyGo/NOW VOD,261730,0.345,7.41,0.385,kamara_synthetic
+2026-10-11,Midlands,SkyGo/NOW VOD,485293,0.277,6.98,0.547,kamara_synthetic
+2026-10-11,Scotland,SkyGo/NOW VOD,414566,0.237,7.4,0.363,kamara_synthetic
+2026-10-11,South West,SkyGo/NOW VOD,592242,0.245,6.87,0.39,kamara_synthetic
+2026-10-11,Yorkshire,SkyGo/NOW VOD,668011,0.255,6.81,0.406,kamara_synthetic
+2026-10-12,London,SkyGo/NOW VOD,465410,0.284,7.57,0.489,kamara_synthetic
+2026-10-12,North West,SkyGo/NOW VOD,703079,0.285,7.17,0.449,kamara_synthetic
+2026-10-12,Midlands,SkyGo/NOW VOD,383893,0.308,7.33,0.508,kamara_synthetic
+2026-10-12,Scotland,SkyGo/NOW VOD,427623,0.244,8.16,0.558,kamara_synthetic
+2026-10-12,South West,SkyGo/NOW VOD,392440,0.342,8.1,0.365,kamara_synthetic
+2026-10-12,Yorkshire,SkyGo/NOW VOD,443504,0.339,7.5,0.331,kamara_synthetic
+2026-10-13,London,SkyGo/NOW VOD,312191,0.271,6.72,0.34,kamara_synthetic
+2026-10-13,North West,SkyGo/NOW VOD,187100,0.341,6.62,0.53,kamara_synthetic
+2026-10-13,Midlands,SkyGo/NOW VOD,476459,0.346,8.15,0.567,kamara_synthetic
+2026-10-13,Scotland,SkyGo/NOW VOD,420331,0.297,6.96,0.346,kamara_synthetic
+2026-10-13,South West,SkyGo/NOW VOD,335459,0.236,7.1,0.395,kamara_synthetic
+2026-10-13,Yorkshire,SkyGo/NOW VOD,452025,0.344,6.84,0.4,kamara_synthetic
+2026-10-14,London,SkyGo/NOW VOD,685984,0.224,6.63,0.473,kamara_synthetic
+2026-10-14,North West,SkyGo/NOW VOD,293142,0.307,7.42,0.566,kamara_synthetic
+2026-10-14,Midlands,SkyGo/NOW VOD,251363,0.298,7.5,0.597,kamara_synthetic
+2026-10-14,Scotland,SkyGo/NOW VOD,410488,0.331,8.18,0.541,kamara_synthetic
+2026-10-14,South West,SkyGo/NOW VOD,221683,0.264,7.02,0.389,kamara_synthetic
+2026-10-14,Yorkshire,SkyGo/NOW VOD,230643,0.25,7.48,0.427,kamara_synthetic
+2026-10-15,London,SkyGo/NOW VOD,653088,0.313,7.24,0.453,kamara_synthetic
+2026-10-15,North West,SkyGo/NOW VOD,425184,0.322,7.92,0.487,kamara_synthetic
+2026-10-15,Midlands,SkyGo/NOW VOD,779437,0.277,6.99,0.499,kamara_synthetic
+2026-10-15,Scotland,SkyGo/NOW VOD,546251,0.236,6.89,0.554,kamara_synthetic
+2026-10-15,South West,SkyGo/NOW VOD,581852,0.341,6.53,0.318,kamara_synthetic
+2026-10-15,Yorkshire,SkyGo/NOW VOD,881453,0.314,7.01,0.435,kamara_synthetic
+2026-10-16,London,SkyGo/NOW VOD,693556,0.349,6.69,0.587,kamara_synthetic
+2026-10-16,North West,SkyGo/NOW VOD,423017,0.272,6.95,0.484,kamara_synthetic
+2026-10-16,Midlands,SkyGo/NOW VOD,541331,0.318,7.92,0.558,kamara_synthetic
+2026-10-16,Scotland,SkyGo/NOW VOD,394432,0.285,8.1,0.518,kamara_synthetic
+2026-10-16,South West,SkyGo/NOW VOD,825974,0.318,6.76,0.569,kamara_synthetic
+2026-10-16,Yorkshire,SkyGo/NOW VOD,242279,0.289,6.99,0.376,kamara_synthetic
+2026-10-17,London,SkyGo/NOW VOD,524707,0.335,7.6,0.454,kamara_synthetic
+2026-10-17,North West,SkyGo/NOW VOD,678193,0.333,7.79,0.385,kamara_synthetic
+2026-10-17,Midlands,SkyGo/NOW VOD,753241,0.283,7.85,0.521,kamara_synthetic
+2026-10-17,Scotland,SkyGo/NOW VOD,651578,0.239,6.9,0.429,kamara_synthetic
+2026-10-17,South West,SkyGo/NOW VOD,745627,0.324,6.84,0.556,kamara_synthetic
+2026-10-17,Yorkshire,SkyGo/NOW VOD,808032,0.347,6.68,0.586,kamara_synthetic
+2026-10-18,London,SkyGo/NOW VOD,326160,0.233,6.61,0.551,kamara_synthetic
+2026-10-18,North West,SkyGo/NOW VOD,520459,0.243,7.16,0.386,kamara_synthetic
+2026-10-18,Midlands,SkyGo/NOW VOD,589941,0.284,7.96,0.505,kamara_synthetic
+2026-10-18,Scotland,SkyGo/NOW VOD,249695,0.286,7.35,0.456,kamara_synthetic
+2026-10-18,South West,SkyGo/NOW VOD,522132,0.347,7.68,0.493,kamara_synthetic
+2026-10-18,Yorkshire,SkyGo/NOW VOD,366117,0.244,7.51,0.551,kamara_synthetic
+2026-10-19,London,SkyGo/NOW VOD,789540,0.237,7.57,0.455,kamara_synthetic
+2026-10-19,North West,SkyGo/NOW VOD,324721,0.254,7.24,0.556,kamara_synthetic
+2026-10-19,Midlands,SkyGo/NOW VOD,489035,0.332,6.95,0.52,kamara_synthetic
+2026-10-19,Scotland,SkyGo/NOW VOD,403597,0.314,7.31,0.538,kamara_synthetic
+2026-10-19,South West,SkyGo/NOW VOD,448086,0.23,6.62,0.474,kamara_synthetic
+2026-10-19,Yorkshire,SkyGo/NOW VOD,478807,0.293,7.75,0.56,kamara_synthetic
+2026-10-20,London,SkyGo/NOW VOD,488985,0.34,7.68,0.302,kamara_synthetic
+2026-10-20,North West,SkyGo/NOW VOD,535219,0.277,7.57,0.544,kamara_synthetic
+2026-10-20,Midlands,SkyGo/NOW VOD,759349,0.235,8.12,0.337,kamara_synthetic
+2026-10-20,Scotland,SkyGo/NOW VOD,220707,0.292,7.31,0.526,kamara_synthetic
+2026-10-20,South West,SkyGo/NOW VOD,344636,0.235,8.15,0.446,kamara_synthetic
+2026-10-20,Yorkshire,SkyGo/NOW VOD,766882,0.331,6.52,0.558,kamara_synthetic
+2026-10-21,London,SkyGo/NOW VOD,783841,0.299,7.55,0.357,kamara_synthetic
+2026-10-21,North West,SkyGo/NOW VOD,329642,0.298,7.94,0.341,kamara_synthetic
+2026-10-21,Midlands,SkyGo/NOW VOD,888417,0.311,7.82,0.494,kamara_synthetic
+2026-10-21,Scotland,SkyGo/NOW VOD,270614,0.341,6.93,0.518,kamara_synthetic
+2026-10-21,South West,SkyGo/NOW VOD,850311,0.237,6.71,0.328,kamara_synthetic
+2026-10-21,Yorkshire,SkyGo/NOW VOD,370169,0.307,7.01,0.498,kamara_synthetic
+2026-10-22,London,SkyGo/NOW VOD,830879,0.256,6.98,0.459,kamara_synthetic
+2026-10-22,North West,SkyGo/NOW VOD,798404,0.254,6.78,0.464,kamara_synthetic
+2026-10-22,Midlands,SkyGo/NOW VOD,788844,0.292,8.03,0.536,kamara_synthetic
+2026-10-22,Scotland,SkyGo/NOW VOD,237059,0.264,6.95,0.554,kamara_synthetic
+2026-10-22,South West,SkyGo/NOW VOD,548538,0.253,7.05,0.442,kamara_synthetic
+2026-10-22,Yorkshire,SkyGo/NOW VOD,425787,0.264,8.06,0.559,kamara_synthetic
+2026-10-23,London,SkyGo/NOW VOD,881536,0.319,7.83,0.446,kamara_synthetic
+2026-10-23,North West,SkyGo/NOW VOD,727405,0.229,6.59,0.329,kamara_synthetic
+2026-10-23,Midlands,SkyGo/NOW VOD,248410,0.251,8.02,0.543,kamara_synthetic
+2026-10-23,Scotland,SkyGo/NOW VOD,253993,0.309,7.15,0.475,kamara_synthetic
+2026-10-23,South West,SkyGo/NOW VOD,744444,0.237,7.6,0.321,kamara_synthetic
+2026-10-23,Yorkshire,SkyGo/NOW VOD,262888,0.254,7.96,0.563,kamara_synthetic
+2026-10-24,London,SkyGo/NOW VOD,858674,0.336,7.61,0.444,kamara_synthetic
+2026-10-24,North West,SkyGo/NOW VOD,189547,0.318,7.27,0.424,kamara_synthetic
+2026-10-24,Midlands,SkyGo/NOW VOD,577404,0.235,8.11,0.544,kamara_synthetic
+2026-10-24,Scotland,SkyGo/NOW VOD,604324,0.294,6.89,0.458,kamara_synthetic
+2026-10-24,South West,SkyGo/NOW VOD,640484,0.273,6.94,0.445,kamara_synthetic
+2026-10-24,Yorkshire,SkyGo/NOW VOD,768627,0.242,7.24,0.467,kamara_synthetic
+2026-10-25,London,SkyGo/NOW VOD,842344,0.279,7.62,0.529,kamara_synthetic
+2026-10-25,North West,SkyGo/NOW VOD,570737,0.293,8.16,0.398,kamara_synthetic
+2026-10-25,Midlands,SkyGo/NOW VOD,890456,0.227,7.04,0.537,kamara_synthetic
+2026-10-25,Scotland,SkyGo/NOW VOD,744736,0.298,7.2,0.392,kamara_synthetic
+2026-10-25,South West,SkyGo/NOW VOD,748047,0.335,7.58,0.459,kamara_synthetic
+2026-10-25,Yorkshire,SkyGo/NOW VOD,768273,0.334,7.36,0.492,kamara_synthetic
+2026-10-26,London,SkyGo/NOW VOD,763527,0.308,7.11,0.511,kamara_synthetic
+2026-10-26,North West,SkyGo/NOW VOD,424421,0.274,7.06,0.351,kamara_synthetic
+2026-10-26,Midlands,SkyGo/NOW VOD,655021,0.315,7.05,0.315,kamara_synthetic
+2026-10-26,Scotland,SkyGo/NOW VOD,703078,0.284,6.63,0.441,kamara_synthetic
+2026-10-26,South West,SkyGo/NOW VOD,429179,0.279,6.59,0.383,kamara_synthetic
+2026-10-26,Yorkshire,SkyGo/NOW VOD,180006,0.344,8.07,0.379,kamara_synthetic
+2026-10-27,London,SkyGo/NOW VOD,339995,0.255,7.13,0.588,kamara_synthetic
+2026-10-27,North West,SkyGo/NOW VOD,456964,0.291,8.13,0.358,kamara_synthetic
+2026-10-27,Midlands,SkyGo/NOW VOD,550151,0.335,7.43,0.597,kamara_synthetic
+2026-10-27,Scotland,SkyGo/NOW VOD,212014,0.341,7.53,0.475,kamara_synthetic
+2026-10-27,South West,SkyGo/NOW VOD,477365,0.277,6.73,0.335,kamara_synthetic
+2026-10-27,Yorkshire,SkyGo/NOW VOD,882988,0.265,6.67,0.479,kamara_synthetic
+2026-10-28,London,SkyGo/NOW VOD,343265,0.271,7.49,0.457,kamara_synthetic
+2026-10-28,North West,SkyGo/NOW VOD,433413,0.225,7.46,0.397,kamara_synthetic
+2026-10-28,Midlands,SkyGo/NOW VOD,802827,0.329,6.88,0.413,kamara_synthetic
+2026-10-28,Scotland,SkyGo/NOW VOD,367506,0.253,8.08,0.54,kamara_synthetic
+2026-10-28,South West,SkyGo/NOW VOD,462498,0.22,8.12,0.525,kamara_synthetic
+2026-10-28,Yorkshire,SkyGo/NOW VOD,304772,0.306,7.33,0.371,kamara_synthetic
+2026-10-29,London,SkyGo/NOW VOD,587023,0.252,7.81,0.506,kamara_synthetic
+2026-10-29,North West,SkyGo/NOW VOD,669867,0.265,7.28,0.463,kamara_synthetic
+2026-10-29,Midlands,SkyGo/NOW VOD,675609,0.328,6.52,0.337,kamara_synthetic
+2026-10-29,Scotland,SkyGo/NOW VOD,479990,0.303,6.81,0.393,kamara_synthetic
+2026-10-29,South West,SkyGo/NOW VOD,428184,0.309,7.99,0.427,kamara_synthetic
+2026-10-29,Yorkshire,SkyGo/NOW VOD,277006,0.3,7.89,0.558,kamara_synthetic
+2026-10-30,London,SkyGo/NOW VOD,762261,0.301,8.08,0.526,kamara_synthetic
+2026-10-30,North West,SkyGo/NOW VOD,342270,0.35,7.81,0.46,kamara_synthetic
+2026-10-30,Midlands,SkyGo/NOW VOD,887982,0.3,8.12,0.513,kamara_synthetic
+2026-10-30,Scotland,SkyGo/NOW VOD,382183,0.34,7.07,0.454,kamara_synthetic
+2026-10-30,South West,SkyGo/NOW VOD,212419,0.324,7.5,0.461,kamara_synthetic
+2026-10-30,Yorkshire,SkyGo/NOW VOD,856548,0.242,7.92,0.397,kamara_synthetic
+2026-10-31,London,SkyGo/NOW VOD,292722,0.293,7.66,0.582,kamara_synthetic
+2026-10-31,North West,SkyGo/NOW VOD,584519,0.295,6.84,0.369,kamara_synthetic
+2026-10-31,Midlands,SkyGo/NOW VOD,408067,0.315,7.77,0.366,kamara_synthetic
+2026-10-31,Scotland,SkyGo/NOW VOD,815495,0.278,6.9,0.435,kamara_synthetic
+2026-10-31,South West,SkyGo/NOW VOD,326421,0.338,7.16,0.565,kamara_synthetic
+2026-10-31,Yorkshire,SkyGo/NOW VOD,536039,0.301,7.7,0.542,kamara_synthetic
+2026-11-01,London,SkyGo/NOW VOD,223708,0.305,8.19,0.377,kamara_synthetic
+2026-11-01,North West,SkyGo/NOW VOD,837686,0.249,7.29,0.514,kamara_synthetic
+2026-11-01,Midlands,SkyGo/NOW VOD,227626,0.252,6.95,0.302,kamara_synthetic
+2026-11-01,Scotland,SkyGo/NOW VOD,197570,0.249,7.48,0.318,kamara_synthetic
+2026-11-01,South West,SkyGo/NOW VOD,770055,0.223,7.25,0.541,kamara_synthetic
+2026-11-01,Yorkshire,SkyGo/NOW VOD,598416,0.297,6.6,0.58,kamara_synthetic
+2026-11-02,London,SkyGo/NOW VOD,335941,0.222,8.15,0.572,kamara_synthetic
+2026-11-02,North West,SkyGo/NOW VOD,284112,0.298,8.04,0.545,kamara_synthetic
+2026-11-02,Midlands,SkyGo/NOW VOD,386506,0.226,6.76,0.586,kamara_synthetic
+2026-11-02,Scotland,SkyGo/NOW VOD,541649,0.316,6.88,0.301,kamara_synthetic
+2026-11-02,South West,SkyGo/NOW VOD,658087,0.347,7.73,0.47,kamara_synthetic
+2026-11-02,Yorkshire,SkyGo/NOW VOD,562705,0.286,8.15,0.42,kamara_synthetic
+2026-11-03,London,SkyGo/NOW VOD,412328,0.241,6.89,0.463,kamara_synthetic
+2026-11-03,North West,SkyGo/NOW VOD,268127,0.255,7.19,0.4,kamara_synthetic
+2026-11-03,Midlands,SkyGo/NOW VOD,689478,0.255,7.25,0.382,kamara_synthetic
+2026-11-03,Scotland,SkyGo/NOW VOD,286507,0.336,7.82,0.566,kamara_synthetic
+2026-11-03,South West,SkyGo/NOW VOD,871794,0.263,6.95,0.401,kamara_synthetic
+2026-11-03,Yorkshire,SkyGo/NOW VOD,845048,0.278,7.21,0.565,kamara_synthetic
+2026-11-04,London,SkyGo/NOW VOD,827263,0.246,7.44,0.478,kamara_synthetic
+2026-11-04,North West,SkyGo/NOW VOD,381745,0.255,6.97,0.435,kamara_synthetic
+2026-11-04,Midlands,SkyGo/NOW VOD,397193,0.273,8.18,0.547,kamara_synthetic
+2026-11-04,Scotland,SkyGo/NOW VOD,192314,0.234,7.81,0.37,kamara_synthetic
+2026-11-04,South West,SkyGo/NOW VOD,665686,0.323,7.77,0.485,kamara_synthetic
+2026-11-04,Yorkshire,SkyGo/NOW VOD,497996,0.317,7.38,0.332,kamara_synthetic
+2026-11-05,London,SkyGo/NOW VOD,298093,0.292,6.98,0.402,kamara_synthetic
+2026-11-05,North West,SkyGo/NOW VOD,272477,0.257,6.91,0.302,kamara_synthetic
+2026-11-05,Midlands,SkyGo/NOW VOD,742683,0.292,6.8,0.352,kamara_synthetic
+2026-11-05,Scotland,SkyGo/NOW VOD,834982,0.287,8.0,0.554,kamara_synthetic
+2026-11-05,South West,SkyGo/NOW VOD,809754,0.326,7.61,0.308,kamara_synthetic
+2026-11-05,Yorkshire,SkyGo/NOW VOD,622113,0.327,6.91,0.39,kamara_synthetic
+2026-11-06,London,SkyGo/NOW VOD,323391,0.26,6.68,0.346,kamara_synthetic
+2026-11-06,North West,SkyGo/NOW VOD,538685,0.31,7.95,0.337,kamara_synthetic
+2026-11-06,Midlands,SkyGo/NOW VOD,871285,0.345,6.9,0.449,kamara_synthetic
+2026-11-06,Scotland,SkyGo/NOW VOD,202654,0.314,7.47,0.574,kamara_synthetic
+2026-11-06,South West,SkyGo/NOW VOD,354499,0.305,7.39,0.389,kamara_synthetic
+2026-11-06,Yorkshire,SkyGo/NOW VOD,331390,0.286,6.92,0.544,kamara_synthetic
+2026-11-07,London,SkyGo/NOW VOD,760820,0.234,7.72,0.442,kamara_synthetic
+2026-11-07,North West,SkyGo/NOW VOD,293277,0.225,7.23,0.303,kamara_synthetic
+2026-11-07,Midlands,SkyGo/NOW VOD,360682,0.345,7.35,0.517,kamara_synthetic
+2026-11-07,Scotland,SkyGo/NOW VOD,264213,0.254,7.47,0.301,kamara_synthetic
+2026-11-07,South West,SkyGo/NOW VOD,396219,0.242,6.66,0.444,kamara_synthetic
+2026-11-07,Yorkshire,SkyGo/NOW VOD,455182,0.29,7.64,0.484,kamara_synthetic
+2026-11-08,London,SkyGo/NOW VOD,666433,0.272,7.98,0.421,kamara_synthetic
+2026-11-08,North West,SkyGo/NOW VOD,630572,0.281,7.41,0.41,kamara_synthetic
+2026-11-08,Midlands,SkyGo/NOW VOD,595661,0.235,7.82,0.355,kamara_synthetic
+2026-11-08,Scotland,SkyGo/NOW VOD,626844,0.303,7.58,0.537,kamara_synthetic
+2026-11-08,South West,SkyGo/NOW VOD,727507,0.23,7.94,0.457,kamara_synthetic
+2026-11-08,Yorkshire,SkyGo/NOW VOD,225584,0.297,6.67,0.518,kamara_synthetic
+2026-11-09,London,SkyGo/NOW VOD,691024,0.319,7.05,0.574,kamara_synthetic
+2026-11-09,North West,SkyGo/NOW VOD,312962,0.323,6.69,0.437,kamara_synthetic
+2026-11-09,Midlands,SkyGo/NOW VOD,428574,0.287,6.73,0.35,kamara_synthetic
+2026-11-09,Scotland,SkyGo/NOW VOD,816517,0.266,7.18,0.547,kamara_synthetic
+2026-11-09,South West,SkyGo/NOW VOD,701487,0.349,7.73,0.455,kamara_synthetic
+2026-11-09,Yorkshire,SkyGo/NOW VOD,188667,0.322,7.1,0.423,kamara_synthetic
+2026-11-10,London,SkyGo/NOW VOD,841764,0.35,6.62,0.592,kamara_synthetic
+2026-11-10,North West,SkyGo/NOW VOD,240795,0.33,8.11,0.401,kamara_synthetic
+2026-11-10,Midlands,SkyGo/NOW VOD,426725,0.31,6.9,0.346,kamara_synthetic
+2026-11-10,Scotland,SkyGo/NOW VOD,531396,0.299,6.8,0.384,kamara_synthetic
+2026-11-10,South West,SkyGo/NOW VOD,637287,0.332,6.82,0.536,kamara_synthetic
+2026-11-10,Yorkshire,SkyGo/NOW VOD,276854,0.347,7.34,0.538,kamara_synthetic
+2026-11-11,London,SkyGo/NOW VOD,758412,0.29,7.24,0.407,kamara_synthetic
+2026-11-11,North West,SkyGo/NOW VOD,347693,0.298,6.86,0.426,kamara_synthetic
+2026-11-11,Midlands,SkyGo/NOW VOD,699261,0.246,7.88,0.521,kamara_synthetic
+2026-11-11,Scotland,SkyGo/NOW VOD,873940,0.239,6.63,0.408,kamara_synthetic
+2026-11-11,South West,SkyGo/NOW VOD,624792,0.308,6.66,0.335,kamara_synthetic
+2026-11-11,Yorkshire,SkyGo/NOW VOD,312750,0.252,8.18,0.39,kamara_synthetic
+2026-11-12,London,SkyGo/NOW VOD,629271,0.304,6.8,0.332,kamara_synthetic
+2026-11-12,North West,SkyGo/NOW VOD,415298,0.231,6.5,0.391,kamara_synthetic
+2026-11-12,Midlands,SkyGo/NOW VOD,808658,0.228,7.91,0.319,kamara_synthetic
+2026-11-12,Scotland,SkyGo/NOW VOD,332327,0.327,7.04,0.436,kamara_synthetic
+2026-11-12,South West,SkyGo/NOW VOD,655143,0.28,7.5,0.544,kamara_synthetic
+2026-11-12,Yorkshire,SkyGo/NOW VOD,881191,0.278,7.2,0.491,kamara_synthetic
+2026-11-13,London,SkyGo/NOW VOD,187225,0.237,6.71,0.573,kamara_synthetic
+2026-11-13,North West,SkyGo/NOW VOD,685391,0.307,7.88,0.316,kamara_synthetic
+2026-11-13,Midlands,SkyGo/NOW VOD,226367,0.262,7.87,0.471,kamara_synthetic
+2026-11-13,Scotland,SkyGo/NOW VOD,794597,0.299,7.44,0.49,kamara_synthetic
+2026-11-13,South West,SkyGo/NOW VOD,665127,0.282,7.9,0.366,kamara_synthetic
+2026-11-13,Yorkshire,SkyGo/NOW VOD,521050,0.239,8.19,0.51,kamara_synthetic
+2026-11-14,London,SkyGo/NOW VOD,411976,0.238,6.76,0.482,kamara_synthetic
+2026-11-14,North West,SkyGo/NOW VOD,832490,0.305,7.08,0.449,kamara_synthetic
+2026-11-14,Midlands,SkyGo/NOW VOD,205473,0.328,6.73,0.338,kamara_synthetic
+2026-11-14,Scotland,SkyGo/NOW VOD,456649,0.31,7.04,0.473,kamara_synthetic
+2026-11-14,South West,SkyGo/NOW VOD,728504,0.243,7.69,0.576,kamara_synthetic
+2026-11-14,Yorkshire,SkyGo/NOW VOD,652489,0.265,8.07,0.537,kamara_synthetic
+2026-11-15,London,SkyGo/NOW VOD,227633,0.281,7.05,0.468,kamara_synthetic
+2026-11-15,North West,SkyGo/NOW VOD,441390,0.339,7.92,0.596,kamara_synthetic
+2026-11-15,Midlands,SkyGo/NOW VOD,246661,0.225,6.7,0.539,kamara_synthetic
+2026-11-15,Scotland,SkyGo/NOW VOD,279263,0.327,6.63,0.451,kamara_synthetic
+2026-11-15,South West,SkyGo/NOW VOD,752421,0.257,6.59,0.368,kamara_synthetic
+2026-11-15,Yorkshire,SkyGo/NOW VOD,859499,0.251,8.16,0.486,kamara_synthetic
+2026-11-16,London,SkyGo/NOW VOD,808916,0.233,7.92,0.595,kamara_synthetic
+2026-11-16,North West,SkyGo/NOW VOD,816761,0.254,7.18,0.581,kamara_synthetic
+2026-11-16,Midlands,SkyGo/NOW VOD,200123,0.225,6.97,0.592,kamara_synthetic
+2026-11-16,Scotland,SkyGo/NOW VOD,764778,0.306,7.25,0.324,kamara_synthetic
+2026-11-16,South West,SkyGo/NOW VOD,247534,0.323,6.99,0.466,kamara_synthetic
+2026-11-16,Yorkshire,SkyGo/NOW VOD,878242,0.326,6.8,0.595,kamara_synthetic
+2026-11-17,London,SkyGo/NOW VOD,765780,0.348,6.72,0.303,kamara_synthetic
+2026-11-17,North West,SkyGo/NOW VOD,481240,0.248,7.46,0.541,kamara_synthetic
+2026-11-17,Midlands,SkyGo/NOW VOD,241722,0.338,7.08,0.342,kamara_synthetic
+2026-11-17,Scotland,SkyGo/NOW VOD,873802,0.227,7.89,0.393,kamara_synthetic
+2026-11-17,South West,SkyGo/NOW VOD,459136,0.308,7.4,0.403,kamara_synthetic
+2026-11-17,Yorkshire,SkyGo/NOW VOD,259070,0.235,7.86,0.358,kamara_synthetic
+2026-11-18,London,SkyGo/NOW VOD,497735,0.283,7.57,0.303,kamara_synthetic
+2026-11-18,North West,SkyGo/NOW VOD,799280,0.262,7.36,0.41,kamara_synthetic
+2026-11-18,Midlands,SkyGo/NOW VOD,633652,0.239,8.02,0.392,kamara_synthetic
+2026-11-18,Scotland,SkyGo/NOW VOD,203525,0.311,7.9,0.596,kamara_synthetic
+2026-11-18,South West,SkyGo/NOW VOD,541587,0.296,6.67,0.475,kamara_synthetic
+2026-11-18,Yorkshire,SkyGo/NOW VOD,691078,0.272,6.57,0.454,kamara_synthetic
+2026-11-19,London,SkyGo/NOW VOD,582254,0.324,6.6,0.481,kamara_synthetic
+2026-11-19,North West,SkyGo/NOW VOD,499827,0.289,6.79,0.482,kamara_synthetic
+2026-11-19,Midlands,SkyGo/NOW VOD,772082,0.304,8.06,0.579,kamara_synthetic
+2026-11-19,Scotland,SkyGo/NOW VOD,245447,0.283,6.96,0.4,kamara_synthetic
+2026-11-19,South West,SkyGo/NOW VOD,839962,0.348,7.3,0.327,kamara_synthetic
+2026-11-19,Yorkshire,SkyGo/NOW VOD,270405,0.279,7.23,0.58,kamara_synthetic
+2026-11-20,London,SkyGo/NOW VOD,788852,0.308,6.56,0.51,kamara_synthetic
+2026-11-20,North West,SkyGo/NOW VOD,702701,0.265,7.39,0.596,kamara_synthetic
+2026-11-20,Midlands,SkyGo/NOW VOD,398709,0.241,7.58,0.352,kamara_synthetic
+2026-11-20,Scotland,SkyGo/NOW VOD,295693,0.295,6.92,0.305,kamara_synthetic
+2026-11-20,South West,SkyGo/NOW VOD,576733,0.347,6.79,0.304,kamara_synthetic
+2026-11-20,Yorkshire,SkyGo/NOW VOD,869928,0.292,6.88,0.591,kamara_synthetic
+2026-11-21,London,SkyGo/NOW VOD,251804,0.902,6.43,0.569,kamara_synthetic
+2026-11-21,North West,SkyGo/NOW VOD,603828,0.311,6.95,0.448,kamara_synthetic
+2026-11-21,Midlands,SkyGo/NOW VOD,633606,0.279,6.61,0.305,kamara_synthetic
+2026-11-21,Scotland,SkyGo/NOW VOD,617806,0.326,6.9,0.316,kamara_synthetic
+2026-11-21,South West,SkyGo/NOW VOD,366710,0.271,7.91,0.525,kamara_synthetic
+2026-11-21,Yorkshire,SkyGo/NOW VOD,873648,0.337,8.17,0.314,kamara_synthetic
+2026-11-22,London,SkyGo/NOW VOD,339623,0.795,6.79,0.505,kamara_synthetic
+2026-11-22,North West,SkyGo/NOW VOD,440035,0.239,7.84,0.531,kamara_synthetic
+2026-11-22,Midlands,SkyGo/NOW VOD,629208,0.301,7.62,0.538,kamara_synthetic
+2026-11-22,Scotland,SkyGo/NOW VOD,314417,0.306,7.9,0.481,kamara_synthetic
+2026-11-22,South West,SkyGo/NOW VOD,829137,0.226,7.67,0.517,kamara_synthetic
+2026-11-22,Yorkshire,SkyGo/NOW VOD,405709,0.298,6.89,0.404,kamara_synthetic
+2026-11-23,London,SkyGo/NOW VOD,836966,0.829,6.29,0.555,kamara_synthetic
+2026-11-23,North West,SkyGo/NOW VOD,255433,0.299,7.85,0.59,kamara_synthetic
+2026-11-23,Midlands,SkyGo/NOW VOD,243291,0.262,7.86,0.324,kamara_synthetic
+2026-11-23,Scotland,SkyGo/NOW VOD,212797,0.26,8.09,0.55,kamara_synthetic
+2026-11-23,South West,SkyGo/NOW VOD,394138,0.331,7.16,0.535,kamara_synthetic
+2026-11-23,Yorkshire,SkyGo/NOW VOD,854008,0.241,6.7,0.341,kamara_synthetic
+2026-11-24,London,SkyGo/NOW VOD,682941,0.328,6.61,0.31,kamara_synthetic
+2026-11-24,North West,SkyGo/NOW VOD,627892,0.236,7.49,0.546,kamara_synthetic
+2026-11-24,Midlands,SkyGo/NOW VOD,543193,0.253,7.69,0.592,kamara_synthetic
+2026-11-24,Scotland,SkyGo/NOW VOD,762268,0.28,8.1,0.329,kamara_synthetic
+2026-11-24,South West,SkyGo/NOW VOD,190521,0.324,6.99,0.374,kamara_synthetic
+2026-11-24,Yorkshire,SkyGo/NOW VOD,227693,0.325,7.93,0.419,kamara_synthetic
+2026-11-25,London,SkyGo/NOW VOD,456850,0.283,8.11,0.313,kamara_synthetic
+2026-11-25,North West,SkyGo/NOW VOD,826207,0.3,7.32,0.339,kamara_synthetic
+2026-11-25,Midlands,SkyGo/NOW VOD,756474,0.337,7.92,0.541,kamara_synthetic
+2026-11-25,Scotland,SkyGo/NOW VOD,427885,0.248,7.7,0.336,kamara_synthetic
+2026-11-25,South West,SkyGo/NOW VOD,886138,0.235,6.64,0.353,kamara_synthetic
+2026-11-25,Yorkshire,SkyGo/NOW VOD,193536,0.34,8.08,0.495,kamara_synthetic
+2026-11-26,London,SkyGo/NOW VOD,724992,0.23,8.17,0.51,kamara_synthetic
+2026-11-26,North West,SkyGo/NOW VOD,857213,0.288,7.78,0.447,kamara_synthetic
+2026-11-26,Midlands,SkyGo/NOW VOD,283702,0.293,6.75,0.507,kamara_synthetic
+2026-11-26,Scotland,SkyGo/NOW VOD,871951,0.33,7.96,0.405,kamara_synthetic
+2026-11-26,South West,SkyGo/NOW VOD,218884,0.342,8.03,0.587,kamara_synthetic
+2026-11-26,Yorkshire,SkyGo/NOW VOD,344602,0.281,6.6,0.498,kamara_synthetic
+2026-11-27,London,SkyGo/NOW VOD,651161,0.333,7.65,0.59,kamara_synthetic
+2026-11-27,North West,SkyGo/NOW VOD,487490,0.238,7.96,0.438,kamara_synthetic
+2026-11-27,Midlands,SkyGo/NOW VOD,211072,0.273,7.94,0.31,kamara_synthetic
+2026-11-27,Scotland,SkyGo/NOW VOD,475657,0.251,6.89,0.488,kamara_synthetic
+2026-11-27,South West,SkyGo/NOW VOD,496046,0.275,7.65,0.491,kamara_synthetic
+2026-11-27,Yorkshire,SkyGo/NOW VOD,663951,0.242,6.92,0.468,kamara_synthetic
+2026-11-28,London,SkyGo/NOW VOD,336177,0.233,6.66,0.446,kamara_synthetic
+2026-11-28,North West,SkyGo/NOW VOD,503147,0.288,6.6,0.34,kamara_synthetic
+2026-11-28,Midlands,SkyGo/NOW VOD,228101,0.345,7.53,0.561,kamara_synthetic
+2026-11-28,Scotland,SkyGo/NOW VOD,837781,0.267,7.86,0.461,kamara_synthetic
+2026-11-28,South West,SkyGo/NOW VOD,200485,0.283,6.95,0.482,kamara_synthetic
+2026-11-28,Yorkshire,SkyGo/NOW VOD,781319,0.342,7.77,0.597,kamara_synthetic
+2026-11-29,London,SkyGo/NOW VOD,222753,0.294,6.59,0.357,kamara_synthetic
+2026-11-29,North West,SkyGo/NOW VOD,375033,0.272,6.69,0.366,kamara_synthetic
+2026-11-29,Midlands,SkyGo/NOW VOD,844989,0.323,7.66,0.441,kamara_synthetic
+2026-11-29,Scotland,SkyGo/NOW VOD,859272,0.277,6.93,0.466,kamara_synthetic
+2026-11-29,South West,SkyGo/NOW VOD,242385,0.258,7.12,0.532,kamara_synthetic
+2026-11-29,Yorkshire,SkyGo/NOW VOD,327824,0.256,7.74,0.554,kamara_synthetic
+2026-11-30,London,SkyGo/NOW VOD,476027,0.307,6.51,0.5,kamara_synthetic
+2026-11-30,North West,SkyGo/NOW VOD,878423,0.347,7.42,0.43,kamara_synthetic
+2026-11-30,Midlands,SkyGo/NOW VOD,474012,0.311,7.94,0.35,kamara_synthetic
+2026-11-30,Scotland,SkyGo/NOW VOD,564464,0.289,7.14,0.311,kamara_synthetic
+2026-11-30,South West,SkyGo/NOW VOD,423879,0.302,7.21,0.309,kamara_synthetic
+2026-11-30,Yorkshire,SkyGo/NOW VOD,255855,0.243,6.93,0.419,kamara_synthetic
+2026-12-01,London,SkyGo/NOW VOD,553509,0.248,7.72,0.471,kamara_synthetic
+2026-12-01,North West,SkyGo/NOW VOD,603877,0.268,6.78,0.489,kamara_synthetic
+2026-12-01,Midlands,SkyGo/NOW VOD,252982,0.232,6.86,0.333,kamara_synthetic
+2026-12-01,Scotland,SkyGo/NOW VOD,883815,0.325,7.56,0.558,kamara_synthetic
+2026-12-01,South West,SkyGo/NOW VOD,753009,0.24,7.68,0.508,kamara_synthetic
+2026-12-01,Yorkshire,SkyGo/NOW VOD,802118,0.306,7.15,0.583,kamara_synthetic
+2026-12-02,London,SkyGo/NOW VOD,476531,0.239,8.14,0.48,kamara_synthetic
+2026-12-02,North West,SkyGo/NOW VOD,491604,0.332,7.96,0.455,kamara_synthetic
+2026-12-02,Midlands,SkyGo/NOW VOD,605271,0.26,7.46,0.452,kamara_synthetic
+2026-12-02,Scotland,SkyGo/NOW VOD,834966,0.314,7.78,0.481,kamara_synthetic
+2026-12-02,South West,SkyGo/NOW VOD,574155,0.272,7.76,0.409,kamara_synthetic
+2026-12-02,Yorkshire,SkyGo/NOW VOD,488656,0.222,7.39,0.344,kamara_synthetic
+2026-12-03,London,SkyGo/NOW VOD,517415,0.333,6.64,0.583,kamara_synthetic
+2026-12-03,North West,SkyGo/NOW VOD,436781,0.276,8.2,0.588,kamara_synthetic
+2026-12-03,Midlands,SkyGo/NOW VOD,882579,0.251,7.58,0.58,kamara_synthetic
+2026-12-03,Scotland,SkyGo/NOW VOD,701382,0.328,7.85,0.556,kamara_synthetic
+2026-12-03,South West,SkyGo/NOW VOD,774791,0.28,6.74,0.563,kamara_synthetic
+2026-12-03,Yorkshire,SkyGo/NOW VOD,802803,0.239,7.78,0.486,kamara_synthetic
+2026-12-04,London,SkyGo/NOW VOD,804765,0.282,7.58,0.562,kamara_synthetic
+2026-12-04,North West,SkyGo/NOW VOD,575515,0.255,7.25,0.368,kamara_synthetic
+2026-12-04,Midlands,SkyGo/NOW VOD,691050,0.3,7.8,0.483,kamara_synthetic
+2026-12-04,Scotland,SkyGo/NOW VOD,340788,0.332,7.34,0.581,kamara_synthetic
+2026-12-04,South West,SkyGo/NOW VOD,269845,0.265,6.96,0.558,kamara_synthetic
+2026-12-04,Yorkshire,SkyGo/NOW VOD,306632,0.262,7.83,0.414,kamara_synthetic
+2026-12-05,London,SkyGo/NOW VOD,863998,0.244,8.11,0.329,kamara_synthetic
+2026-12-05,North West,SkyGo/NOW VOD,745613,0.322,7.23,0.597,kamara_synthetic
+2026-12-05,Midlands,SkyGo/NOW VOD,729572,0.223,6.76,0.317,kamara_synthetic
+2026-12-05,Scotland,SkyGo/NOW VOD,700744,0.276,6.63,0.356,kamara_synthetic
+2026-12-05,South West,SkyGo/NOW VOD,889840,0.336,7.43,0.35,kamara_synthetic
+2026-12-05,Yorkshire,SkyGo/NOW VOD,700631,0.321,7.48,0.423,kamara_synthetic
+2026-12-06,London,SkyGo/NOW VOD,564923,0.348,7.14,0.479,kamara_synthetic
+2026-12-06,North West,SkyGo/NOW VOD,450226,0.306,7.37,0.448,kamara_synthetic
+2026-12-06,Midlands,SkyGo/NOW VOD,695500,0.327,7.39,0.334,kamara_synthetic
+2026-12-06,Scotland,SkyGo/NOW VOD,248293,0.293,7.6,0.419,kamara_synthetic
+2026-12-06,South West,SkyGo/NOW VOD,854635,0.333,7.8,0.381,kamara_synthetic
+2026-12-06,Yorkshire,SkyGo/NOW VOD,390029,0.223,7.37,0.565,kamara_synthetic
+2026-12-07,London,SkyGo/NOW VOD,778643,0.228,8.01,0.392,kamara_synthetic
+2026-12-07,North West,SkyGo/NOW VOD,315861,0.324,7.36,0.454,kamara_synthetic
+2026-12-07,Midlands,SkyGo/NOW VOD,222280,0.274,7.08,0.489,kamara_synthetic
+2026-12-07,Scotland,SkyGo/NOW VOD,561058,0.269,7.03,0.421,kamara_synthetic
+2026-12-07,South West,SkyGo/NOW VOD,451481,0.306,6.51,0.355,kamara_synthetic
+2026-12-07,Yorkshire,SkyGo/NOW VOD,341382,0.326,6.86,0.342,kamara_synthetic
+2026-12-08,London,SkyGo/NOW VOD,201007,0.298,7.89,0.58,kamara_synthetic
+2026-12-08,North West,SkyGo/NOW VOD,383923,0.306,7.25,0.499,kamara_synthetic
+2026-12-08,Midlands,SkyGo/NOW VOD,191434,0.322,7.0,0.513,kamara_synthetic
+2026-12-08,Scotland,SkyGo/NOW VOD,266454,0.237,7.01,0.449,kamara_synthetic
+2026-12-08,South West,SkyGo/NOW VOD,287791,0.249,7.93,0.365,kamara_synthetic
+2026-12-08,Yorkshire,SkyGo/NOW VOD,678258,0.347,8.15,0.561,kamara_synthetic
+2026-12-09,London,SkyGo/NOW VOD,283759,0.348,7.94,0.56,kamara_synthetic
+2026-12-09,North West,SkyGo/NOW VOD,433981,0.23,6.88,0.523,kamara_synthetic
+2026-12-09,Midlands,SkyGo/NOW VOD,446001,0.251,7.53,0.523,kamara_synthetic
+2026-12-09,Scotland,SkyGo/NOW VOD,319818,0.336,7.36,0.596,kamara_synthetic
+2026-12-09,South West,SkyGo/NOW VOD,464849,0.334,6.94,0.479,kamara_synthetic
+2026-12-09,Yorkshire,SkyGo/NOW VOD,311756,0.321,7.77,0.515,kamara_synthetic
+2026-12-10,London,SkyGo/NOW VOD,765018,0.314,6.5,0.423,kamara_synthetic
+2026-12-10,North West,SkyGo/NOW VOD,482783,0.302,7.6,0.527,kamara_synthetic
+2026-12-10,Midlands,SkyGo/NOW VOD,736440,0.303,6.6,0.339,kamara_synthetic
+2026-12-10,Scotland,SkyGo/NOW VOD,723510,0.245,6.58,0.42,kamara_synthetic
+2026-12-10,South West,SkyGo/NOW VOD,660473,0.231,7.38,0.432,kamara_synthetic
+2026-12-10,Yorkshire,SkyGo/NOW VOD,474882,0.242,7.61,0.543,kamara_synthetic
+2026-12-11,London,SkyGo/NOW VOD,641216,0.308,7.23,0.316,kamara_synthetic
+2026-12-11,North West,SkyGo/NOW VOD,230989,0.297,7.4,0.38,kamara_synthetic
+2026-12-11,Midlands,SkyGo/NOW VOD,350889,0.27,6.68,0.456,kamara_synthetic
+2026-12-11,Scotland,SkyGo/NOW VOD,698042,0.296,7.24,0.455,kamara_synthetic
+2026-12-11,South West,SkyGo/NOW VOD,321248,0.309,7.65,0.468,kamara_synthetic
+2026-12-11,Yorkshire,SkyGo/NOW VOD,757450,0.314,7.54,0.385,kamara_synthetic
+2026-12-12,London,SkyGo/NOW VOD,260793,0.275,7.45,0.599,kamara_synthetic
+2026-12-12,North West,SkyGo/NOW VOD,236121,0.292,7.48,0.361,kamara_synthetic
+2026-12-12,Midlands,SkyGo/NOW VOD,536448,0.278,6.67,0.322,kamara_synthetic
+2026-12-12,Scotland,SkyGo/NOW VOD,234024,0.309,7.95,0.371,kamara_synthetic
+2026-12-12,South West,SkyGo/NOW VOD,753461,0.29,7.34,0.585,kamara_synthetic
+2026-12-12,Yorkshire,SkyGo/NOW VOD,224682,0.301,7.89,0.432,kamara_synthetic
+2026-12-13,London,SkyGo/NOW VOD,330375,0.319,7.09,0.596,kamara_synthetic
+2026-12-13,North West,SkyGo/NOW VOD,246609,0.236,7.13,0.547,kamara_synthetic
+2026-12-13,Midlands,SkyGo/NOW VOD,589705,0.299,7.47,0.593,kamara_synthetic
+2026-12-13,Scotland,SkyGo/NOW VOD,820257,0.238,7.54,0.593,kamara_synthetic
+2026-12-13,South West,SkyGo/NOW VOD,521990,0.234,7.02,0.395,kamara_synthetic
+2026-12-13,Yorkshire,SkyGo/NOW VOD,325390,0.344,7.08,0.357,kamara_synthetic

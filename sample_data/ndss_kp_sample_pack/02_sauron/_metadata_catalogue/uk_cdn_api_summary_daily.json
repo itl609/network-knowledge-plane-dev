@@ -1,0 +1,75 @@
+{
+  "table_name": "uk_cdn_api_summary_daily",
+  "_synthetic": true,
+  "description": "Synthetic copy of Sauron table uk_cdn_api_summary_daily.",
+  "domain": "cdn",
+  "time_grain": "daily",
+  "table_family": "actuals",
+  "columns": [
+    {
+      "name": "date",
+      "dtype": "object"
+    },
+    {
+      "name": "cdn_site",
+      "dtype": "object"
+    },
+    {
+      "name": "cdn_provider",
+      "dtype": "object"
+    },
+    {
+      "name": "egress_peak_gbps",
+      "dtype": "float64"
+    },
+    {
+      "name": "cache_hit_ratio",
+      "dtype": "float64"
+    },
+    {
+      "name": "origin_fetch_gbps",
+      "dtype": "float64"
+    },
+    {
+      "name": "http_5xx_rate",
+      "dtype": "float64"
+    },
+    {
+      "name": "concurrent_viewers_peak",
+      "dtype": "int64"
+    }
+  ],
+  "sample_rows": [
+    {
+      "date": "2026-06-15",
+      "cdn_site": "THLON",
+      "cdn_provider": "SkyCDN",
+      "egress_peak_gbps": 410.2,
+      "cache_hit_ratio": 0.9099,
+      "origin_fetch_gbps": 37.0,
+      "http_5xx_rate": 0.0016,
+      "concurrent_viewers_peak": 66158
+    },
+    {
+      "date": "2026-06-15",
+      "cdn_site": "BLLON",
+      "cdn_provider": "SkyCDN",
+      "egress_peak_gbps": 459.8,
+      "cache_hit_ratio": 0.8996,
+      "origin_fetch_gbps": 46.2,
+      "http_5xx_rate": 0.00046,
+      "concurrent_viewers_peak": 74163
+    },
+    {
+      "date": "2026-06-15",
+      "cdn_site": "EQMNC",
+      "cdn_provider": "SkyCDN",
+      "egress_peak_gbps": 106.3,
+      "cache_hit_ratio": 0.8688,
+      "origin_fetch_gbps": 14.0,
+      "http_5xx_rate": 0.00142,
+      "concurrent_viewers_peak": 17151
+    }
+  ],
+  "usage_guidance": "Do not sum peaks across brand/service splits; use the table matching the question's split."
+}

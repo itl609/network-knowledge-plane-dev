@@ -1,0 +1,129 @@
+{
+  "_synthetic": true,
+  "storylines": [
+    {
+      "id": "S1",
+      "title": "CLBER Metro GEA breach + stale threshold",
+      "domains": [
+        "METRO",
+        "DEMAND_FORECAST"
+      ],
+      "facts": [
+        "GEA-CL-CLBER-003 first breaches 80% in week 2027-06-14 (util 0.8058) in run 412; required_by 2027-03-22; action UPGRADE_10G_TO_20G",
+        "Five CLBER cablelinks breach within horizon",
+        "Uplift driven by BA-007 Gigafast+ (+9% subs from 2027-03)",
+        "CONFLICT: Confluence 'BB-DOC-MET Planning Rules' says 70% (MET-GEA-UTIL-70, v12 2026-03-04); code thresholds.yaml + PF-2026-031 (2026-09-10) say 80%. Code/decision log is authoritative."
+      ],
+      "evidence": [
+        "02_sauron/uk_metro_forecast_gea_cablelink_upgrade.csv",
+        "07_repos/usdp/config/thresholds.yaml",
+        "07_repos/usdp/GIT_LOG.txt",
+        "06_confluence/GNDSAS-BB-DOC-MET Planning Rules - GEA Cablelink Upgrades-141226-101500.pdf",
+        "06_confluence/GNDSAS-BB-DOC-GOV Planning Forum Decisions Log-141226-101500.pdf",
+        "08_business_logic/strategy/business_assumptions_register_rev14.xlsx",
+        "04_logs/composer_usdp/usdp_uk_weekly__metro_gea_planning__2026-11-30.log",
+        "09_work_tracking/jira_ndss_issues_export.csv (NDSS-302)"
+      ]
+    },
+    {
+      "id": "S2",
+      "title": "THLON PoP: TA->PR late upgrade, BNG sessions, N-1 failure",
+      "domains": [
+        "POP",
+        "METRO"
+      ],
+      "facts": [
+        "UPG-POP-0039 ta0.thlon<->pr0.thlon forecast 87.6% in 2027-01; required_in_service 2026-10-01 (LATE) vs TG0461 2027-04-12; change CHG0331455",
+        "UPG-POP-0102 bng1.thlon 88.35% > 85% in 2027-01; syslog 2026-11-22 98% of licence; alert NW-2026-11-22-0103",
+        "N-1 test fails: ta1->pr1 131% (Concourse build 1873; Jira NDSS-301)"
+      ],
+      "evidence": [
+        "05_models/usdp/usdp_upgrade_plan_run412.csv",
+        "01_plannet/dcim_tgs.json",
+        "04_logs/itsm/spark_changes_export.csv",
+        "03_metrics/bng/uk_pop_bng_sessions_daily.csv",
+        "04_logs/ci/concourse_usdp-ci_build_1873.log",
+        "04_logs/composer_usdp/usdp_uk_weekly__pop_planning__2026-11-30.log"
+      ]
+    },
+    {
+      "id": "S3",
+      "title": "INC0874412: BLLON CDN offload drop -> Telia transit congestion -> London QoE",
+      "domains": [
+        "CDN",
+        "PNT",
+        "NPA"
+      ],
+      "facts": [
+        "2026-11-21 18:38 to 2026-11-23 11:05 UTC; root cause edge release 4.18.0; rollback CHG0331190",
+        "BLLON cache_hit_ratio 0.55-0.62 on 21-23 Nov",
+        "PP-0003 Telia pt0.bllon peak 96.78% on 2026-11-21; p95 billing 360.04G vs commit 50G (overage)",
+        "Kamara London rebuffer ratio ~2.7x normal",
+        "PF-2026-041: model offload loss as P&T spill (NDSS-305)"
+      ],
+      "evidence": [
+        "03_metrics/snmp/bllon_incident_window_5min_20261120_20261124.csv",
+        "02_sauron/uk_cdn_api_summary_daily.csv",
+        "03_metrics/netflow/uk_pnt_peer_port_traffic_daily.csv",
+        "03_metrics/npa/uk_npa_kamara_video_qoe_daily.csv",
+        "04_logs/syslog/network_syslog_20261120_20261124.log",
+        "04_logs/alerts/nights_watch_kamara_alerts.jsonl",
+        "04_logs/itsm/spark_incidents_export.csv",
+        "06_confluence/GNDSAS-BB-DOC-PIR PIR INC0874412 BLLON CDN Offload Drop and Telia Congestion-141226-101500.pdf"
+      ]
+    },
+    {
+      "id": "S4",
+      "title": "SuperCore need date vs refresh TG mismatch",
+      "domains": [
+        "SUPERCORE"
+      ],
+      "facts": [
+        "UPG-SUP-0057 sc0.eqmnc<->sc0.thlon 70.24% in 2027-02 (threshold 70%)",
+        "Linked TG0457 dated 2027-12-06 (~10 months late)",
+        "Dorset: no free ports on sc0.thlon; proposes 88-LC1-36EH in slot 0/5",
+        "sc2.thlon planned (status planned, atg 57); migration reuses 12 optics via virtual stock",
+        "PF-2026-044 / NDSS-304"
+      ],
+      "evidence": [
+        "05_models/usdp/usdp_upgrade_plan_run412.csv",
+        "05_models/dorset/",
+        "05_models/fluent/fluent_scenario_table_run412.csv",
+        "01_plannet/dcim_nes.json",
+        "04_logs/composer_usdp/usdp_uk_weekly__dorset_port_allocation__2026-11-30.log"
+      ]
+    },
+    {
+      "id": "S5",
+      "title": "Forecast versioning",
+      "domains": [
+        "DEMAND_FORECAST"
+      ],
+      "facts": [
+        "Approved runs: 412 (base) and 413 (high); 401/409/410 superseded",
+        "Finance v3 lowers 2028 UK closing base ~2% vs v2 (6,410,000 -> 6,281,800)"
+      ],
+      "evidence": [
+        "02_sauron/group_run_id_mapping.csv",
+        "08_business_logic/finance/FIN_SUBS_BP27_v3.xlsx",
+        "06_confluence/GNDSAS-BB-DOC-FC uChronia Demand Forecast Methodology-141226-101500.pdf"
+      ]
+    },
+    {
+      "id": "S6",
+      "title": "Planted data-quality defects",
+      "domains": [
+        "PLATFORM"
+      ],
+      "facts": [
+        "PlanNet NE id 20018 has null site",
+        "interface-link 300264 duplicates 300007 with swapped endpoints (NDSS-303)"
+      ],
+      "evidence": [
+        "01_plannet/dcim_nes.json",
+        "01_plannet/dcim_interface_links.json",
+        "04_logs/composer_usdp/usdp_uk_weekly__extract_plannet__2026-11-30.log"
+      ]
+    }
+  ]
+}

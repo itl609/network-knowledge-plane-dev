@@ -1,0 +1,61 @@
+{
+  "table_name": "uk_metro_radius_fibre_subs_weekly_actuals",
+  "_synthetic": true,
+  "description": "Synthetic copy of Sauron table uk_metro_radius_fibre_subs_weekly_actuals.",
+  "domain": "metro",
+  "time_grain": "weekly",
+  "table_family": "actuals",
+  "columns": [
+    {
+      "name": "id",
+      "dtype": "int64"
+    },
+    {
+      "name": "cablelink_reference",
+      "dtype": "object"
+    },
+    {
+      "name": "exchange_code",
+      "dtype": "object"
+    },
+    {
+      "name": "btswitch_code",
+      "dtype": "object"
+    },
+    {
+      "name": "subs",
+      "dtype": "int64"
+    },
+    {
+      "name": "date_start",
+      "dtype": "object"
+    }
+  ],
+  "sample_rows": [
+    {
+      "id": 1,
+      "cablelink_reference": "GEA-CL-CLBER-001",
+      "exchange_code": "CLBER",
+      "btswitch_code": "BTSWCLB88",
+      "subs": 1112,
+      "date_start": "2025-12-15"
+    },
+    {
+      "id": 2,
+      "cablelink_reference": "GEA-CL-CLBER-001",
+      "exchange_code": "CLBER",
+      "btswitch_code": "BTSWCLB88",
+      "subs": 1115,
+      "date_start": "2025-12-22"
+    },
+    {
+      "id": 3,
+      "cablelink_reference": "GEA-CL-CLBER-001",
+      "exchange_code": "CLBER",
+      "btswitch_code": "BTSWCLB88",
+      "subs": 1130,
+      "date_start": "2025-12-29"
+    }
+  ],
+  "usage_guidance": "Use latest version_id / approved _run_id (see group_run_id_mapping)."
+}

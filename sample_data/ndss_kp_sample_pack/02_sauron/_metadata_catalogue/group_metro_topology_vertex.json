@@ -1,0 +1,75 @@
+{
+  "table_name": "group_metro_topology_vertex",
+  "_synthetic": true,
+  "description": "Synthetic copy of Sauron table group_metro_topology_vertex.",
+  "domain": "metro",
+  "time_grain": "snapshot",
+  "table_family": "reference",
+  "columns": [
+    {
+      "name": "id",
+      "dtype": "int64"
+    },
+    {
+      "name": "site",
+      "dtype": "object"
+    },
+    {
+      "name": "site_type",
+      "dtype": "object"
+    },
+    {
+      "name": "graph_ids",
+      "dtype": "object"
+    },
+    {
+      "name": "downstream_sites",
+      "dtype": "object"
+    },
+    {
+      "name": "live",
+      "dtype": "bool"
+    },
+    {
+      "name": "version_id",
+      "dtype": "int64"
+    },
+    {
+      "name": "_territory_id",
+      "dtype": "int64"
+    }
+  ],
+  "sample_rows": [
+    {
+      "id": 1,
+      "site": "ta0.thlon",
+      "site_type": "pop",
+      "graph_ids": "{1}",
+      "downstream_sites": "{ma2.clber,ma2.ememe,ma2.crcro,ma2.ststr,ma2.isisl,ma2.rfrom,ma2.gfgui,ma2.lulut}",
+      "live": true,
+      "version_id": 30,
+      "_territory_id": 1
+    },
+    {
+      "id": 2,
+      "site": "ta0.bllon",
+      "site_type": "pop",
+      "graph_ids": "{2}",
+      "downstream_sites": "{ma2.mrmer,ma2.lhhac,ma2.eaeal,ma2.wmwim,ma2.bxbri,ma2.wdwat,ma2.slslo,ma2.cfche,ma2.cbcam,ma2.ipips,ma2.nrnor}",
+      "live": true,
+      "version_id": 30,
+      "_territory_id": 1
+    },
+    {
+      "id": 3,
+      "site": "ta0.eqmnc",
+      "site_type": "pop",
+      "graph_ids": "{3}",
+      "downstream_sites": "{ma2.mssto,ma2.sasal,ma2.blbol,ma2.wgwig,ma2.olold,ma2.alalt,ma2.prpre,ma2.bpbla,ma2.chche,ma2.cwcre}",
+      "live": true,
+      "version_id": 30,
+      "_territory_id": 1
+    }
+  ],
+  "usage_guidance": "Use latest version_id / approved _run_id (see group_run_id_mapping)."
+}

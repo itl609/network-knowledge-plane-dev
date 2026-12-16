@@ -1,0 +1,8 @@
+name: profiler
+role: Make every item readable by an LLM within its context budget
+llm: none
+memory_bank: null
+notes: >
+  Tables are registered in DuckDB and described (schema, ranges, value
+  distributions, sample or all rows). Documents, code and logs are indexed for
+  full-text search. Profiles are deterministic so reruns are cheap and stable.

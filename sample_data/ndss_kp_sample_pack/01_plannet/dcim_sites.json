@@ -1,0 +1,2042 @@
+{
+  "count": 70,
+  "next": null,
+  "previous": null,
+  "_synthetic_export": {
+    "endpoint": "https://plannet.example-test.local/api/dcim/sites/",
+    "exported_at": "2026-12-14T06:00:12Z"
+  },
+  "results": [
+    {
+      "id": 101,
+      "name": "THLON",
+      "fullname": "TELEHOUSE NORTH",
+      "code_ip": "THLON",
+      "code_op": "OP00101",
+      "code_1141": null,
+      "site_id": "SITE-000101",
+      "description": "London PoP",
+      "time_zone": "Europe/London",
+      "address": {
+        "property_name": "Telehouse North",
+        "street_address": "Synthetic Street",
+        "town": "London",
+        "postcode": "XX0 0XX",
+        "latitude": "51.5115",
+        "longitude": "-0.001"
+      },
+      "types": [
+        1,
+        3,
+        4,
+        5
+      ],
+      "subtypes": [],
+      "region": 1,
+      "tenant": 1,
+      "provider": null,
+      "atg": 2,
+      "dtg": null,
+      "related_site": null
+    },
+    {
+      "id": 102,
+      "name": "BLLON",
+      "fullname": "BLACKWALL",
+      "code_ip": "BLLON",
+      "code_op": "OP00102",
+      "code_1141": null,
+      "site_id": "SITE-000102",
+      "description": "London PoP",
+      "time_zone": "Europe/London",
+      "address": {
+        "property_name": "Blackwall",
+        "street_address": "Synthetic Street",
+        "town": "London",
+        "postcode": "XX0 0XX",
+        "latitude": "51.5079",
+        "longitude": "-0.0051"
+      },
+      "types": [
+        1,
+        3,
+        4,
+        5
+      ],
+      "subtypes": [],
+      "region": 1,
+      "tenant": 1,
+      "provider": null,
+      "atg": 2,
+      "dtg": null,
+      "related_site": null
+    },
+    {
+      "id": 103,
+      "name": "EQMNC",
+      "fullname": "EQUINIX MANCHESTER",
+      "code_ip": "EQMNC",
+      "code_op": "OP00103",
+      "code_1141": null,
+      "site_id": "SITE-000103",
+      "description": "Manchester PoP",
+      "time_zone": "Europe/London",
+      "address": {
+        "property_name": "Equinix Manchester",
+        "street_address": "Synthetic Street",
+        "town": "Manchester",
+        "postcode": "XX0 0XX",
+        "latitude": "53.463",
+        "longitude": "-2.238"
+      },
+      "types": [
+        1,
+        3,
+        4,
+        5
+      ],
+      "subtypes": [],
+      "region": 1,
+      "tenant": 1,
+      "provider": null,
+      "atg": 2,
+      "dtg": null,
+      "related_site": null
+    },
+    {
+      "id": 104,
+      "name": "TCBIR",
+      "fullname": "TELECITY BIRMINGHAM",
+      "code_ip": "TCBIR",
+      "code_op": "OP00104",
+      "code_1141": null,
+      "site_id": "SITE-000104",
+      "description": "Birmingham PoP",
+      "time_zone": "Europe/London",
+      "address": {
+        "property_name": "Telecity Birmingham",
+        "street_address": "Synthetic Street",
+        "town": "Birmingham",
+        "postcode": "XX0 0XX",
+        "latitude": "52.479",
+        "longitude": "-1.887"
+      },
+      "types": [
+        1,
+        3,
+        4
+      ],
+      "subtypes": [],
+      "region": 1,
+      "tenant": 1,
+      "provider": null,
+      "atg": 2,
+      "dtg": null,
+      "related_site": null
+    },
+    {
+      "id": 105,
+      "name": "PLEDI",
+      "fullname": "PULSANT EDINBURGH",
+      "code_ip": "PLEDI",
+      "code_op": "OP00105",
+      "code_1141": null,
+      "site_id": "SITE-000105",
+      "description": "Edinburgh PoP",
+      "time_zone": "Europe/London",
+      "address": {
+        "property_name": "Pulsant Edinburgh",
+        "street_address": "Synthetic Street",
+        "town": "Edinburgh",
+        "postcode": "XX0 0XX",
+        "latitude": "55.918",
+        "longitude": "-3.29"
+      },
+      "types": [
+        1,
+        4
+      ],
+      "subtypes": [],
+      "region": 1,
+      "tenant": 1,
+      "provider": null,
+      "atg": 2,
+      "dtg": null,
+      "related_site": null
+    },
+    {
+      "id": 106,
+      "name": "BRBRI",
+      "fullname": "BRISTOL TECH PARK",
+      "code_ip": "BRBRI",
+      "code_op": "OP00106",
+      "code_1141": null,
+      "site_id": "SITE-000106",
+      "description": "Bristol PoP",
+      "time_zone": "Europe/London",
+      "address": {
+        "property_name": "Bristol Tech Park",
+        "street_address": "Synthetic Street",
+        "town": "Bristol",
+        "postcode": "XX0 0XX",
+        "latitude": "51.5",
+        "longitude": "-2.547"
+      },
+      "types": [
+        1,
+        4
+      ],
+      "subtypes": [],
+      "region": 1,
+      "tenant": 1,
+      "provider": null,
+      "atg": 2,
+      "dtg": null,
+      "related_site": null
+    },
+    {
+      "id": 107,
+      "name": "LDLEE",
+      "fullname": "AQL LEEDS",
+      "code_ip": "LDLEE",
+      "code_op": "OP00107",
+      "code_1141": null,
+      "site_id": "SITE-000107",
+      "description": "Leeds PoP",
+      "time_zone": "Europe/London",
+      "address": {
+        "property_name": "Aql Leeds",
+        "street_address": "Synthetic Street",
+        "town": "Leeds",
+        "postcode": "XX0 0XX",
+        "latitude": "53.795",
+        "longitude": "-1.548"
+      },
+      "types": [
+        1
+      ],
+      "subtypes": [],
+      "region": 1,
+      "tenant": 1,
+      "provider": null,
+      "atg": 2,
+      "dtg": null,
+      "related_site": null
+    },
+    {
+      "id": 108,
+      "name": "GSGLA",
+      "fullname": "GLASGOW SOUTH",
+      "code_ip": "GSGLA",
+      "code_op": "OP00108",
+      "code_1141": null,
+      "site_id": "SITE-000108",
+      "description": "Glasgow PoP",
+      "time_zone": "Europe/London",
+      "address": {
+        "property_name": "Glasgow South",
+        "street_address": "Synthetic Street",
+        "town": "Glasgow",
+        "postcode": "XX0 0XX",
+        "latitude": "55.846",
+        "longitude": "-4.287"
+      },
+      "types": [
+        1
+      ],
+      "subtypes": [],
+      "region": 1,
+      "tenant": 1,
+      "provider": null,
+      "atg": 2,
+      "dtg": null,
+      "related_site": null
+    },
+    {
+      "id": 109,
+      "name": "CLBER",
+      "fullname": "BERMONDSEY",
+      "code_ip": "CLBER",
+      "code_op": null,
+      "code_1141": "818651",
+      "site_id": "SITE-000109",
+      "description": "BT exchange (Metro MA host)",
+      "time_zone": "Europe/London",
+      "address": {
+        "property_name": "Bermondsey Exchange",
+        "street_address": "Synthetic Road",
+        "town": "Bermondsey",
+        "postcode": "B3 1ER",
+        "latitude": "51.2233",
+        "longitude": "0.1706"
+      },
+      "types": [
+        2
+      ],
+      "subtypes": [],
+      "region": 1,
+      "tenant": 1,
+      "provider": null,
+      "atg": 2,
+      "dtg": null,
+      "related_site": 101
+    },
+    {
+      "id": 110,
+      "name": "MRMER",
+      "fullname": "MERTON",
+      "code_ip": "MRMER",
+      "code_op": null,
+      "code_1141": "746144",
+      "site_id": "SITE-000110",
+      "description": "BT exchange (Metro MA host)",
+      "time_zone": "Europe/London",
+      "address": {
+        "property_name": "Merton Exchange",
+        "street_address": "Synthetic Road",
+        "town": "Merton",
+        "postcode": "LS1 2BZ",
+        "latitude": "54.5614",
+        "longitude": "-1.1972"
+      },
+      "types": [
+        2
+      ],
+      "subtypes": [],
+      "region": 1,
+      "tenant": 1,
+      "provider": null,
+      "atg": 2,
+      "dtg": null,
+      "related_site": 102
+    },
+    {
+      "id": 111,
+      "name": "EMEME",
+      "fullname": "EMERSONS GREEN",
+      "code_ip": "EMEME",
+      "code_op": null,
+      "code_1141": "296060",
+      "site_id": "SITE-000111",
+      "description": "BT exchange (Metro MA host)",
+      "time_zone": "Europe/London",
+      "address": {
+        "property_name": "Emersons Green Exchange",
+        "street_address": "Synthetic Road",
+        "town": "Emersons Green",
+        "postcode": "N25 2DQ",
+        "latitude": "50.9591",
+        "longitude": "-0.0051"
+      },
+      "types": [
+        2
+      ],
+      "subtypes": [],
+      "region": 1,
+      "tenant": 1,
+      "provider": null,
+      "atg": 2,
+      "dtg": null,
+      "related_site": 101
+    },
+    {
+      "id": 112,
+      "name": "LHHAC",
+      "fullname": "HACKNEY",
+      "code_ip": "LHHAC",
+      "code_op": null,
+      "code_1141": "766668",
+      "site_id": "SITE-000112",
+      "description": "BT exchange (Metro MA host)",
+      "time_zone": "Europe/London",
+      "address": {
+        "property_name": "Hackney Exchange",
+        "street_address": "Synthetic Road",
+        "town": "Hackney",
+        "postcode": "LU2 4EZ",
+        "latitude": "51.3738",
+        "longitude": "-1.863"
+      },
+      "types": [
+        2
+      ],
+      "subtypes": [],
+      "region": 1,
+      "tenant": 1,
+      "provider": null,
+      "atg": 2,
+      "dtg": null,
+      "related_site": 102
+    },
+    {
+      "id": 113,
+      "name": "CRCRO",
+      "fullname": "CROYDON",
+      "code_ip": "CRCRO",
+      "code_op": null,
+      "code_1141": "418668",
+      "site_id": "SITE-000113",
+      "description": "BT exchange (Metro MA host)",
+      "time_zone": "Europe/London",
+      "address": {
+        "property_name": "Croydon Exchange",
+        "street_address": "Synthetic Road",
+        "town": "Croydon",
+        "postcode": "OX7 3FP",
+        "latitude": "55.7828",
+        "longitude": "-2.2817"
+      },
+      "types": [
+        2
+      ],
+      "subtypes": [],
+      "region": 1,
+      "tenant": 1,
+      "provider": null,
+      "atg": 2,
+      "dtg": null,
+      "related_site": 101
+    },
+    {
+      "id": 114,
+      "name": "EAEAL",
+      "fullname": "EALING",
+      "code_ip": "EAEAL",
+      "code_op": null,
+      "code_1141": "861835",
+      "site_id": "SITE-000114",
+      "description": "BT exchange (Metro MA host)",
+      "time_zone": "Europe/London",
+      "address": {
+        "property_name": "Ealing Exchange",
+        "street_address": "Synthetic Road",
+        "town": "Ealing",
+        "postcode": "G11 3DS",
+        "latitude": "54.4486",
+        "longitude": "-2.1387"
+      },
+      "types": [
+        2
+      ],
+      "subtypes": [],
+      "region": 1,
+      "tenant": 1,
+      "provider": null,
+      "atg": 2,
+      "dtg": null,
+      "related_site": 102
+    },
+    {
+      "id": 115,
+      "name": "STSTR",
+      "fullname": "STRATFORD",
+      "code_ip": "STSTR",
+      "code_op": null,
+      "code_1141": "466942",
+      "site_id": "SITE-000115",
+      "description": "BT exchange (Metro MA host)",
+      "time_zone": "Europe/London",
+      "address": {
+        "property_name": "Stratford Exchange",
+        "street_address": "Synthetic Road",
+        "town": "Stratford",
+        "postcode": "SW18 5DU",
+        "latitude": "53.9817",
+        "longitude": "-0.8812"
+      },
+      "types": [
+        2
+      ],
+      "subtypes": [],
+      "region": 1,
+      "tenant": 1,
+      "provider": null,
+      "atg": 2,
+      "dtg": null,
+      "related_site": 101
+    },
+    {
+      "id": 116,
+      "name": "WMWIM",
+      "fullname": "WIMBLEDON",
+      "code_ip": "WMWIM",
+      "code_op": null,
+      "code_1141": "480051",
+      "site_id": "SITE-000116",
+      "description": "BT exchange (Metro MA host)",
+      "time_zone": "Europe/London",
+      "address": {
+        "property_name": "Wimbledon Exchange",
+        "street_address": "Synthetic Road",
+        "town": "Wimbledon",
+        "postcode": "OX23 9GR",
+        "latitude": "54.1883",
+        "longitude": "-3.3723"
+      },
+      "types": [
+        2
+      ],
+      "subtypes": [],
+      "region": 1,
+      "tenant": 1,
+      "provider": null,
+      "atg": 2,
+      "dtg": null,
+      "related_site": 102
+    },
+    {
+      "id": 117,
+      "name": "ISISL",
+      "fullname": "ISLINGTON",
+      "code_ip": "ISISL",
+      "code_op": null,
+      "code_1141": "518918",
+      "site_id": "SITE-000117",
+      "description": "BT exchange (Metro MA host)",
+      "time_zone": "Europe/London",
+      "address": {
+        "property_name": "Islington Exchange",
+        "street_address": "Synthetic Road",
+        "town": "Islington",
+        "postcode": "B21 5NT",
+        "latitude": "51.9917",
+        "longitude": "-0.2279"
+      },
+      "types": [
+        2
+      ],
+      "subtypes": [],
+      "region": 1,
+      "tenant": 1,
+      "provider": null,
+      "atg": 2,
+      "dtg": null,
+      "related_site": 101
+    },
+    {
+      "id": 118,
+      "name": "BXBRI",
+      "fullname": "BRIXTON",
+      "code_ip": "BXBRI",
+      "code_op": null,
+      "code_1141": "366570",
+      "site_id": "SITE-000118",
+      "description": "BT exchange (Metro MA host)",
+      "time_zone": "Europe/London",
+      "address": {
+        "property_name": "Brixton Exchange",
+        "street_address": "Synthetic Road",
+        "town": "Brixton",
+        "postcode": "LU3 6NT",
+        "latitude": "53.9674",
+        "longitude": "-2.9733"
+      },
+      "types": [
+        2
+      ],
+      "subtypes": [],
+      "region": 1,
+      "tenant": 1,
+      "provider": null,
+      "atg": 2,
+      "dtg": null,
+      "related_site": 102
+    },
+    {
+      "id": 119,
+      "name": "RFROM",
+      "fullname": "ROMFORD",
+      "code_ip": "RFROM",
+      "code_op": null,
+      "code_1141": "215593",
+      "site_id": "SITE-000119",
+      "description": "BT exchange (Metro MA host)",
+      "time_zone": "Europe/London",
+      "address": {
+        "property_name": "Romford Exchange",
+        "street_address": "Synthetic Road",
+        "town": "Romford",
+        "postcode": "G26 7DX",
+        "latitude": "53.215",
+        "longitude": "-3.0535"
+      },
+      "types": [
+        2
+      ],
+      "subtypes": [],
+      "region": 1,
+      "tenant": 1,
+      "provider": null,
+      "atg": 2,
+      "dtg": null,
+      "related_site": 101
+    },
+    {
+      "id": 120,
+      "name": "WDWAT",
+      "fullname": "WATFORD",
+      "code_ip": "WDWAT",
+      "code_op": null,
+      "code_1141": "389917",
+      "site_id": "SITE-000120",
+      "description": "BT exchange (Metro MA host)",
+      "time_zone": "Europe/London",
+      "address": {
+        "property_name": "Watford Exchange",
+        "street_address": "Synthetic Road",
+        "town": "Watford",
+        "postcode": "M24 7DR",
+        "latitude": "54.9515",
+        "longitude": "-2.1313"
+      },
+      "types": [
+        2
+      ],
+      "subtypes": [],
+      "region": 1,
+      "tenant": 1,
+      "provider": null,
+      "atg": 2,
+      "dtg": null,
+      "related_site": 102
+    },
+    {
+      "id": 121,
+      "name": "SLSLO",
+      "fullname": "SLOUGH",
+      "code_ip": "SLSLO",
+      "code_op": null,
+      "code_1141": "726669",
+      "site_id": "SITE-000121",
+      "description": "BT exchange (Metro MA host)",
+      "time_zone": "Europe/London",
+      "address": {
+        "property_name": "Slough Exchange",
+        "street_address": "Synthetic Road",
+        "town": "Slough",
+        "postcode": "G9 5FU",
+        "latitude": "52.7549",
+        "longitude": "0.7412"
+      },
+      "types": [
+        2
+      ],
+      "subtypes": [],
+      "region": 1,
+      "tenant": 1,
+      "provider": null,
+      "atg": 2,
+      "dtg": null,
+      "related_site": 102
+    },
+    {
+      "id": 122,
+      "name": "RDREA",
+      "fullname": "READING",
+      "code_ip": "RDREA",
+      "code_op": null,
+      "code_1141": "276298",
+      "site_id": "SITE-000122",
+      "description": "BT exchange (Metro MA host)",
+      "time_zone": "Europe/London",
+      "address": {
+        "property_name": "Reading Exchange",
+        "street_address": "Synthetic Road",
+        "town": "Reading",
+        "postcode": "B9 7DY",
+        "latitude": "52.0675",
+        "longitude": "-0.4833"
+      },
+      "types": [
+        2
+      ],
+      "subtypes": [],
+      "region": 1,
+      "tenant": 1,
+      "provider": null,
+      "atg": 2,
+      "dtg": null,
+      "related_site": 106
+    },
+    {
+      "id": 123,
+      "name": "GFGUI",
+      "fullname": "GUILDFORD",
+      "code_ip": "GFGUI",
+      "code_op": null,
+      "code_1141": "652470",
+      "site_id": "SITE-000123",
+      "description": "BT exchange (Metro MA host)",
+      "time_zone": "Europe/London",
+      "address": {
+        "property_name": "Guildford Exchange",
+        "street_address": "Synthetic Road",
+        "town": "Guildford",
+        "postcode": "N22 4EY",
+        "latitude": "51.9074",
+        "longitude": "-3.1109"
+      },
+      "types": [
+        2
+      ],
+      "subtypes": [],
+      "region": 1,
+      "tenant": 1,
+      "provider": null,
+      "atg": 2,
+      "dtg": null,
+      "related_site": 101
+    },
+    {
+      "id": 124,
+      "name": "CFCHE",
+      "fullname": "CHELMSFORD",
+      "code_ip": "CFCHE",
+      "code_op": null,
+      "code_1141": "389025",
+      "site_id": "SITE-000124",
+      "description": "BT exchange (Metro MA host)",
+      "time_zone": "Europe/London",
+      "address": {
+        "property_name": "Chelmsford Exchange",
+        "street_address": "Synthetic Road",
+        "town": "Chelmsford",
+        "postcode": "E6 7JU",
+        "latitude": "53.5791",
+        "longitude": "0.4128"
+      },
+      "types": [
+        2
+      ],
+      "subtypes": [],
+      "region": 1,
+      "tenant": 1,
+      "provider": null,
+      "atg": 2,
+      "dtg": null,
+      "related_site": 102
+    },
+    {
+      "id": 125,
+      "name": "MSSTO",
+      "fullname": "STOCKPORT",
+      "code_ip": "MSSTO",
+      "code_op": null,
+      "code_1141": "661435",
+      "site_id": "SITE-000125",
+      "description": "BT exchange (Metro MA host)",
+      "time_zone": "Europe/London",
+      "address": {
+        "property_name": "Stockport Exchange",
+        "street_address": "Synthetic Road",
+        "town": "Stockport",
+        "postcode": "LS25 5EX",
+        "latitude": "50.9649",
+        "longitude": "-0.9924"
+      },
+      "types": [
+        2
+      ],
+      "subtypes": [],
+      "region": 1,
+      "tenant": 1,
+      "provider": null,
+      "atg": 2,
+      "dtg": null,
+      "related_site": 103
+    },
+    {
+      "id": 126,
+      "name": "SASAL",
+      "fullname": "SALFORD",
+      "code_ip": "SASAL",
+      "code_op": null,
+      "code_1141": "886594",
+      "site_id": "SITE-000126",
+      "description": "BT exchange (Metro MA host)",
+      "time_zone": "Europe/London",
+      "address": {
+        "property_name": "Salford Exchange",
+        "street_address": "Synthetic Road",
+        "town": "Salford",
+        "postcode": "LU1 7BZ",
+        "latitude": "51.3978",
+        "longitude": "-1.66"
+      },
+      "types": [
+        2
+      ],
+      "subtypes": [],
+      "region": 1,
+      "tenant": 1,
+      "provider": null,
+      "atg": 2,
+      "dtg": null,
+      "related_site": 103
+    },
+    {
+      "id": 127,
+      "name": "BLBOL",
+      "fullname": "BOLTON",
+      "code_ip": "BLBOL",
+      "code_op": null,
+      "code_1141": "655007",
+      "site_id": "SITE-000127",
+      "description": "BT exchange (Metro MA host)",
+      "time_zone": "Europe/London",
+      "address": {
+        "property_name": "Bolton Exchange",
+        "street_address": "Synthetic Road",
+        "town": "Bolton",
+        "postcode": "SW27 3GU",
+        "latitude": "52.6305",
+        "longitude": "-3.5592"
+      },
+      "types": [
+        2
+      ],
+      "subtypes": [],
+      "region": 1,
+      "tenant": 1,
+      "provider": null,
+      "atg": 2,
+      "dtg": null,
+      "related_site": 103
+    },
+    {
+      "id": 128,
+      "name": "WGWIG",
+      "fullname": "WIGAN",
+      "code_ip": "WGWIG",
+      "code_op": null,
+      "code_1141": "799607",
+      "site_id": "SITE-000128",
+      "description": "BT exchange (Metro MA host)",
+      "time_zone": "Europe/London",
+      "address": {
+        "property_name": "Wigan Exchange",
+        "street_address": "Synthetic Road",
+        "town": "Wigan",
+        "postcode": "LU17 8GU",
+        "latitude": "53.3496",
+        "longitude": "-4.1305"
+      },
+      "types": [
+        2
+      ],
+      "subtypes": [],
+      "region": 1,
+      "tenant": 1,
+      "provider": null,
+      "atg": 2,
+      "dtg": null,
+      "related_site": 103
+    },
+    {
+      "id": 129,
+      "name": "OLOLD",
+      "fullname": "OLDHAM",
+      "code_ip": "OLOLD",
+      "code_op": null,
+      "code_1141": "331219",
+      "site_id": "SITE-000129",
+      "description": "BT exchange (Metro MA host)",
+      "time_zone": "Europe/London",
+      "address": {
+        "property_name": "Oldham Exchange",
+        "street_address": "Synthetic Road",
+        "town": "Oldham",
+        "postcode": "EH24 7DY",
+        "latitude": "53.6621",
+        "longitude": "-3.0603"
+      },
+      "types": [
+        2
+      ],
+      "subtypes": [],
+      "region": 1,
+      "tenant": 1,
+      "provider": null,
+      "atg": 2,
+      "dtg": null,
+      "related_site": 103
+    },
+    {
+      "id": 130,
+      "name": "ALALT",
+      "fullname": "ALTRINCHAM",
+      "code_ip": "ALALT",
+      "code_op": null,
+      "code_1141": "476001",
+      "site_id": "SITE-000130",
+      "description": "BT exchange (Metro MA host)",
+      "time_zone": "Europe/London",
+      "address": {
+        "property_name": "Altrincham Exchange",
+        "street_address": "Synthetic Road",
+        "town": "Altrincham",
+        "postcode": "EH3 5NP",
+        "latitude": "51.1911",
+        "longitude": "0.3828"
+      },
+      "types": [
+        2
+      ],
+      "subtypes": [],
+      "region": 1,
+      "tenant": 1,
+      "provider": null,
+      "atg": 2,
+      "dtg": null,
+      "related_site": 103
+    },
+    {
+      "id": 131,
+      "name": "SOSOL",
+      "fullname": "SOLIHULL",
+      "code_ip": "SOSOL",
+      "code_op": null,
+      "code_1141": "463869",
+      "site_id": "SITE-000131",
+      "description": "BT exchange (Metro MA host)",
+      "time_zone": "Europe/London",
+      "address": {
+        "property_name": "Solihull Exchange",
+        "street_address": "Synthetic Road",
+        "town": "Solihull",
+        "postcode": "N9 3FW",
+        "latitude": "51.0333",
+        "longitude": "-0.6482"
+      },
+      "types": [
+        2
+      ],
+      "subtypes": [],
+      "region": 1,
+      "tenant": 1,
+      "provider": null,
+      "atg": 2,
+      "dtg": null,
+      "related_site": 104
+    },
+    {
+      "id": 132,
+      "name": "WSWAL",
+      "fullname": "WALSALL",
+      "code_ip": "WSWAL",
+      "code_op": null,
+      "code_1141": "456817",
+      "site_id": "SITE-000132",
+      "description": "BT exchange (Metro MA host)",
+      "time_zone": "Europe/London",
+      "address": {
+        "property_name": "Walsall Exchange",
+        "street_address": "Synthetic Road",
+        "town": "Walsall",
+        "postcode": "E4 7GX",
+        "latitude": "53.3081",
+        "longitude": "-3.2588"
+      },
+      "types": [
+        2
+      ],
+      "subtypes": [],
+      "region": 1,
+      "tenant": 1,
+      "provider": null,
+      "atg": 2,
+      "dtg": null,
+      "related_site": 104
+    },
+    {
+      "id": 133,
+      "name": "CVCOV",
+      "fullname": "COVENTRY",
+      "code_ip": "CVCOV",
+      "code_op": null,
+      "code_1141": "980578",
+      "site_id": "SITE-000133",
+      "description": "BT exchange (Metro MA host)",
+      "time_zone": "Europe/London",
+      "address": {
+        "property_name": "Coventry Exchange",
+        "street_address": "Synthetic Road",
+        "town": "Coventry",
+        "postcode": "M7 9GT",
+        "latitude": "51.5221",
+        "longitude": "1.1595"
+      },
+      "types": [
+        2
+      ],
+      "subtypes": [],
+      "region": 1,
+      "tenant": 1,
+      "provider": null,
+      "atg": 2,
+      "dtg": null,
+      "related_site": 104
+    },
+    {
+      "id": 134,
+      "name": "WVWOL",
+      "fullname": "WOLVERHAMPTON",
+      "code_ip": "WVWOL",
+      "code_op": null,
+      "code_1141": "685942",
+      "site_id": "SITE-000134",
+      "description": "BT exchange (Metro MA host)",
+      "time_zone": "Europe/London",
+      "address": {
+        "property_name": "Wolverhampton Exchange",
+        "street_address": "Synthetic Road",
+        "town": "Wolverhampton",
+        "postcode": "OX9 2FX",
+        "latitude": "53.1415",
+        "longitude": "-3.6736"
+      },
+      "types": [
+        2
+      ],
+      "subtypes": [],
+      "region": 1,
+      "tenant": 1,
+      "provider": null,
+      "atg": 2,
+      "dtg": null,
+      "related_site": 104
+    },
+    {
+      "id": 135,
+      "name": "DUDUD",
+      "fullname": "DUDLEY",
+      "code_ip": "DUDUD",
+      "code_op": null,
+      "code_1141": "230643",
+      "site_id": "SITE-000135",
+      "description": "BT exchange (Metro MA host)",
+      "time_zone": "Europe/London",
+      "address": {
+        "property_name": "Dudley Exchange",
+        "street_address": "Synthetic Road",
+        "town": "Dudley",
+        "postcode": "SW11 2EW",
+        "latitude": "51.8595",
+        "longitude": "-2.8631"
+      },
+      "types": [
+        2
+      ],
+      "subtypes": [],
+      "region": 1,
+      "tenant": 1,
+      "provider": null,
+      "atg": 2,
+      "dtg": null,
+      "related_site": 104
+    },
+    {
+      "id": 136,
+      "name": "ELLEI",
+      "fullname": "LEITH",
+      "code_ip": "ELLEI",
+      "code_op": null,
+      "code_1141": "862048",
+      "site_id": "SITE-000136",
+      "description": "BT exchange (Metro MA host)",
+      "time_zone": "Europe/London",
+      "address": {
+        "property_name": "Leith Exchange",
+        "street_address": "Synthetic Road",
+        "town": "Leith",
+        "postcode": "G3 8GT",
+        "latitude": "55.0685",
+        "longitude": "-0.6313"
+      },
+      "types": [
+        2
+      ],
+      "subtypes": [],
+      "region": 1,
+      "tenant": 1,
+      "provider": null,
+      "atg": 2,
+      "dtg": null,
+      "related_site": 105
+    },
+    {
+      "id": 137,
+      "name": "EPPOR",
+      "fullname": "PORTOBELLO",
+      "code_ip": "EPPOR",
+      "code_op": null,
+      "code_1141": "765779",
+      "site_id": "SITE-000137",
+      "description": "BT exchange (Metro MA host)",
+      "time_zone": "Europe/London",
+      "address": {
+        "property_name": "Portobello Exchange",
+        "street_address": "Synthetic Road",
+        "town": "Portobello",
+        "postcode": "E2 2EU",
+        "latitude": "52.6",
+        "longitude": "-4.0363"
+      },
+      "types": [
+        2
+      ],
+      "subtypes": [],
+      "region": 1,
+      "tenant": 1,
+      "provider": null,
+      "atg": 2,
+      "dtg": null,
+      "related_site": 105
+    },
+    {
+      "id": 138,
+      "name": "EDDAL",
+      "fullname": "DALKEITH",
+      "code_ip": "EDDAL",
+      "code_op": null,
+      "code_1141": "712863",
+      "site_id": "SITE-000138",
+      "description": "BT exchange (Metro MA host)",
+      "time_zone": "Europe/London",
+      "address": {
+        "property_name": "Dalkeith Exchange",
+        "street_address": "Synthetic Road",
+        "town": "Dalkeith",
+        "postcode": "OX27 7JZ",
+        "latitude": "54.8786",
+        "longitude": "-2.9577"
+      },
+      "types": [
+        2
+      ],
+      "subtypes": [],
+      "region": 1,
+      "tenant": 1,
+      "provider": null,
+      "atg": 2,
+      "dtg": null,
+      "related_site": 105
+    },
+    {
+      "id": 139,
+      "name": "BABAT",
+      "fullname": "BATH",
+      "code_ip": "BABAT",
+      "code_op": null,
+      "code_1141": "744260",
+      "site_id": "SITE-000139",
+      "description": "BT exchange (Metro MA host)",
+      "time_zone": "Europe/London",
+      "address": {
+        "property_name": "Bath Exchange",
+        "street_address": "Synthetic Road",
+        "town": "Bath",
+        "postcode": "BS8 6AZ",
+        "latitude": "51.7184",
+        "longitude": "-4.041"
+      },
+      "types": [
+        2
+      ],
+      "subtypes": [],
+      "region": 1,
+      "tenant": 1,
+      "provider": null,
+      "atg": 2,
+      "dtg": null,
+      "related_site": 106
+    },
+    {
+      "id": 140,
+      "name": "BCCLI",
+      "fullname": "CLIFTON",
+      "code_ip": "BCCLI",
+      "code_op": null,
+      "code_1141": "118508",
+      "site_id": "SITE-000140",
+      "description": "BT exchange (Metro MA host)",
+      "time_zone": "Europe/London",
+      "address": {
+        "property_name": "Clifton Exchange",
+        "street_address": "Synthetic Road",
+        "town": "Clifton",
+        "postcode": "G2 5NS",
+        "latitude": "52.291",
+        "longitude": "0.2523"
+      },
+      "types": [
+        2
+      ],
+      "subtypes": [],
+      "region": 1,
+      "tenant": 1,
+      "provider": null,
+      "atg": 2,
+      "dtg": null,
+      "related_site": 106
+    },
+    {
+      "id": 141,
+      "name": "WEWES",
+      "fullname": "WESTON",
+      "code_ip": "WEWES",
+      "code_op": null,
+      "code_1141": "104538",
+      "site_id": "SITE-000141",
+      "description": "BT exchange (Metro MA host)",
+      "time_zone": "Europe/London",
+      "address": {
+        "property_name": "Weston Exchange",
+        "street_address": "Synthetic Road",
+        "town": "Weston",
+        "postcode": "E12 8LT",
+        "latitude": "54.7841",
+        "longitude": "-3.7527"
+      },
+      "types": [
+        2
+      ],
+      "subtypes": [],
+      "region": 1,
+      "tenant": 1,
+      "provider": null,
+      "atg": 2,
+      "dtg": null,
+      "related_site": 106
+    },
+    {
+      "id": 142,
+      "name": "FIFIL",
+      "fullname": "FILTON",
+      "code_ip": "FIFIL",
+      "code_op": null,
+      "code_1141": "174646",
+      "site_id": "SITE-000142",
+      "description": "BT exchange (Metro MA host)",
+      "time_zone": "Europe/London",
+      "address": {
+        "property_name": "Filton Exchange",
+        "street_address": "Synthetic Road",
+        "town": "Filton",
+        "postcode": "BS12 8BQ",
+        "latitude": "53.7521",
+        "longitude": "-2.2688"
+      },
+      "types": [
+        2
+      ],
+      "subtypes": [],
+      "region": 1,
+      "tenant": 1,
+      "provider": null,
+      "atg": 2,
+      "dtg": null,
+      "related_site": 106
+    },
+    {
+      "id": 143,
+      "name": "LHHEA",
+      "fullname": "HEADINGLEY",
+      "code_ip": "LHHEA",
+      "code_op": null,
+      "code_1141": "290284",
+      "site_id": "SITE-000143",
+      "description": "BT exchange (Metro MA host)",
+      "time_zone": "Europe/London",
+      "address": {
+        "property_name": "Headingley Exchange",
+        "street_address": "Synthetic Road",
+        "town": "Headingley",
+        "postcode": "E15 1HX",
+        "latitude": "55.1975",
+        "longitude": "-2.5058"
+      },
+      "types": [
+        2
+      ],
+      "subtypes": [],
+      "region": 1,
+      "tenant": 1,
+      "provider": null,
+      "atg": 2,
+      "dtg": null,
+      "related_site": 107
+    },
+    {
+      "id": 144,
+      "name": "HGHAR",
+      "fullname": "HARROGATE",
+      "code_ip": "HGHAR",
+      "code_op": null,
+      "code_1141": "125842",
+      "site_id": "SITE-000144",
+      "description": "BT exchange (Metro MA host)",
+      "time_zone": "Europe/London",
+      "address": {
+        "property_name": "Harrogate Exchange",
+        "street_address": "Synthetic Road",
+        "town": "Harrogate",
+        "postcode": "EH6 8LW",
+        "latitude": "52.7143",
+        "longitude": "-2.9253"
+      },
+      "types": [
+        2
+      ],
+      "subtypes": [],
+      "region": 1,
+      "tenant": 1,
+      "provider": null,
+      "atg": 2,
+      "dtg": null,
+      "related_site": 107
+    },
+    {
+      "id": 145,
+      "name": "BDBRA",
+      "fullname": "BRADFORD",
+      "code_ip": "BDBRA",
+      "code_op": null,
+      "code_1141": "999346",
+      "site_id": "SITE-000145",
+      "description": "BT exchange (Metro MA host)",
+      "time_zone": "Europe/London",
+      "address": {
+        "property_name": "Bradford Exchange",
+        "street_address": "Synthetic Road",
+        "town": "Bradford",
+        "postcode": "BS3 1BP",
+        "latitude": "55.9844",
+        "longitude": "0.9853"
+      },
+      "types": [
+        2
+      ],
+      "subtypes": [],
+      "region": 1,
+      "tenant": 1,
+      "provider": null,
+      "atg": 2,
+      "dtg": null,
+      "related_site": 107
+    },
+    {
+      "id": 146,
+      "name": "WFWAK",
+      "fullname": "WAKEFIELD",
+      "code_ip": "WFWAK",
+      "code_op": null,
+      "code_1141": "797496",
+      "site_id": "SITE-000146",
+      "description": "BT exchange (Metro MA host)",
+      "time_zone": "Europe/London",
+      "address": {
+        "property_name": "Wakefield Exchange",
+        "street_address": "Synthetic Road",
+        "town": "Wakefield",
+        "postcode": "SE6 1NW",
+        "latitude": "55.4626",
+        "longitude": "0.9844"
+      },
+      "types": [
+        2
+      ],
+      "subtypes": [],
+      "region": 1,
+      "tenant": 1,
+      "provider": null,
+      "atg": 2,
+      "dtg": null,
+      "related_site": 107
+    },
+    {
+      "id": 147,
+      "name": "PSPAI",
+      "fullname": "PAISLEY",
+      "code_ip": "PSPAI",
+      "code_op": null,
+      "code_1141": "844431",
+      "site_id": "SITE-000147",
+      "description": "BT exchange (Metro MA host)",
+      "time_zone": "Europe/London",
+      "address": {
+        "property_name": "Paisley Exchange",
+        "street_address": "Synthetic Road",
+        "town": "Paisley",
+        "postcode": "BS13 2AX",
+        "latitude": "52.9945",
+        "longitude": "0.8279"
+      },
+      "types": [
+        2
+      ],
+      "subtypes": [],
+      "region": 1,
+      "tenant": 1,
+      "provider": null,
+      "atg": 2,
+      "dtg": null,
+      "related_site": 108
+    },
+    {
+      "id": 148,
+      "name": "HMHAM",
+      "fullname": "HAMILTON",
+      "code_ip": "HMHAM",
+      "code_op": null,
+      "code_1141": "416296",
+      "site_id": "SITE-000148",
+      "description": "BT exchange (Metro MA host)",
+      "time_zone": "Europe/London",
+      "address": {
+        "property_name": "Hamilton Exchange",
+        "street_address": "Synthetic Road",
+        "town": "Hamilton",
+        "postcode": "B10 2BT",
+        "latitude": "55.7108",
+        "longitude": "-0.8424"
+      },
+      "types": [
+        2
+      ],
+      "subtypes": [],
+      "region": 1,
+      "tenant": 1,
+      "provider": null,
+      "atg": 2,
+      "dtg": null,
+      "related_site": 108
+    },
+    {
+      "id": 149,
+      "name": "MWMOT",
+      "fullname": "MOTHERWELL",
+      "code_ip": "MWMOT",
+      "code_op": null,
+      "code_1141": "792126",
+      "site_id": "SITE-000149",
+      "description": "BT exchange (Metro MA host)",
+      "time_zone": "Europe/London",
+      "address": {
+        "property_name": "Motherwell Exchange",
+        "street_address": "Synthetic Road",
+        "town": "Motherwell",
+        "postcode": "M16 4AS",
+        "latitude": "52.0394",
+        "longitude": "-4.0187"
+      },
+      "types": [
+        2
+      ],
+      "subtypes": [],
+      "region": 1,
+      "tenant": 1,
+      "provider": null,
+      "atg": 2,
+      "dtg": null,
+      "related_site": 108
+    },
+    {
+      "id": 150,
+      "name": "EKEAS",
+      "fullname": "EAST KILBRIDE",
+      "code_ip": "EKEAS",
+      "code_op": null,
+      "code_1141": "571063",
+      "site_id": "SITE-000150",
+      "description": "BT exchange (Metro MA host)",
+      "time_zone": "Europe/London",
+      "address": {
+        "property_name": "East Kilbride Exchange",
+        "street_address": "Synthetic Road",
+        "town": "East Kilbride",
+        "postcode": "BS3 6HZ",
+        "latitude": "51.5547",
+        "longitude": "-0.6252"
+      },
+      "types": [
+        2
+      ],
+      "subtypes": [],
+      "region": 1,
+      "tenant": 1,
+      "provider": null,
+      "atg": 2,
+      "dtg": null,
+      "related_site": 108
+    },
+    {
+      "id": 151,
+      "name": "LULUT",
+      "fullname": "LUTON",
+      "code_ip": "LULUT",
+      "code_op": null,
+      "code_1141": "400676",
+      "site_id": "SITE-000151",
+      "description": "BT exchange (Metro MA host)",
+      "time_zone": "Europe/London",
+      "address": {
+        "property_name": "Luton Exchange",
+        "street_address": "Synthetic Road",
+        "town": "Luton",
+        "postcode": "BS17 4BU",
+        "latitude": "51.0784",
+        "longitude": "-1.846"
+      },
+      "types": [
+        2
+      ],
+      "subtypes": [],
+      "region": 1,
+      "tenant": 1,
+      "provider": null,
+      "atg": 2,
+      "dtg": null,
+      "related_site": 101
+    },
+    {
+      "id": 152,
+      "name": "MKMIL",
+      "fullname": "MILTON KEYNES",
+      "code_ip": "MKMIL",
+      "code_op": null,
+      "code_1141": "526904",
+      "site_id": "SITE-000152",
+      "description": "BT exchange (Metro MA host)",
+      "time_zone": "Europe/London",
+      "address": {
+        "property_name": "Milton Keynes Exchange",
+        "street_address": "Synthetic Road",
+        "town": "Milton Keynes",
+        "postcode": "SE8 6DR",
+        "latitude": "55.6005",
+        "longitude": "-4.3383"
+      },
+      "types": [
+        2
+      ],
+      "subtypes": [],
+      "region": 1,
+      "tenant": 1,
+      "provider": null,
+      "atg": 2,
+      "dtg": null,
+      "related_site": 104
+    },
+    {
+      "id": 153,
+      "name": "OXOXF",
+      "fullname": "OXFORD",
+      "code_ip": "OXOXF",
+      "code_op": null,
+      "code_1141": "235896",
+      "site_id": "SITE-000153",
+      "description": "BT exchange (Metro MA host)",
+      "time_zone": "Europe/London",
+      "address": {
+        "property_name": "Oxford Exchange",
+        "street_address": "Synthetic Road",
+        "town": "Oxford",
+        "postcode": "OX12 3NQ",
+        "latitude": "53.8516",
+        "longitude": "-1.7907"
+      },
+      "types": [
+        2
+      ],
+      "subtypes": [],
+      "region": 1,
+      "tenant": 1,
+      "provider": null,
+      "atg": 2,
+      "dtg": null,
+      "related_site": 106
+    },
+    {
+      "id": 154,
+      "name": "CBCAM",
+      "fullname": "CAMBRIDGE",
+      "code_ip": "CBCAM",
+      "code_op": null,
+      "code_1141": "454524",
+      "site_id": "SITE-000154",
+      "description": "BT exchange (Metro MA host)",
+      "time_zone": "Europe/London",
+      "address": {
+        "property_name": "Cambridge Exchange",
+        "street_address": "Synthetic Road",
+        "town": "Cambridge",
+        "postcode": "B4 7NT",
+        "latitude": "55.3928",
+        "longitude": "-3.5923"
+      },
+      "types": [
+        2
+      ],
+      "subtypes": [],
+      "region": 1,
+      "tenant": 1,
+      "provider": null,
+      "atg": 2,
+      "dtg": null,
+      "related_site": 102
+    },
+    {
+      "id": 155,
+      "name": "IPIPS",
+      "fullname": "IPSWICH",
+      "code_ip": "IPIPS",
+      "code_op": null,
+      "code_1141": "759852",
+      "site_id": "SITE-000155",
+      "description": "BT exchange (Metro MA host)",
+      "time_zone": "Europe/London",
+      "address": {
+        "property_name": "Ipswich Exchange",
+        "street_address": "Synthetic Road",
+        "town": "Ipswich",
+        "postcode": "E19 1LW",
+        "latitude": "51.0824",
+        "longitude": "-4.0379"
+      },
+      "types": [
+        2
+      ],
+      "subtypes": [],
+      "region": 1,
+      "tenant": 1,
+      "provider": null,
+      "atg": 2,
+      "dtg": null,
+      "related_site": 102
+    },
+    {
+      "id": 156,
+      "name": "NRNOR",
+      "fullname": "NORWICH",
+      "code_ip": "NRNOR",
+      "code_op": null,
+      "code_1141": "617444",
+      "site_id": "SITE-000156",
+      "description": "BT exchange (Metro MA host)",
+      "time_zone": "Europe/London",
+      "address": {
+        "property_name": "Norwich Exchange",
+        "street_address": "Synthetic Road",
+        "town": "Norwich",
+        "postcode": "N15 3LR",
+        "latitude": "55.0027",
+        "longitude": "-3.7126"
+      },
+      "types": [
+        2
+      ],
+      "subtypes": [],
+      "region": 1,
+      "tenant": 1,
+      "provider": null,
+      "atg": 2,
+      "dtg": null,
+      "related_site": 102
+    },
+    {
+      "id": 157,
+      "name": "DEDER",
+      "fullname": "DERBY",
+      "code_ip": "DEDER",
+      "code_op": null,
+      "code_1141": "828549",
+      "site_id": "SITE-000157",
+      "description": "BT exchange (Metro MA host)",
+      "time_zone": "Europe/London",
+      "address": {
+        "property_name": "Derby Exchange",
+        "street_address": "Synthetic Road",
+        "town": "Derby",
+        "postcode": "G27 9GQ",
+        "latitude": "55.6627",
+        "longitude": "1.1779"
+      },
+      "types": [
+        2
+      ],
+      "subtypes": [],
+      "region": 1,
+      "tenant": 1,
+      "provider": null,
+      "atg": 2,
+      "dtg": null,
+      "related_site": 104
+    },
+    {
+      "id": 158,
+      "name": "NMNOT",
+      "fullname": "NOTTINGHAM",
+      "code_ip": "NMNOT",
+      "code_op": null,
+      "code_1141": "719269",
+      "site_id": "SITE-000158",
+      "description": "BT exchange (Metro MA host)",
+      "time_zone": "Europe/London",
+      "address": {
+        "property_name": "Nottingham Exchange",
+        "street_address": "Synthetic Road",
+        "town": "Nottingham",
+        "postcode": "G13 8AU",
+        "latitude": "54.5312",
+        "longitude": "-2.762"
+      },
+      "types": [
+        2
+      ],
+      "subtypes": [],
+      "region": 1,
+      "tenant": 1,
+      "provider": null,
+      "atg": 2,
+      "dtg": null,
+      "related_site": 104
+    },
+    {
+      "id": 159,
+      "name": "LCLEI",
+      "fullname": "LEICESTER",
+      "code_ip": "LCLEI",
+      "code_op": null,
+      "code_1141": "305610",
+      "site_id": "SITE-000159",
+      "description": "BT exchange (Metro MA host)",
+      "time_zone": "Europe/London",
+      "address": {
+        "property_name": "Leicester Exchange",
+        "street_address": "Synthetic Road",
+        "town": "Leicester",
+        "postcode": "EH4 6DY",
+        "latitude": "54.5199",
+        "longitude": "-2.8914"
+      },
+      "types": [
+        2
+      ],
+      "subtypes": [],
+      "region": 1,
+      "tenant": 1,
+      "provider": null,
+      "atg": 2,
+      "dtg": null,
+      "related_site": 104
+    },
+    {
+      "id": 160,
+      "name": "SFSHE",
+      "fullname": "SHEFFIELD",
+      "code_ip": "SFSHE",
+      "code_op": null,
+      "code_1141": "492110",
+      "site_id": "SITE-000160",
+      "description": "BT exchange (Metro MA host)",
+      "time_zone": "Europe/London",
+      "address": {
+        "property_name": "Sheffield Exchange",
+        "street_address": "Synthetic Road",
+        "town": "Sheffield",
+        "postcode": "SW28 1FR",
+        "latitude": "55.6807",
+        "longitude": "0.0066"
+      },
+      "types": [
+        2
+      ],
+      "subtypes": [],
+      "region": 1,
+      "tenant": 1,
+      "provider": null,
+      "atg": 2,
+      "dtg": null,
+      "related_site": 107
+    },
+    {
+      "id": 161,
+      "name": "YKYOR",
+      "fullname": "YORK",
+      "code_ip": "YKYOR",
+      "code_op": null,
+      "code_1141": "451281",
+      "site_id": "SITE-000161",
+      "description": "BT exchange (Metro MA host)",
+      "time_zone": "Europe/London",
+      "address": {
+        "property_name": "York Exchange",
+        "street_address": "Synthetic Road",
+        "town": "York",
+        "postcode": "E25 6GX",
+        "latitude": "54.8602",
+        "longitude": "-3.1828"
+      },
+      "types": [
+        2
+      ],
+      "subtypes": [],
+      "region": 1,
+      "tenant": 1,
+      "provider": null,
+      "atg": 2,
+      "dtg": null,
+      "related_site": 107
+    },
+    {
+      "id": 162,
+      "name": "HUHUL",
+      "fullname": "HULL",
+      "code_ip": "HUHUL",
+      "code_op": null,
+      "code_1141": "358075",
+      "site_id": "SITE-000162",
+      "description": "BT exchange (Metro MA host)",
+      "time_zone": "Europe/London",
+      "address": {
+        "property_name": "Hull Exchange",
+        "street_address": "Synthetic Road",
+        "town": "Hull",
+        "postcode": "E6 5JU",
+        "latitude": "53.3827",
+        "longitude": "-2.9026"
+      },
+      "types": [
+        2
+      ],
+      "subtypes": [],
+      "region": 1,
+      "tenant": 1,
+      "provider": null,
+      "atg": 2,
+      "dtg": null,
+      "related_site": 107
+    },
+    {
+      "id": 163,
+      "name": "PRPRE",
+      "fullname": "PRESTON",
+      "code_ip": "PRPRE",
+      "code_op": null,
+      "code_1141": "175701",
+      "site_id": "SITE-000163",
+      "description": "BT exchange (Metro MA host)",
+      "time_zone": "Europe/London",
+      "address": {
+        "property_name": "Preston Exchange",
+        "street_address": "Synthetic Road",
+        "town": "Preston",
+        "postcode": "SE7 2HY",
+        "latitude": "54.2735",
+        "longitude": "-4.3517"
+      },
+      "types": [
+        2
+      ],
+      "subtypes": [],
+      "region": 1,
+      "tenant": 1,
+      "provider": null,
+      "atg": 2,
+      "dtg": null,
+      "related_site": 103
+    },
+    {
+      "id": 164,
+      "name": "BPBLA",
+      "fullname": "BLACKPOOL",
+      "code_ip": "BPBLA",
+      "code_op": null,
+      "code_1141": "769695",
+      "site_id": "SITE-000164",
+      "description": "BT exchange (Metro MA host)",
+      "time_zone": "Europe/London",
+      "address": {
+        "property_name": "Blackpool Exchange",
+        "street_address": "Synthetic Road",
+        "town": "Blackpool",
+        "postcode": "N27 5NP",
+        "latitude": "53.9864",
+        "longitude": "-0.8133"
+      },
+      "types": [
+        2
+      ],
+      "subtypes": [],
+      "region": 1,
+      "tenant": 1,
+      "provider": null,
+      "atg": 2,
+      "dtg": null,
+      "related_site": 103
+    },
+    {
+      "id": 165,
+      "name": "CHCHE",
+      "fullname": "CHESTER",
+      "code_ip": "CHCHE",
+      "code_op": null,
+      "code_1141": "191209",
+      "site_id": "SITE-000165",
+      "description": "BT exchange (Metro MA host)",
+      "time_zone": "Europe/London",
+      "address": {
+        "property_name": "Chester Exchange",
+        "street_address": "Synthetic Road",
+        "town": "Chester",
+        "postcode": "SW1 5JX",
+        "latitude": "53.2392",
+        "longitude": "0.9034"
+      },
+      "types": [
+        2
+      ],
+      "subtypes": [],
+      "region": 1,
+      "tenant": 1,
+      "provider": null,
+      "atg": 2,
+      "dtg": null,
+      "related_site": 103
+    },
+    {
+      "id": 166,
+      "name": "CWCRE",
+      "fullname": "CREWE",
+      "code_ip": "CWCRE",
+      "code_op": null,
+      "code_1141": "924757",
+      "site_id": "SITE-000166",
+      "description": "BT exchange (Metro MA host)",
+      "time_zone": "Europe/London",
+      "address": {
+        "property_name": "Crewe Exchange",
+        "street_address": "Synthetic Road",
+        "town": "Crewe",
+        "postcode": "OX19 6AS",
+        "latitude": "55.6983",
+        "longitude": "-0.8687"
+      },
+      "types": [
+        2
+      ],
+      "subtypes": [],
+      "region": 1,
+      "tenant": 1,
+      "provider": null,
+      "atg": 2,
+      "dtg": null,
+      "related_site": 103
+    },
+    {
+      "id": 167,
+      "name": "SNSWI",
+      "fullname": "SWINDON",
+      "code_ip": "SNSWI",
+      "code_op": null,
+      "code_1141": "972497",
+      "site_id": "SITE-000167",
+      "description": "BT exchange (Metro MA host)",
+      "time_zone": "Europe/London",
+      "address": {
+        "property_name": "Swindon Exchange",
+        "street_address": "Synthetic Road",
+        "town": "Swindon",
+        "postcode": "LU11 5GP",
+        "latitude": "54.1383",
+        "longitude": "-0.1207"
+      },
+      "types": [
+        2
+      ],
+      "subtypes": [],
+      "region": 1,
+      "tenant": 1,
+      "provider": null,
+      "atg": 2,
+      "dtg": null,
+      "related_site": 106
+    },
+    {
+      "id": 168,
+      "name": "GLGLO",
+      "fullname": "GLOUCESTER",
+      "code_ip": "GLGLO",
+      "code_op": null,
+      "code_1141": "287897",
+      "site_id": "SITE-000168",
+      "description": "BT exchange (Metro MA host)",
+      "time_zone": "Europe/London",
+      "address": {
+        "property_name": "Gloucester Exchange",
+        "street_address": "Synthetic Road",
+        "town": "Gloucester",
+        "postcode": "LU12 2NW",
+        "latitude": "51.9866",
+        "longitude": "-1.7831"
+      },
+      "types": [
+        2
+      ],
+      "subtypes": [],
+      "region": 1,
+      "tenant": 1,
+      "provider": null,
+      "atg": 2,
+      "dtg": null,
+      "related_site": 106
+    },
+    {
+      "id": 169,
+      "name": "MIMIL",
+      "fullname": "MILANO CALDERA",
+      "code_ip": "MIMIL",
+      "code_op": null,
+      "code_1141": null,
+      "site_id": "SITE-000169",
+      "description": "IT PoP",
+      "time_zone": "Europe/Rome",
+      "address": {},
+      "types": [
+        1,
+        5
+      ],
+      "subtypes": [],
+      "region": 2,
+      "tenant": 2,
+      "provider": null,
+      "atg": 2,
+      "dtg": null,
+      "related_site": null
+    },
+    {
+      "id": 170,
+      "name": "DBDUB",
+      "fullname": "DUBLIN CITYWEST",
+      "code_ip": "DBDUB",
+      "code_op": null,
+      "code_1141": null,
+      "site_id": "SITE-000170",
+      "description": "ROI PoP",
+      "time_zone": "Europe/Dublin",
+      "address": {},
+      "types": [
+        1,
+        5
+      ],
+      "subtypes": [],
+      "region": 3,
+      "tenant": 3,
+      "provider": null,
+      "atg": 2,
+      "dtg": null,
+      "related_site": null
+    }
+  ]
+}

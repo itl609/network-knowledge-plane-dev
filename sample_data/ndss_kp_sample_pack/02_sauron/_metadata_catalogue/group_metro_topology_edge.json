@@ -1,0 +1,75 @@
+{
+  "table_name": "group_metro_topology_edge",
+  "_synthetic": true,
+  "description": "Synthetic copy of Sauron table group_metro_topology_edge.",
+  "domain": "metro",
+  "time_grain": "snapshot",
+  "table_family": "reference",
+  "columns": [
+    {
+      "name": "id",
+      "dtype": "int64"
+    },
+    {
+      "name": "site1",
+      "dtype": "object"
+    },
+    {
+      "name": "site2",
+      "dtype": "object"
+    },
+    {
+      "name": "graph_id",
+      "dtype": "int64"
+    },
+    {
+      "name": "edge_id",
+      "dtype": "int64"
+    },
+    {
+      "name": "live",
+      "dtype": "bool"
+    },
+    {
+      "name": "version_id",
+      "dtype": "int64"
+    },
+    {
+      "name": "_territory_id",
+      "dtype": "int64"
+    }
+  ],
+  "sample_rows": [
+    {
+      "id": 1,
+      "site1": "ma2.clber",
+      "site2": "ta0.thlon",
+      "graph_id": 1,
+      "edge_id": 1,
+      "live": true,
+      "version_id": 30,
+      "_territory_id": 1
+    },
+    {
+      "id": 2,
+      "site1": "ma2.mrmer",
+      "site2": "ta0.bllon",
+      "graph_id": 2,
+      "edge_id": 2,
+      "live": true,
+      "version_id": 30,
+      "_territory_id": 1
+    },
+    {
+      "id": 3,
+      "site1": "ma2.ememe",
+      "site2": "ta0.thlon",
+      "graph_id": 1,
+      "edge_id": 3,
+      "live": true,
+      "version_id": 30,
+      "_territory_id": 1
+    }
+  ],
+  "usage_guidance": "Use latest version_id / approved _run_id (see group_run_id_mapping)."
+}

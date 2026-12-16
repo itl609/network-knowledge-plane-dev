@@ -1,0 +1,96 @@
+{
+  "table_name": "uk_metro_forecast_gea_cablelink_upgrade",
+  "_synthetic": true,
+  "description": "Synthetic copy of Sauron table uk_metro_forecast_gea_cablelink_upgrade.",
+  "domain": "metro",
+  "time_grain": "snapshot",
+  "table_family": "forecast",
+  "columns": [
+    {
+      "name": "id",
+      "dtype": "int64"
+    },
+    {
+      "name": "_run_id",
+      "dtype": "int64"
+    },
+    {
+      "name": "_cablelink_id",
+      "dtype": "int64"
+    },
+    {
+      "name": "cablelink_reference",
+      "dtype": "object"
+    },
+    {
+      "name": "exchange_code",
+      "dtype": "object"
+    },
+    {
+      "name": "trigger_week",
+      "dtype": "object"
+    },
+    {
+      "name": "trigger_utilisation",
+      "dtype": "float64"
+    },
+    {
+      "name": "rule_id",
+      "dtype": "object"
+    },
+    {
+      "name": "action",
+      "dtype": "object"
+    },
+    {
+      "name": "required_by",
+      "dtype": "object"
+    },
+    {
+      "name": "status",
+      "dtype": "object"
+    }
+  ],
+  "sample_rows": [
+    {
+      "id": 1,
+      "_run_id": 412,
+      "_cablelink_id": 112,
+      "cablelink_reference": "GEA-CL-ALALT-005",
+      "exchange_code": "ALALT",
+      "trigger_week": "2029-02-12",
+      "trigger_utilisation": 0.8007,
+      "rule_id": "MET-GEA-UTIL-80",
+      "action": "UPGRADE_10G_TO_20G",
+      "required_by": "2028-11-20",
+      "status": "proposed"
+    },
+    {
+      "id": 2,
+      "_run_id": 412,
+      "_cablelink_id": 114,
+      "cablelink_reference": "GEA-CL-ALALT-007",
+      "exchange_code": "ALALT",
+      "trigger_week": "2029-12-17",
+      "trigger_utilisation": 0.8,
+      "rule_id": "MET-GEA-UTIL-80",
+      "action": "UPGRADE_10G_TO_20G",
+      "required_by": "2029-09-24",
+      "status": "proposed"
+    },
+    {
+      "id": 3,
+      "_run_id": 412,
+      "_cablelink_id": 163,
+      "cablelink_reference": "GEA-CL-BABAT-001",
+      "exchange_code": "BABAT",
+      "trigger_week": "2029-04-02",
+      "trigger_utilisation": 0.8,
+      "rule_id": "MET-GEA-UTIL-80",
+      "action": "UPGRADE_10G_TO_20G",
+      "required_by": "2029-01-08",
+      "status": "proposed"
+    }
+  ],
+  "usage_guidance": "Use latest version_id / approved _run_id (see group_run_id_mapping)."
+}

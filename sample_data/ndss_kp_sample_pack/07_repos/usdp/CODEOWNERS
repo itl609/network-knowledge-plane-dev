@@ -1,0 +1,5 @@
+usdp/domains/metro/ @metro-modelling
+usdp/domains/pop/ @core-modelling
+usdp/domains/supercore/ @core-modelling
+usdp/domains/cdn/ @cds-modelling
+usdp/domains/pnt/ @cds-modelling

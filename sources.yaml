@@ -1,0 +1,68 @@
+# Where the knowledge plane reads from.
+#
+# MVP: one file-drop connector over the synthetic NDSS sample pack.
+# Each mapping says which real system a folder imitates, so the agents cite
+# "PlanNet" or "Confluence", not a folder name.
+#
+# To move a system onto a real connector later:
+#   1. implement it in src/nkp/connectors/<system>.py with @register("<type>")
+#   2. add a `connectors:` entry below with its settings (secrets come from env)
+#   3. delete that system's mapping from the sample_pack entry
+# Nothing else changes: every connector produces the same SourceItem shape.
+
+connectors:
+  - name: sample_pack
+    type: filedrop
+    root: sample_data/ndss_kp_sample_pack
+    exclude:
+      - "10_ground_truth/*"            # evaluation only, never ingested
+      - "MANIFEST.json"
+      - "README.md"
+      - "06_confluence/_space_index.json"   # used as sidecar metadata below
+      - "02_sauron/_metadata_catalogue/*"   # used as sidecar metadata below
+    index_files:
+      - file: 06_confluence/_space_index.json
+        list_key: pages
+        key_field: file
+    sidecars:
+      - match: "02_sauron/*.csv"
+        path: "02_sauron/_metadata_catalogue/{stem}.json"
+    mappings:
+      - {match: "01_plannet/*", source_system: PlanNet, data_class: table}
+      - {match: "02_sauron/*", source_system: Sauron, data_class: table}
+      - {match: "03_metrics/grafana/*", source_system: Grafana, data_class: code}
+      - {match: "03_metrics/*", source_system: Metrics (BigQuery), data_class: table}
+      - {match: "04_logs/itsm/*", source_system: ITSM (Spark), data_class: table}
+      - {match: "04_logs/alerts/*", source_system: Night's Watch alerts, data_class: table}
+      - {match: "04_logs/*", source_system: Logs, data_class: log}
+      - {match: "05_models/*", source_system: Planning models, data_class: table}
+      - {match: "06_confluence/*", source_system: Confluence, data_class: document}
+      - {match: "07_repos/*", source_system: GitHub (company repos), data_class: code}
+      - {match: "08_business_logic/strategy/*.json", source_system: Business files, data_class: document}
+      - {match: "08_business_logic/*", source_system: Business files, data_class: table}
+      - {match: "09_work_tracking/*", source_system: Jira, data_class: table}
+
+# Identifiers that mean the same thing across systems. The Reconciler uses
+# them to link entries before asking the LLM anything.
+join_keys:
+  device: "PlanNet nes.name == Sauron site/site1/site2 == SNMP ne1/ne2 == syslog host == ITSM cmdb_ci"
+  link: "PlanNet interface-links.id == metrics interface_link_id; LAG~ne1:if~ne2:if == uSDP object"
+  cablelink: "cablelink_reference / _cablelink_id across Sauron metro tables"
+  peer_port: "peer_port_id == PlanNet circuits.cct_no == netflow peer_port_id"
+  forecast_run: "_run_id / run_id -> group_run_id_mapping"
+  change: "tg_ref (PlanNet TG) <-> upgrade plan <-> ITSM changes"
+  incident: "INC number across alerts, ITSM, Confluence PIR, Jira"
+
+# Regexes that pull canonical keys out of text. Matches become entry `keys`.
+key_patterns:
+  - "\\bINC\\d{7}\\b"
+  - "\\bCHG\\d{7}\\b"
+  - "\\bTG\\d{4}\\b"
+  - "\\bPF-\\d{4}-\\d{3}\\b"
+  - "\\bNDSS-\\d{3}\\b"
+  - "\\bUPG-[A-Z]{3}-\\d{4}\\b"
+  - "\\bGEA-CL-[A-Z]{5}-\\d{3}\\b"
+  - "\\bPP-\\d{4}\\b"
+  - "\\bBA-\\d{3}\\b"
+  - "\\b[a-z][a-z-]*\\d+\\.[a-z]{5}\\b"          # device names, e.g. ta0.thlon
+  - "\\b[A-Z]{3}-[A-Z0-9]+-[A-Z0-9]+-?\\d*\\b"     # rule ids, e.g. MET-GEA-UTIL-80

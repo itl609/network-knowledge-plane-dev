@@ -1,0 +1,54 @@
+{
+  "table_name": "uk_metro_forecast_gea_cablelink_traffic_weekly_v",
+  "_synthetic": true,
+  "description": "Synthetic copy of Sauron table uk_metro_forecast_gea_cablelink_traffic_weekly_v.",
+  "domain": "metro",
+  "time_grain": "weekly",
+  "table_family": "forecast",
+  "columns": [
+    {
+      "name": "_run_id",
+      "dtype": "int64"
+    },
+    {
+      "name": "btswitch_code",
+      "dtype": "object"
+    },
+    {
+      "name": "_cablelink_id",
+      "dtype": "int64"
+    },
+    {
+      "name": "date_start",
+      "dtype": "object"
+    },
+    {
+      "name": "traffic",
+      "dtype": "float64"
+    }
+  ],
+  "sample_rows": [
+    {
+      "_run_id": 412,
+      "btswitch_code": "BTSWCLB88",
+      "_cablelink_id": 1,
+      "date_start": "2027-01-04",
+      "traffic": 5582.82
+    },
+    {
+      "_run_id": 412,
+      "btswitch_code": "BTSWCLB88",
+      "_cablelink_id": 1,
+      "date_start": "2027-01-11",
+      "traffic": 5630.31
+    },
+    {
+      "_run_id": 412,
+      "btswitch_code": "BTSWCLB88",
+      "_cablelink_id": 1,
+      "date_start": "2027-01-18",
+      "traffic": 5674.32
+    }
+  ],
+  "usage_guidance": "Use latest version_id / approved _run_id (see group_run_id_mapping)."
+}

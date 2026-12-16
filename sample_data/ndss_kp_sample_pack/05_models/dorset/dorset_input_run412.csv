@@ -1,0 +1,5 @@
+request_id,upgrade_id,ne_a,ne_b,add_gbps,date,action
+DR-0001,UPG-SUP-0057,sc0.thlon,sc0.eqmnc,800,2027-02-01,add
+DR-0002,UPG-POP-0039,ta0.thlon,pr0.thlon,400,2027-04-12,add
+DR-0003,TG0457,sc0.thlon,sc0.bllon,-4800,2027-12-06,decommission
+DR-0004,TG0457,sc2.thlon,sc0.bllon,4800,2027-12-06,add

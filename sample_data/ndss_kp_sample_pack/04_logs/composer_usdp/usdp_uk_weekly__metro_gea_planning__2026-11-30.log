@@ -1,0 +1,4 @@
+*** Reading remote log from gs://synthetic-composer-logs/dag_id=usdp_uk_weekly/run_id=scheduled__2026-11-30T02:00:00+00:00/task_id=metro_gea_planning/attempt=1.log
+[2026-11-30, 02:30:00 UTC] {metro_gea_planning.py:279} INFO - Applying rule MET-GEA-UTIL-80 (threshold=0.80, lead_time_weeks=12)
+[2026-11-30, 02:31:12 UTC] {metro_gea_planning.py:158} INFO - 71 cablelinks breach threshold within horizon; earliest GEA-CL-CLBER-003 2027-06-14
+[2026-11-30, 02:31:13 UTC] {metro_gea_planning.py:387} INFO - Written uk_metro_forecast_gea_cablelink_upgrade (_run_id=412)

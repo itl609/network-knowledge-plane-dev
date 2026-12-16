@@ -1,0 +1,16 @@
+selected worker: synthetic-worker-03
+fetching ndss/usdp-ci@sha256:4f1c...
+running scripts/ci/test.sh
+============================= test session starts ==============================
+collected 58 items
+tests/metro/test_upgrade_rules.py ........                                [ 13%]
+tests/pop/test_resilience.py .....F                                        [ 24%]
+tests/supercore/test_fluent_adapter.py ......                             [ 34%]
+tests/pnt/test_failover_matrix.py .........                               [ 50%]
+tests/cdn/test_offload.py ......                                           [ 60%]
+tests/common/test_sauron_client.py .......................                 [100%]
+=================================== FAILURES ===================================
+___________________ test_n_minus_1_thlon_within_limits _________________________
+AssertionError: ta1.thlon->pr1.thlon post-failure util 1.31 > 1.0
+========================= 1 failed, 57 passed in 41.2s =========================
+failed

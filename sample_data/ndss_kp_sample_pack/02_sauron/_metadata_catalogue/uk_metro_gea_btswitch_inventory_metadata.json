@@ -1,0 +1,68 @@
+{
+  "table_name": "uk_metro_gea_btswitch_inventory_metadata",
+  "_synthetic": true,
+  "description": "Synthetic copy of Sauron table uk_metro_gea_btswitch_inventory_metadata.",
+  "domain": "metro",
+  "time_grain": "snapshot",
+  "table_family": "reference",
+  "columns": [
+    {
+      "name": "id",
+      "dtype": "int64"
+    },
+    {
+      "name": "btswitch_code",
+      "dtype": "object"
+    },
+    {
+      "name": "exchange_code",
+      "dtype": "object"
+    },
+    {
+      "name": "sky_switch_name",
+      "dtype": "object"
+    },
+    {
+      "name": "is_extended_reach",
+      "dtype": "bool"
+    },
+    {
+      "name": "version_id",
+      "dtype": "int64"
+    },
+    {
+      "name": "_territory_id",
+      "dtype": "int64"
+    }
+  ],
+  "sample_rows": [
+    {
+      "id": 1,
+      "btswitch_code": "BTSWCLB88",
+      "exchange_code": "CLBER",
+      "sky_switch_name": "ma2.clber",
+      "is_extended_reach": false,
+      "version_id": 30,
+      "_territory_id": 1
+    },
+    {
+      "id": 2,
+      "btswitch_code": "BTSWCLB53",
+      "exchange_code": "CLBER",
+      "sky_switch_name": "ma2.clber",
+      "is_extended_reach": false,
+      "version_id": 30,
+      "_territory_id": 1
+    },
+    {
+      "id": 3,
+      "btswitch_code": "BTSWCLB28",
+      "exchange_code": "CLBER",
+      "sky_switch_name": "ma2.clber",
+      "is_extended_reach": false,
+      "version_id": 30,
+      "_territory_id": 1
+    }
+  ],
+  "usage_guidance": "Use latest version_id / approved _run_id (see group_run_id_mapping)."
+}
