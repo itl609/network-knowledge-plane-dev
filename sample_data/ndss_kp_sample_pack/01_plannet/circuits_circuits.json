@@ -1,0 +1,1132 @@
+{
+  "count": 59,
+  "next": null,
+  "previous": null,
+  "_synthetic_export": {
+    "endpoint": "https://plannet.example-test.local/api/circuits/circuits/",
+    "exported_at": "2026-12-14T06:00:12Z"
+  },
+  "results": [
+    {
+      "id": 107002,
+      "cid": "TEL-464092",
+      "cct_no": "PP-0001",
+      "provider": "Telia Carrier",
+      "type": "IP Transit",
+      "subtype": null,
+      "rate": "100G",
+      "capacity": 400000,
+      "is_protected": false,
+      "parent_ref": "AS1299",
+      "termination_a": {
+        "ne": "pt0.thlon",
+        "interface": 502446
+      },
+      "tenant": 1,
+      "commit_rate_mbps": 50000,
+      "description": "TRANSIT Telia Carrier @ THLON"
+    },
+    {
+      "id": 107003,
+      "cid": "TEL-668353",
+      "cct_no": "PP-0002",
+      "provider": "Telia Carrier",
+      "type": "IP Transit",
+      "subtype": null,
+      "rate": "100G",
+      "capacity": 400000,
+      "is_protected": false,
+      "parent_ref": "AS1299",
+      "termination_a": {
+        "ne": "pt1.thlon",
+        "interface": 502447
+      },
+      "tenant": 1,
+      "commit_rate_mbps": 50000,
+      "description": "TRANSIT Telia Carrier @ THLON"
+    },
+    {
+      "id": 107004,
+      "cid": "TEL-305258",
+      "cct_no": "PP-0003",
+      "provider": "Telia Carrier",
+      "type": "IP Transit",
+      "subtype": null,
+      "rate": "100G",
+      "capacity": 400000,
+      "is_protected": false,
+      "parent_ref": "AS1299",
+      "termination_a": {
+        "ne": "pt0.bllon",
+        "interface": 502448
+      },
+      "tenant": 1,
+      "commit_rate_mbps": 50000,
+      "description": "TRANSIT Telia Carrier @ BLLON"
+    },
+    {
+      "id": 107005,
+      "cid": "TEL-914659",
+      "cct_no": "PP-0004",
+      "provider": "Telia Carrier",
+      "type": "IP Transit",
+      "subtype": null,
+      "rate": "100G",
+      "capacity": 200000,
+      "is_protected": false,
+      "parent_ref": "AS1299",
+      "termination_a": {
+        "ne": "pt1.bllon",
+        "interface": 502449
+      },
+      "tenant": 1,
+      "commit_rate_mbps": 50000,
+      "description": "TRANSIT Telia Carrier @ BLLON"
+    },
+    {
+      "id": 107006,
+      "cid": "LUM-518183",
+      "cct_no": "PP-0005",
+      "provider": "Lumen",
+      "type": "IP Transit",
+      "subtype": null,
+      "rate": "100G",
+      "capacity": 400000,
+      "is_protected": false,
+      "parent_ref": "AS3356",
+      "termination_a": {
+        "ne": "pt0.thlon",
+        "interface": 502450
+      },
+      "tenant": 1,
+      "commit_rate_mbps": 50000,
+      "description": "TRANSIT Lumen @ THLON"
+    },
+    {
+      "id": 107007,
+      "cid": "LUM-712113",
+      "cct_no": "PP-0006",
+      "provider": "Lumen",
+      "type": "IP Transit",
+      "subtype": null,
+      "rate": "100G",
+      "capacity": 200000,
+      "is_protected": false,
+      "parent_ref": "AS3356",
+      "termination_a": {
+        "ne": "pt1.thlon",
+        "interface": 502451
+      },
+      "tenant": 1,
+      "commit_rate_mbps": 50000,
+      "description": "TRANSIT Lumen @ THLON"
+    },
+    {
+      "id": 107008,
+      "cid": "LUM-648647",
+      "cct_no": "PP-0007",
+      "provider": "Lumen",
+      "type": "IP Transit",
+      "subtype": null,
+      "rate": "100G",
+      "capacity": 400000,
+      "is_protected": false,
+      "parent_ref": "AS3356",
+      "termination_a": {
+        "ne": "pt0.bllon",
+        "interface": 502452
+      },
+      "tenant": 1,
+      "commit_rate_mbps": 50000,
+      "description": "TRANSIT Lumen @ BLLON"
+    },
+    {
+      "id": 107009,
+      "cid": "LUM-948074",
+      "cct_no": "PP-0008",
+      "provider": "Lumen",
+      "type": "IP Transit",
+      "subtype": null,
+      "rate": "100G",
+      "capacity": 200000,
+      "is_protected": false,
+      "parent_ref": "AS3356",
+      "termination_a": {
+        "ne": "pt1.bllon",
+        "interface": 502453
+      },
+      "tenant": 1,
+      "commit_rate_mbps": 50000,
+      "description": "TRANSIT Lumen @ BLLON"
+    },
+    {
+      "id": 107010,
+      "cid": "VOD-536641",
+      "cct_no": "PP-0009",
+      "provider": "Vodafone Transit",
+      "type": "IP Transit",
+      "subtype": null,
+      "rate": "100G",
+      "capacity": 400000,
+      "is_protected": false,
+      "parent_ref": "AS1273",
+      "termination_a": {
+        "ne": "pt0.thlon",
+        "interface": 502454
+      },
+      "tenant": 1,
+      "commit_rate_mbps": 25000,
+      "description": "TRANSIT Vodafone Transit @ THLON"
+    },
+    {
+      "id": 107011,
+      "cid": "VOD-607975",
+      "cct_no": "PP-0010",
+      "provider": "Vodafone Transit",
+      "type": "IP Transit",
+      "subtype": null,
+      "rate": "100G",
+      "capacity": 200000,
+      "is_protected": false,
+      "parent_ref": "AS1273",
+      "termination_a": {
+        "ne": "pt1.thlon",
+        "interface": 502455
+      },
+      "tenant": 1,
+      "commit_rate_mbps": 25000,
+      "description": "TRANSIT Vodafone Transit @ THLON"
+    },
+    {
+      "id": 107012,
+      "cid": "VOD-363819",
+      "cct_no": "PP-0011",
+      "provider": "Vodafone Transit",
+      "type": "IP Transit",
+      "subtype": null,
+      "rate": "100G",
+      "capacity": 400000,
+      "is_protected": false,
+      "parent_ref": "AS1273",
+      "termination_a": {
+        "ne": "pt0.bllon",
+        "interface": 502456
+      },
+      "tenant": 1,
+      "commit_rate_mbps": 25000,
+      "description": "TRANSIT Vodafone Transit @ BLLON"
+    },
+    {
+      "id": 107013,
+      "cid": "VOD-354988",
+      "cct_no": "PP-0012",
+      "provider": "Vodafone Transit",
+      "type": "IP Transit",
+      "subtype": null,
+      "rate": "100G",
+      "capacity": 200000,
+      "is_protected": false,
+      "parent_ref": "AS1273",
+      "termination_a": {
+        "ne": "pt1.bllon",
+        "interface": 502457
+      },
+      "tenant": 1,
+      "commit_rate_mbps": 25000,
+      "description": "TRANSIT Vodafone Transit @ BLLON"
+    },
+    {
+      "id": 107014,
+      "cid": "GOO-937709",
+      "cct_no": "PP-0013",
+      "provider": "Google",
+      "type": "Private Peering",
+      "subtype": null,
+      "rate": "100G",
+      "capacity": 400000,
+      "is_protected": false,
+      "parent_ref": "AS15169",
+      "termination_a": {
+        "ne": "pt0.thlon",
+        "interface": 502458
+      },
+      "tenant": 1,
+      "commit_rate_mbps": 0,
+      "description": "PNI Google @ THLON"
+    },
+    {
+      "id": 107015,
+      "cid": "GOO-523577",
+      "cct_no": "PP-0014",
+      "provider": "Google",
+      "type": "Private Peering",
+      "subtype": null,
+      "rate": "100G",
+      "capacity": 400000,
+      "is_protected": false,
+      "parent_ref": "AS15169",
+      "termination_a": {
+        "ne": "pt1.thlon",
+        "interface": 502459
+      },
+      "tenant": 1,
+      "commit_rate_mbps": 0,
+      "description": "PNI Google @ THLON"
+    },
+    {
+      "id": 107016,
+      "cid": "GOO-323166",
+      "cct_no": "PP-0015",
+      "provider": "Google",
+      "type": "Private Peering",
+      "subtype": null,
+      "rate": "100G",
+      "capacity": 400000,
+      "is_protected": false,
+      "parent_ref": "AS15169",
+      "termination_a": {
+        "ne": "pt0.bllon",
+        "interface": 502460
+      },
+      "tenant": 1,
+      "commit_rate_mbps": 0,
+      "description": "PNI Google @ BLLON"
+    },
+    {
+      "id": 107017,
+      "cid": "GOO-155536",
+      "cct_no": "PP-0016",
+      "provider": "Google",
+      "type": "Private Peering",
+      "subtype": null,
+      "rate": "100G",
+      "capacity": 400000,
+      "is_protected": false,
+      "parent_ref": "AS15169",
+      "termination_a": {
+        "ne": "pt1.bllon",
+        "interface": 502461
+      },
+      "tenant": 1,
+      "commit_rate_mbps": 0,
+      "description": "PNI Google @ BLLON"
+    },
+    {
+      "id": 107018,
+      "cid": "GOO-147007",
+      "cct_no": "PP-0017",
+      "provider": "Google",
+      "type": "Private Peering",
+      "subtype": null,
+      "rate": "100G",
+      "capacity": 200000,
+      "is_protected": false,
+      "parent_ref": "AS15169",
+      "termination_a": {
+        "ne": "pt0.eqmnc",
+        "interface": 502462
+      },
+      "tenant": 1,
+      "commit_rate_mbps": 0,
+      "description": "PNI Google @ EQMNC"
+    },
+    {
+      "id": 107019,
+      "cid": "GOO-465617",
+      "cct_no": "PP-0018",
+      "provider": "Google",
+      "type": "Private Peering",
+      "subtype": null,
+      "rate": "100G",
+      "capacity": 200000,
+      "is_protected": false,
+      "parent_ref": "AS15169",
+      "termination_a": {
+        "ne": "pt1.eqmnc",
+        "interface": 502463
+      },
+      "tenant": 1,
+      "commit_rate_mbps": 0,
+      "description": "PNI Google @ EQMNC"
+    },
+    {
+      "id": 107020,
+      "cid": "NET-615474",
+      "cct_no": "PP-0019",
+      "provider": "Netflix",
+      "type": "Private Peering",
+      "subtype": null,
+      "rate": "100G",
+      "capacity": 400000,
+      "is_protected": false,
+      "parent_ref": "AS2906",
+      "termination_a": {
+        "ne": "pt0.thlon",
+        "interface": 502464
+      },
+      "tenant": 1,
+      "commit_rate_mbps": 0,
+      "description": "PNI Netflix @ THLON"
+    },
+    {
+      "id": 107021,
+      "cid": "NET-516641",
+      "cct_no": "PP-0020",
+      "provider": "Netflix",
+      "type": "Private Peering",
+      "subtype": null,
+      "rate": "100G",
+      "capacity": 200000,
+      "is_protected": false,
+      "parent_ref": "AS2906",
+      "termination_a": {
+        "ne": "pt1.thlon",
+        "interface": 502465
+      },
+      "tenant": 1,
+      "commit_rate_mbps": 0,
+      "description": "PNI Netflix @ THLON"
+    },
+    {
+      "id": 107022,
+      "cid": "NET-844360",
+      "cct_no": "PP-0021",
+      "provider": "Netflix",
+      "type": "Private Peering",
+      "subtype": null,
+      "rate": "100G",
+      "capacity": 400000,
+      "is_protected": false,
+      "parent_ref": "AS2906",
+      "termination_a": {
+        "ne": "pt0.bllon",
+        "interface": 502466
+      },
+      "tenant": 1,
+      "commit_rate_mbps": 0,
+      "description": "PNI Netflix @ BLLON"
+    },
+    {
+      "id": 107023,
+      "cid": "NET-648060",
+      "cct_no": "PP-0022",
+      "provider": "Netflix",
+      "type": "Private Peering",
+      "subtype": null,
+      "rate": "100G",
+      "capacity": 200000,
+      "is_protected": false,
+      "parent_ref": "AS2906",
+      "termination_a": {
+        "ne": "pt1.bllon",
+        "interface": 502467
+      },
+      "tenant": 1,
+      "commit_rate_mbps": 0,
+      "description": "PNI Netflix @ BLLON"
+    },
+    {
+      "id": 107024,
+      "cid": "NET-963649",
+      "cct_no": "PP-0023",
+      "provider": "Netflix",
+      "type": "Private Peering",
+      "subtype": null,
+      "rate": "100G",
+      "capacity": 400000,
+      "is_protected": false,
+      "parent_ref": "AS2906",
+      "termination_a": {
+        "ne": "pt0.eqmnc",
+        "interface": 502468
+      },
+      "tenant": 1,
+      "commit_rate_mbps": 0,
+      "description": "PNI Netflix @ EQMNC"
+    },
+    {
+      "id": 107025,
+      "cid": "NET-649656",
+      "cct_no": "PP-0024",
+      "provider": "Netflix",
+      "type": "Private Peering",
+      "subtype": null,
+      "rate": "100G",
+      "capacity": 200000,
+      "is_protected": false,
+      "parent_ref": "AS2906",
+      "termination_a": {
+        "ne": "pt1.eqmnc",
+        "interface": 502469
+      },
+      "tenant": 1,
+      "commit_rate_mbps": 0,
+      "description": "PNI Netflix @ EQMNC"
+    },
+    {
+      "id": 107026,
+      "cid": "MET-314104",
+      "cct_no": "PP-0025",
+      "provider": "Meta",
+      "type": "Private Peering",
+      "subtype": null,
+      "rate": "100G",
+      "capacity": 400000,
+      "is_protected": false,
+      "parent_ref": "AS32934",
+      "termination_a": {
+        "ne": "pt0.thlon",
+        "interface": 502470
+      },
+      "tenant": 1,
+      "commit_rate_mbps": 0,
+      "description": "PNI Meta @ THLON"
+    },
+    {
+      "id": 107027,
+      "cid": "MET-813271",
+      "cct_no": "PP-0026",
+      "provider": "Meta",
+      "type": "Private Peering",
+      "subtype": null,
+      "rate": "100G",
+      "capacity": 200000,
+      "is_protected": false,
+      "parent_ref": "AS32934",
+      "termination_a": {
+        "ne": "pt1.thlon",
+        "interface": 502471
+      },
+      "tenant": 1,
+      "commit_rate_mbps": 0,
+      "description": "PNI Meta @ THLON"
+    },
+    {
+      "id": 107028,
+      "cid": "MET-813173",
+      "cct_no": "PP-0027",
+      "provider": "Meta",
+      "type": "Private Peering",
+      "subtype": null,
+      "rate": "100G",
+      "capacity": 200000,
+      "is_protected": false,
+      "parent_ref": "AS32934",
+      "termination_a": {
+        "ne": "pt0.bllon",
+        "interface": 502472
+      },
+      "tenant": 1,
+      "commit_rate_mbps": 0,
+      "description": "PNI Meta @ BLLON"
+    },
+    {
+      "id": 107029,
+      "cid": "MET-927679",
+      "cct_no": "PP-0028",
+      "provider": "Meta",
+      "type": "Private Peering",
+      "subtype": null,
+      "rate": "100G",
+      "capacity": 400000,
+      "is_protected": false,
+      "parent_ref": "AS32934",
+      "termination_a": {
+        "ne": "pt1.bllon",
+        "interface": 502473
+      },
+      "tenant": 1,
+      "commit_rate_mbps": 0,
+      "description": "PNI Meta @ BLLON"
+    },
+    {
+      "id": 107030,
+      "cid": "MET-514971",
+      "cct_no": "PP-0029",
+      "provider": "Meta",
+      "type": "Private Peering",
+      "subtype": null,
+      "rate": "100G",
+      "capacity": 400000,
+      "is_protected": false,
+      "parent_ref": "AS32934",
+      "termination_a": {
+        "ne": "pt0.eqmnc",
+        "interface": 502474
+      },
+      "tenant": 1,
+      "commit_rate_mbps": 0,
+      "description": "PNI Meta @ EQMNC"
+    },
+    {
+      "id": 107031,
+      "cid": "MET-771093",
+      "cct_no": "PP-0030",
+      "provider": "Meta",
+      "type": "Private Peering",
+      "subtype": null,
+      "rate": "100G",
+      "capacity": 400000,
+      "is_protected": false,
+      "parent_ref": "AS32934",
+      "termination_a": {
+        "ne": "pt1.eqmnc",
+        "interface": 502475
+      },
+      "tenant": 1,
+      "commit_rate_mbps": 0,
+      "description": "PNI Meta @ EQMNC"
+    },
+    {
+      "id": 107032,
+      "cid": "AMA-963534",
+      "cct_no": "PP-0031",
+      "provider": "Amazon",
+      "type": "Private Peering",
+      "subtype": null,
+      "rate": "100G",
+      "capacity": 200000,
+      "is_protected": false,
+      "parent_ref": "AS16509",
+      "termination_a": {
+        "ne": "pt0.thlon",
+        "interface": 502476
+      },
+      "tenant": 1,
+      "commit_rate_mbps": 0,
+      "description": "PNI Amazon @ THLON"
+    },
+    {
+      "id": 107033,
+      "cid": "AMA-862735",
+      "cct_no": "PP-0032",
+      "provider": "Amazon",
+      "type": "Private Peering",
+      "subtype": null,
+      "rate": "100G",
+      "capacity": 400000,
+      "is_protected": false,
+      "parent_ref": "AS16509",
+      "termination_a": {
+        "ne": "pt1.thlon",
+        "interface": 502477
+      },
+      "tenant": 1,
+      "commit_rate_mbps": 0,
+      "description": "PNI Amazon @ THLON"
+    },
+    {
+      "id": 107034,
+      "cid": "AMA-186355",
+      "cct_no": "PP-0033",
+      "provider": "Amazon",
+      "type": "Private Peering",
+      "subtype": null,
+      "rate": "100G",
+      "capacity": 400000,
+      "is_protected": false,
+      "parent_ref": "AS16509",
+      "termination_a": {
+        "ne": "pt0.bllon",
+        "interface": 502478
+      },
+      "tenant": 1,
+      "commit_rate_mbps": 0,
+      "description": "PNI Amazon @ BLLON"
+    },
+    {
+      "id": 107035,
+      "cid": "AMA-389094",
+      "cct_no": "PP-0034",
+      "provider": "Amazon",
+      "type": "Private Peering",
+      "subtype": null,
+      "rate": "100G",
+      "capacity": 200000,
+      "is_protected": false,
+      "parent_ref": "AS16509",
+      "termination_a": {
+        "ne": "pt1.bllon",
+        "interface": 502479
+      },
+      "tenant": 1,
+      "commit_rate_mbps": 0,
+      "description": "PNI Amazon @ BLLON"
+    },
+    {
+      "id": 107036,
+      "cid": "AMA-576785",
+      "cct_no": "PP-0035",
+      "provider": "Amazon",
+      "type": "Private Peering",
+      "subtype": null,
+      "rate": "100G",
+      "capacity": 200000,
+      "is_protected": false,
+      "parent_ref": "AS16509",
+      "termination_a": {
+        "ne": "pt0.eqmnc",
+        "interface": 502480
+      },
+      "tenant": 1,
+      "commit_rate_mbps": 0,
+      "description": "PNI Amazon @ EQMNC"
+    },
+    {
+      "id": 107037,
+      "cid": "AMA-715410",
+      "cct_no": "PP-0036",
+      "provider": "Amazon",
+      "type": "Private Peering",
+      "subtype": null,
+      "rate": "100G",
+      "capacity": 200000,
+      "is_protected": false,
+      "parent_ref": "AS16509",
+      "termination_a": {
+        "ne": "pt1.eqmnc",
+        "interface": 502481
+      },
+      "tenant": 1,
+      "commit_rate_mbps": 0,
+      "description": "PNI Amazon @ EQMNC"
+    },
+    {
+      "id": 107038,
+      "cid": "AKA-833766",
+      "cct_no": "PP-0037",
+      "provider": "Akamai",
+      "type": "Private Peering",
+      "subtype": null,
+      "rate": "100G",
+      "capacity": 200000,
+      "is_protected": false,
+      "parent_ref": "AS20940",
+      "termination_a": {
+        "ne": "pt0.thlon",
+        "interface": 502482
+      },
+      "tenant": 1,
+      "commit_rate_mbps": 0,
+      "description": "PNI Akamai @ THLON"
+    },
+    {
+      "id": 107039,
+      "cid": "AKA-286469",
+      "cct_no": "PP-0038",
+      "provider": "Akamai",
+      "type": "Private Peering",
+      "subtype": null,
+      "rate": "100G",
+      "capacity": 200000,
+      "is_protected": false,
+      "parent_ref": "AS20940",
+      "termination_a": {
+        "ne": "pt1.thlon",
+        "interface": 502483
+      },
+      "tenant": 1,
+      "commit_rate_mbps": 0,
+      "description": "PNI Akamai @ THLON"
+    },
+    {
+      "id": 107040,
+      "cid": "AKA-324361",
+      "cct_no": "PP-0039",
+      "provider": "Akamai",
+      "type": "Private Peering",
+      "subtype": null,
+      "rate": "100G",
+      "capacity": 400000,
+      "is_protected": false,
+      "parent_ref": "AS20940",
+      "termination_a": {
+        "ne": "pt0.bllon",
+        "interface": 502484
+      },
+      "tenant": 1,
+      "commit_rate_mbps": 0,
+      "description": "PNI Akamai @ BLLON"
+    },
+    {
+      "id": 107041,
+      "cid": "AKA-858231",
+      "cct_no": "PP-0040",
+      "provider": "Akamai",
+      "type": "Private Peering",
+      "subtype": null,
+      "rate": "100G",
+      "capacity": 200000,
+      "is_protected": false,
+      "parent_ref": "AS20940",
+      "termination_a": {
+        "ne": "pt1.bllon",
+        "interface": 502485
+      },
+      "tenant": 1,
+      "commit_rate_mbps": 0,
+      "description": "PNI Akamai @ BLLON"
+    },
+    {
+      "id": 107042,
+      "cid": "MIC-834496",
+      "cct_no": "PP-0041",
+      "provider": "Microsoft",
+      "type": "Private Peering",
+      "subtype": null,
+      "rate": "100G",
+      "capacity": 400000,
+      "is_protected": false,
+      "parent_ref": "AS8075",
+      "termination_a": {
+        "ne": "pt0.thlon",
+        "interface": 502486
+      },
+      "tenant": 1,
+      "commit_rate_mbps": 0,
+      "description": "PNI Microsoft @ THLON"
+    },
+    {
+      "id": 107043,
+      "cid": "MIC-252450",
+      "cct_no": "PP-0042",
+      "provider": "Microsoft",
+      "type": "Private Peering",
+      "subtype": null,
+      "rate": "100G",
+      "capacity": 400000,
+      "is_protected": false,
+      "parent_ref": "AS8075",
+      "termination_a": {
+        "ne": "pt1.thlon",
+        "interface": 502487
+      },
+      "tenant": 1,
+      "commit_rate_mbps": 0,
+      "description": "PNI Microsoft @ THLON"
+    },
+    {
+      "id": 107044,
+      "cid": "MIC-680078",
+      "cct_no": "PP-0043",
+      "provider": "Microsoft",
+      "type": "Private Peering",
+      "subtype": null,
+      "rate": "100G",
+      "capacity": 400000,
+      "is_protected": false,
+      "parent_ref": "AS8075",
+      "termination_a": {
+        "ne": "pt0.bllon",
+        "interface": 502488
+      },
+      "tenant": 1,
+      "commit_rate_mbps": 0,
+      "description": "PNI Microsoft @ BLLON"
+    },
+    {
+      "id": 107045,
+      "cid": "MIC-792334",
+      "cct_no": "PP-0044",
+      "provider": "Microsoft",
+      "type": "Private Peering",
+      "subtype": null,
+      "rate": "100G",
+      "capacity": 400000,
+      "is_protected": false,
+      "parent_ref": "AS8075",
+      "termination_a": {
+        "ne": "pt1.bllon",
+        "interface": 502489
+      },
+      "tenant": 1,
+      "commit_rate_mbps": 0,
+      "description": "PNI Microsoft @ BLLON"
+    },
+    {
+      "id": 107046,
+      "cid": "APP-825487",
+      "cct_no": "PP-0045",
+      "provider": "Apple",
+      "type": "Private Peering",
+      "subtype": null,
+      "rate": "100G",
+      "capacity": 400000,
+      "is_protected": false,
+      "parent_ref": "AS714",
+      "termination_a": {
+        "ne": "pt0.thlon",
+        "interface": 502490
+      },
+      "tenant": 1,
+      "commit_rate_mbps": 0,
+      "description": "PNI Apple @ THLON"
+    },
+    {
+      "id": 107047,
+      "cid": "APP-976663",
+      "cct_no": "PP-0046",
+      "provider": "Apple",
+      "type": "Private Peering",
+      "subtype": null,
+      "rate": "100G",
+      "capacity": 400000,
+      "is_protected": false,
+      "parent_ref": "AS714",
+      "termination_a": {
+        "ne": "pt1.thlon",
+        "interface": 502491
+      },
+      "tenant": 1,
+      "commit_rate_mbps": 0,
+      "description": "PNI Apple @ THLON"
+    },
+    {
+      "id": 107048,
+      "cid": "APP-586082",
+      "cct_no": "PP-0047",
+      "provider": "Apple",
+      "type": "Private Peering",
+      "subtype": null,
+      "rate": "100G",
+      "capacity": 400000,
+      "is_protected": false,
+      "parent_ref": "AS714",
+      "termination_a": {
+        "ne": "pt0.bllon",
+        "interface": 502492
+      },
+      "tenant": 1,
+      "commit_rate_mbps": 0,
+      "description": "PNI Apple @ BLLON"
+    },
+    {
+      "id": 107049,
+      "cid": "APP-398156",
+      "cct_no": "PP-0048",
+      "provider": "Apple",
+      "type": "Private Peering",
+      "subtype": null,
+      "rate": "100G",
+      "capacity": 200000,
+      "is_protected": false,
+      "parent_ref": "AS714",
+      "termination_a": {
+        "ne": "pt1.bllon",
+        "interface": 502493
+      },
+      "tenant": 1,
+      "commit_rate_mbps": 0,
+      "description": "PNI Apple @ BLLON"
+    },
+    {
+      "id": 107050,
+      "cid": "LIN-536655",
+      "cct_no": "PP-0049",
+      "provider": "LINX LON1",
+      "type": "IXP Port",
+      "subtype": null,
+      "rate": "100G",
+      "capacity": 200000,
+      "is_protected": false,
+      "parent_ref": "AS5459",
+      "termination_a": {
+        "ne": "pt0.thlon",
+        "interface": 502494
+      },
+      "tenant": 1,
+      "commit_rate_mbps": 0,
+      "description": "IXP LINX LON1 @ THLON"
+    },
+    {
+      "id": 107051,
+      "cid": "LIN-507377",
+      "cct_no": "PP-0050",
+      "provider": "LINX LON1",
+      "type": "IXP Port",
+      "subtype": null,
+      "rate": "100G",
+      "capacity": 200000,
+      "is_protected": false,
+      "parent_ref": "AS5459",
+      "termination_a": {
+        "ne": "pt0.bllon",
+        "interface": 502495
+      },
+      "tenant": 1,
+      "commit_rate_mbps": 0,
+      "description": "IXP LINX LON1 @ BLLON"
+    },
+    {
+      "id": 107052,
+      "cid": "LIN-120917",
+      "cct_no": "PP-0051",
+      "provider": "LINX MAN",
+      "type": "IXP Port",
+      "subtype": null,
+      "rate": "100G",
+      "capacity": 200000,
+      "is_protected": false,
+      "parent_ref": "AS5459",
+      "termination_a": {
+        "ne": "pt0.eqmnc",
+        "interface": 502496
+      },
+      "tenant": 1,
+      "commit_rate_mbps": 0,
+      "description": "IXP LINX MAN @ EQMNC"
+    },
+    {
+      "id": 107053,
+      "cid": "BT-152973",
+      "cct_no": "PP-0052",
+      "provider": "BT",
+      "type": "Private Peering",
+      "subtype": null,
+      "rate": "100G",
+      "capacity": 400000,
+      "is_protected": false,
+      "parent_ref": "AS2856",
+      "termination_a": {
+        "ne": "pt0.thlon",
+        "interface": 502497
+      },
+      "tenant": 1,
+      "commit_rate_mbps": 0,
+      "description": "PNI BT @ THLON"
+    },
+    {
+      "id": 107054,
+      "cid": "BT-921682",
+      "cct_no": "PP-0053",
+      "provider": "BT",
+      "type": "Private Peering",
+      "subtype": null,
+      "rate": "100G",
+      "capacity": 400000,
+      "is_protected": false,
+      "parent_ref": "AS2856",
+      "termination_a": {
+        "ne": "pt1.thlon",
+        "interface": 502498
+      },
+      "tenant": 1,
+      "commit_rate_mbps": 0,
+      "description": "PNI BT @ THLON"
+    },
+    {
+      "id": 107055,
+      "cid": "BT-149837",
+      "cct_no": "PP-0054",
+      "provider": "BT",
+      "type": "Private Peering",
+      "subtype": null,
+      "rate": "100G",
+      "capacity": 200000,
+      "is_protected": false,
+      "parent_ref": "AS2856",
+      "termination_a": {
+        "ne": "pt0.bllon",
+        "interface": 502499
+      },
+      "tenant": 1,
+      "commit_rate_mbps": 0,
+      "description": "PNI BT @ BLLON"
+    },
+    {
+      "id": 107056,
+      "cid": "BT-998712",
+      "cct_no": "PP-0055",
+      "provider": "BT",
+      "type": "Private Peering",
+      "subtype": null,
+      "rate": "100G",
+      "capacity": 400000,
+      "is_protected": false,
+      "parent_ref": "AS2856",
+      "termination_a": {
+        "ne": "pt1.bllon",
+        "interface": 502500
+      },
+      "tenant": 1,
+      "commit_rate_mbps": 0,
+      "description": "PNI BT @ BLLON"
+    },
+    {
+      "id": 107057,
+      "cid": "CLO-795359",
+      "cct_no": "PP-0056",
+      "provider": "Cloudflare",
+      "type": "Private Peering",
+      "subtype": null,
+      "rate": "100G",
+      "capacity": 200000,
+      "is_protected": false,
+      "parent_ref": "AS13335",
+      "termination_a": {
+        "ne": "pt0.thlon",
+        "interface": 502501
+      },
+      "tenant": 1,
+      "commit_rate_mbps": 0,
+      "description": "PNI Cloudflare @ THLON"
+    },
+    {
+      "id": 107058,
+      "cid": "CLO-593428",
+      "cct_no": "PP-0057",
+      "provider": "Cloudflare",
+      "type": "Private Peering",
+      "subtype": null,
+      "rate": "100G",
+      "capacity": 400000,
+      "is_protected": false,
+      "parent_ref": "AS13335",
+      "termination_a": {
+        "ne": "pt1.thlon",
+        "interface": 502502
+      },
+      "tenant": 1,
+      "commit_rate_mbps": 0,
+      "description": "PNI Cloudflare @ THLON"
+    },
+    {
+      "id": 107059,
+      "cid": "CLO-679706",
+      "cct_no": "PP-0058",
+      "provider": "Cloudflare",
+      "type": "Private Peering",
+      "subtype": null,
+      "rate": "100G",
+      "capacity": 400000,
+      "is_protected": false,
+      "parent_ref": "AS13335",
+      "termination_a": {
+        "ne": "pt0.bllon",
+        "interface": 502503
+      },
+      "tenant": 1,
+      "commit_rate_mbps": 0,
+      "description": "PNI Cloudflare @ BLLON"
+    },
+    {
+      "id": 107060,
+      "cid": "CLO-866060",
+      "cct_no": "PP-0059",
+      "provider": "Cloudflare",
+      "type": "Private Peering",
+      "subtype": null,
+      "rate": "100G",
+      "capacity": 400000,
+      "is_protected": false,
+      "parent_ref": "AS13335",
+      "termination_a": {
+        "ne": "pt1.bllon",
+        "interface": 502504
+      },
+      "tenant": 1,
+      "commit_rate_mbps": 0,
+      "description": "PNI Cloudflare @ BLLON"
+    }
+  ]
+}

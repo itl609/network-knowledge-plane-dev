@@ -1,0 +1,5008 @@
+{
+  "count": 263,
+  "next": null,
+  "previous": null,
+  "_synthetic_export": {
+    "endpoint": "https://plannet.example-test.local/api/dcim/interface-links/",
+    "exported_at": "2026-12-14T06:00:12Z"
+  },
+  "results": [
+    {
+      "id": 300002,
+      "name": "LAG~ma2.clber:Bundle-Ether14~ta0.thlon:Bundle-Ether196",
+      "link_type": "LAG",
+      "link_class": "metro.ma-ta",
+      "ne_1": "ma2.clber",
+      "interface_1": 500002,
+      "ne_2": "ta0.thlon",
+      "interface_2": 500003,
+      "rate": "100G",
+      "member_count": 3,
+      "capacity": 300000,
+      "is_active": true,
+      "atg": 2,
+      "dtg": null,
+      "domains": [
+        "metro"
+      ]
+    },
+    {
+      "id": 300003,
+      "name": "LAG~ma2.clber:Bundle-Ether27~ta1.thlon:Bundle-Ether163",
+      "link_type": "LAG",
+      "link_class": "metro.ma-ta",
+      "ne_1": "ma2.clber",
+      "interface_1": 500010,
+      "ne_2": "ta1.thlon",
+      "interface_2": 500011,
+      "rate": "100G",
+      "member_count": 4,
+      "capacity": 400000,
+      "is_active": true,
+      "atg": 2,
+      "dtg": null,
+      "domains": [
+        "metro"
+      ]
+    },
+    {
+      "id": 300004,
+      "name": "LAG~ma2.mrmer:Bundle-Ether72~ta0.bllon:Bundle-Ether166",
+      "link_type": "LAG",
+      "link_class": "metro.ma-ta",
+      "ne_1": "ma2.mrmer",
+      "interface_1": 500020,
+      "ne_2": "ta0.bllon",
+      "interface_2": 500021,
+      "rate": "100G",
+      "member_count": 3,
+      "capacity": 300000,
+      "is_active": true,
+      "atg": 2,
+      "dtg": null,
+      "domains": [
+        "metro"
+      ]
+    },
+    {
+      "id": 300005,
+      "name": "LAG~ma2.mrmer:Bundle-Ether64~ta1.bllon:Bundle-Ether126",
+      "link_type": "LAG",
+      "link_class": "metro.ma-ta",
+      "ne_1": "ma2.mrmer",
+      "interface_1": 500028,
+      "ne_2": "ta1.bllon",
+      "interface_2": 500029,
+      "rate": "100G",
+      "member_count": 4,
+      "capacity": 400000,
+      "is_active": true,
+      "atg": 2,
+      "dtg": null,
+      "domains": [
+        "metro"
+      ]
+    },
+    {
+      "id": 300006,
+      "name": "LAG~ma3.mrmer:Bundle-Ether28~ta0.bllon:Bundle-Ether114",
+      "link_type": "LAG",
+      "link_class": "metro.ma-ta",
+      "ne_1": "ma3.mrmer",
+      "interface_1": 500038,
+      "ne_2": "ta0.bllon",
+      "interface_2": 500039,
+      "rate": "100G",
+      "member_count": 4,
+      "capacity": 400000,
+      "is_active": true,
+      "atg": 2,
+      "dtg": null,
+      "domains": [
+        "metro"
+      ]
+    },
+    {
+      "id": 300007,
+      "name": "LAG~ma3.mrmer:Bundle-Ether12~ta1.bllon:Bundle-Ether127",
+      "link_type": "LAG",
+      "link_class": "metro.ma-ta",
+      "ne_1": "ma3.mrmer",
+      "interface_1": 500048,
+      "ne_2": "ta1.bllon",
+      "interface_2": 500049,
+      "rate": "100G",
+      "member_count": 4,
+      "capacity": 400000,
+      "is_active": true,
+      "atg": 2,
+      "dtg": null,
+      "domains": [
+        "metro"
+      ]
+    },
+    {
+      "id": 300008,
+      "name": "LAG~ma2.ememe:Bundle-Ether89~ta0.thlon:Bundle-Ether147",
+      "link_type": "LAG",
+      "link_class": "metro.ma-ta",
+      "ne_1": "ma2.ememe",
+      "interface_1": 500058,
+      "ne_2": "ta0.thlon",
+      "interface_2": 500059,
+      "rate": "100G",
+      "member_count": 4,
+      "capacity": 400000,
+      "is_active": true,
+      "atg": 2,
+      "dtg": null,
+      "domains": [
+        "metro"
+      ]
+    },
+    {
+      "id": 300009,
+      "name": "LAG~ma2.ememe:Bundle-Ether24~ta1.thlon:Bundle-Ether108",
+      "link_type": "LAG",
+      "link_class": "metro.ma-ta",
+      "ne_1": "ma2.ememe",
+      "interface_1": 500068,
+      "ne_2": "ta1.thlon",
+      "interface_2": 500069,
+      "rate": "100G",
+      "member_count": 2,
+      "capacity": 200000,
+      "is_active": true,
+      "atg": 2,
+      "dtg": null,
+      "domains": [
+        "metro"
+      ]
+    },
+    {
+      "id": 300010,
+      "name": "LAG~ma2.lhhac:Bundle-Ether69~ta0.bllon:Bundle-Ether130",
+      "link_type": "LAG",
+      "link_class": "metro.ma-ta",
+      "ne_1": "ma2.lhhac",
+      "interface_1": 500074,
+      "ne_2": "ta0.bllon",
+      "interface_2": 500075,
+      "rate": "100G",
+      "member_count": 3,
+      "capacity": 300000,
+      "is_active": true,
+      "atg": 2,
+      "dtg": null,
+      "domains": [
+        "metro"
+      ]
+    },
+    {
+      "id": 300011,
+      "name": "LAG~ma2.lhhac:Bundle-Ether13~ta1.bllon:Bundle-Ether188",
+      "link_type": "LAG",
+      "link_class": "metro.ma-ta",
+      "ne_1": "ma2.lhhac",
+      "interface_1": 500082,
+      "ne_2": "ta1.bllon",
+      "interface_2": 500083,
+      "rate": "100G",
+      "member_count": 3,
+      "capacity": 300000,
+      "is_active": true,
+      "atg": 2,
+      "dtg": null,
+      "domains": [
+        "metro"
+      ]
+    },
+    {
+      "id": 300012,
+      "name": "LAG~ma2.crcro:Bundle-Ether53~ta0.thlon:Bundle-Ether146",
+      "link_type": "LAG",
+      "link_class": "metro.ma-ta",
+      "ne_1": "ma2.crcro",
+      "interface_1": 500090,
+      "ne_2": "ta0.thlon",
+      "interface_2": 500091,
+      "rate": "100G",
+      "member_count": 4,
+      "capacity": 400000,
+      "is_active": true,
+      "atg": 2,
+      "dtg": null,
+      "domains": [
+        "metro"
+      ]
+    },
+    {
+      "id": 300013,
+      "name": "LAG~ma2.crcro:Bundle-Ether89~ta1.thlon:Bundle-Ether141",
+      "link_type": "LAG",
+      "link_class": "metro.ma-ta",
+      "ne_1": "ma2.crcro",
+      "interface_1": 500100,
+      "ne_2": "ta1.thlon",
+      "interface_2": 500101,
+      "rate": "100G",
+      "member_count": 2,
+      "capacity": 200000,
+      "is_active": true,
+      "atg": 2,
+      "dtg": null,
+      "domains": [
+        "metro"
+      ]
+    },
+    {
+      "id": 300014,
+      "name": "LAG~ma2.eaeal:Bundle-Ether89~ta0.bllon:Bundle-Ether149",
+      "link_type": "LAG",
+      "link_class": "metro.ma-ta",
+      "ne_1": "ma2.eaeal",
+      "interface_1": 500106,
+      "ne_2": "ta0.bllon",
+      "interface_2": 500107,
+      "rate": "100G",
+      "member_count": 3,
+      "capacity": 300000,
+      "is_active": true,
+      "atg": 2,
+      "dtg": null,
+      "domains": [
+        "metro"
+      ]
+    },
+    {
+      "id": 300015,
+      "name": "LAG~ma2.eaeal:Bundle-Ether22~ta1.bllon:Bundle-Ether169",
+      "link_type": "LAG",
+      "link_class": "metro.ma-ta",
+      "ne_1": "ma2.eaeal",
+      "interface_1": 500114,
+      "ne_2": "ta1.bllon",
+      "interface_2": 500115,
+      "rate": "100G",
+      "member_count": 2,
+      "capacity": 200000,
+      "is_active": true,
+      "atg": 2,
+      "dtg": null,
+      "domains": [
+        "metro"
+      ]
+    },
+    {
+      "id": 300016,
+      "name": "LAG~ma2.ststr:Bundle-Ether88~ta0.thlon:Bundle-Ether150",
+      "link_type": "LAG",
+      "link_class": "metro.ma-ta",
+      "ne_1": "ma2.ststr",
+      "interface_1": 500120,
+      "ne_2": "ta0.thlon",
+      "interface_2": 500121,
+      "rate": "100G",
+      "member_count": 2,
+      "capacity": 200000,
+      "is_active": true,
+      "atg": 2,
+      "dtg": null,
+      "domains": [
+        "metro"
+      ]
+    },
+    {
+      "id": 300017,
+      "name": "LAG~ma2.ststr:Bundle-Ether20~ta1.thlon:Bundle-Ether108",
+      "link_type": "LAG",
+      "link_class": "metro.ma-ta",
+      "ne_1": "ma2.ststr",
+      "interface_1": 500126,
+      "ne_2": "ta1.thlon",
+      "interface_2": 500127,
+      "rate": "100G",
+      "member_count": 4,
+      "capacity": 400000,
+      "is_active": true,
+      "atg": 2,
+      "dtg": null,
+      "domains": [
+        "metro"
+      ]
+    },
+    {
+      "id": 300018,
+      "name": "LAG~ma2.wmwim:Bundle-Ether34~ta0.bllon:Bundle-Ether124",
+      "link_type": "LAG",
+      "link_class": "metro.ma-ta",
+      "ne_1": "ma2.wmwim",
+      "interface_1": 500136,
+      "ne_2": "ta0.bllon",
+      "interface_2": 500137,
+      "rate": "100G",
+      "member_count": 2,
+      "capacity": 200000,
+      "is_active": true,
+      "atg": 2,
+      "dtg": null,
+      "domains": [
+        "metro"
+      ]
+    },
+    {
+      "id": 300019,
+      "name": "LAG~ma2.wmwim:Bundle-Ether19~ta1.bllon:Bundle-Ether155",
+      "link_type": "LAG",
+      "link_class": "metro.ma-ta",
+      "ne_1": "ma2.wmwim",
+      "interface_1": 500142,
+      "ne_2": "ta1.bllon",
+      "interface_2": 500143,
+      "rate": "100G",
+      "member_count": 4,
+      "capacity": 400000,
+      "is_active": true,
+      "atg": 2,
+      "dtg": null,
+      "domains": [
+        "metro"
+      ]
+    },
+    {
+      "id": 300020,
+      "name": "LAG~ma2.isisl:Bundle-Ether59~ta0.thlon:Bundle-Ether138",
+      "link_type": "LAG",
+      "link_class": "metro.ma-ta",
+      "ne_1": "ma2.isisl",
+      "interface_1": 500152,
+      "ne_2": "ta0.thlon",
+      "interface_2": 500153,
+      "rate": "100G",
+      "member_count": 2,
+      "capacity": 200000,
+      "is_active": true,
+      "atg": 2,
+      "dtg": null,
+      "domains": [
+        "metro"
+      ]
+    },
+    {
+      "id": 300021,
+      "name": "LAG~ma2.isisl:Bundle-Ether81~ta1.thlon:Bundle-Ether183",
+      "link_type": "LAG",
+      "link_class": "metro.ma-ta",
+      "ne_1": "ma2.isisl",
+      "interface_1": 500158,
+      "ne_2": "ta1.thlon",
+      "interface_2": 500159,
+      "rate": "100G",
+      "member_count": 2,
+      "capacity": 200000,
+      "is_active": true,
+      "atg": 2,
+      "dtg": null,
+      "domains": [
+        "metro"
+      ]
+    },
+    {
+      "id": 300022,
+      "name": "LAG~ma3.isisl:Bundle-Ether31~ta0.thlon:Bundle-Ether140",
+      "link_type": "LAG",
+      "link_class": "metro.ma-ta",
+      "ne_1": "ma3.isisl",
+      "interface_1": 500164,
+      "ne_2": "ta0.thlon",
+      "interface_2": 500165,
+      "rate": "100G",
+      "member_count": 4,
+      "capacity": 400000,
+      "is_active": true,
+      "atg": 2,
+      "dtg": null,
+      "domains": [
+        "metro"
+      ]
+    },
+    {
+      "id": 300023,
+      "name": "LAG~ma3.isisl:Bundle-Ether21~ta1.thlon:Bundle-Ether179",
+      "link_type": "LAG",
+      "link_class": "metro.ma-ta",
+      "ne_1": "ma3.isisl",
+      "interface_1": 500174,
+      "ne_2": "ta1.thlon",
+      "interface_2": 500175,
+      "rate": "100G",
+      "member_count": 2,
+      "capacity": 200000,
+      "is_active": true,
+      "atg": 2,
+      "dtg": null,
+      "domains": [
+        "metro"
+      ]
+    },
+    {
+      "id": 300024,
+      "name": "LAG~ma2.bxbri:Bundle-Ether35~ta0.bllon:Bundle-Ether174",
+      "link_type": "LAG",
+      "link_class": "metro.ma-ta",
+      "ne_1": "ma2.bxbri",
+      "interface_1": 500180,
+      "ne_2": "ta0.bllon",
+      "interface_2": 500181,
+      "rate": "100G",
+      "member_count": 2,
+      "capacity": 200000,
+      "is_active": true,
+      "atg": 2,
+      "dtg": null,
+      "domains": [
+        "metro"
+      ]
+    },
+    {
+      "id": 300025,
+      "name": "LAG~ma2.bxbri:Bundle-Ether55~ta1.bllon:Bundle-Ether144",
+      "link_type": "LAG",
+      "link_class": "metro.ma-ta",
+      "ne_1": "ma2.bxbri",
+      "interface_1": 500186,
+      "ne_2": "ta1.bllon",
+      "interface_2": 500187,
+      "rate": "100G",
+      "member_count": 4,
+      "capacity": 400000,
+      "is_active": true,
+      "atg": 2,
+      "dtg": null,
+      "domains": [
+        "metro"
+      ]
+    },
+    {
+      "id": 300026,
+      "name": "LAG~ma2.rfrom:Bundle-Ether70~ta0.thlon:Bundle-Ether172",
+      "link_type": "LAG",
+      "link_class": "metro.ma-ta",
+      "ne_1": "ma2.rfrom",
+      "interface_1": 500196,
+      "ne_2": "ta0.thlon",
+      "interface_2": 500197,
+      "rate": "100G",
+      "member_count": 3,
+      "capacity": 300000,
+      "is_active": true,
+      "atg": 2,
+      "dtg": null,
+      "domains": [
+        "metro"
+      ]
+    },
+    {
+      "id": 300027,
+      "name": "LAG~ma2.rfrom:Bundle-Ether97~ta1.thlon:Bundle-Ether101",
+      "link_type": "LAG",
+      "link_class": "metro.ma-ta",
+      "ne_1": "ma2.rfrom",
+      "interface_1": 500204,
+      "ne_2": "ta1.thlon",
+      "interface_2": 500205,
+      "rate": "100G",
+      "member_count": 3,
+      "capacity": 300000,
+      "is_active": true,
+      "atg": 2,
+      "dtg": null,
+      "domains": [
+        "metro"
+      ]
+    },
+    {
+      "id": 300028,
+      "name": "LAG~ma2.wdwat:Bundle-Ether29~ta0.bllon:Bundle-Ether139",
+      "link_type": "LAG",
+      "link_class": "metro.ma-ta",
+      "ne_1": "ma2.wdwat",
+      "interface_1": 500212,
+      "ne_2": "ta0.bllon",
+      "interface_2": 500213,
+      "rate": "100G",
+      "member_count": 2,
+      "capacity": 200000,
+      "is_active": true,
+      "atg": 2,
+      "dtg": null,
+      "domains": [
+        "metro"
+      ]
+    },
+    {
+      "id": 300029,
+      "name": "LAG~ma2.wdwat:Bundle-Ether45~ta1.bllon:Bundle-Ether150",
+      "link_type": "LAG",
+      "link_class": "metro.ma-ta",
+      "ne_1": "ma2.wdwat",
+      "interface_1": 500218,
+      "ne_2": "ta1.bllon",
+      "interface_2": 500219,
+      "rate": "100G",
+      "member_count": 2,
+      "capacity": 200000,
+      "is_active": true,
+      "atg": 2,
+      "dtg": null,
+      "domains": [
+        "metro"
+      ]
+    },
+    {
+      "id": 300030,
+      "name": "LAG~ma3.wdwat:Bundle-Ether89~ta0.bllon:Bundle-Ether117",
+      "link_type": "LAG",
+      "link_class": "metro.ma-ta",
+      "ne_1": "ma3.wdwat",
+      "interface_1": 500224,
+      "ne_2": "ta0.bllon",
+      "interface_2": 500225,
+      "rate": "100G",
+      "member_count": 4,
+      "capacity": 400000,
+      "is_active": true,
+      "atg": 2,
+      "dtg": null,
+      "domains": [
+        "metro"
+      ]
+    },
+    {
+      "id": 300031,
+      "name": "LAG~ma3.wdwat:Bundle-Ether53~ta1.bllon:Bundle-Ether187",
+      "link_type": "LAG",
+      "link_class": "metro.ma-ta",
+      "ne_1": "ma3.wdwat",
+      "interface_1": 500234,
+      "ne_2": "ta1.bllon",
+      "interface_2": 500235,
+      "rate": "100G",
+      "member_count": 4,
+      "capacity": 400000,
+      "is_active": true,
+      "atg": 2,
+      "dtg": null,
+      "domains": [
+        "metro"
+      ]
+    },
+    {
+      "id": 300032,
+      "name": "LAG~ma2.slslo:Bundle-Ether74~ta0.bllon:Bundle-Ether129",
+      "link_type": "LAG",
+      "link_class": "metro.ma-ta",
+      "ne_1": "ma2.slslo",
+      "interface_1": 500244,
+      "ne_2": "ta0.bllon",
+      "interface_2": 500245,
+      "rate": "100G",
+      "member_count": 3,
+      "capacity": 300000,
+      "is_active": true,
+      "atg": 2,
+      "dtg": null,
+      "domains": [
+        "metro"
+      ]
+    },
+    {
+      "id": 300033,
+      "name": "LAG~ma2.slslo:Bundle-Ether56~ta1.bllon:Bundle-Ether194",
+      "link_type": "LAG",
+      "link_class": "metro.ma-ta",
+      "ne_1": "ma2.slslo",
+      "interface_1": 500252,
+      "ne_2": "ta1.bllon",
+      "interface_2": 500253,
+      "rate": "100G",
+      "member_count": 4,
+      "capacity": 400000,
+      "is_active": true,
+      "atg": 2,
+      "dtg": null,
+      "domains": [
+        "metro"
+      ]
+    },
+    {
+      "id": 300034,
+      "name": "LAG~ma2.rdrea:Bundle-Ether32~ta0.brbri:Bundle-Ether183",
+      "link_type": "LAG",
+      "link_class": "metro.ma-ta",
+      "ne_1": "ma2.rdrea",
+      "interface_1": 500262,
+      "ne_2": "ta0.brbri",
+      "interface_2": 500263,
+      "rate": "100G",
+      "member_count": 2,
+      "capacity": 200000,
+      "is_active": true,
+      "atg": 2,
+      "dtg": null,
+      "domains": [
+        "metro"
+      ]
+    },
+    {
+      "id": 300035,
+      "name": "LAG~ma2.rdrea:Bundle-Ether89~ta1.brbri:Bundle-Ether193",
+      "link_type": "LAG",
+      "link_class": "metro.ma-ta",
+      "ne_1": "ma2.rdrea",
+      "interface_1": 500268,
+      "ne_2": "ta1.brbri",
+      "interface_2": 500269,
+      "rate": "100G",
+      "member_count": 4,
+      "capacity": 400000,
+      "is_active": true,
+      "atg": 2,
+      "dtg": null,
+      "domains": [
+        "metro"
+      ]
+    },
+    {
+      "id": 300036,
+      "name": "LAG~ma2.gfgui:Bundle-Ether41~ta0.thlon:Bundle-Ether195",
+      "link_type": "LAG",
+      "link_class": "metro.ma-ta",
+      "ne_1": "ma2.gfgui",
+      "interface_1": 500278,
+      "ne_2": "ta0.thlon",
+      "interface_2": 500279,
+      "rate": "100G",
+      "member_count": 2,
+      "capacity": 200000,
+      "is_active": true,
+      "atg": 2,
+      "dtg": null,
+      "domains": [
+        "metro"
+      ]
+    },
+    {
+      "id": 300037,
+      "name": "LAG~ma2.gfgui:Bundle-Ether10~ta1.thlon:Bundle-Ether133",
+      "link_type": "LAG",
+      "link_class": "metro.ma-ta",
+      "ne_1": "ma2.gfgui",
+      "interface_1": 500284,
+      "ne_2": "ta1.thlon",
+      "interface_2": 500285,
+      "rate": "100G",
+      "member_count": 3,
+      "capacity": 300000,
+      "is_active": true,
+      "atg": 2,
+      "dtg": null,
+      "domains": [
+        "metro"
+      ]
+    },
+    {
+      "id": 300038,
+      "name": "LAG~ma3.gfgui:Bundle-Ether87~ta0.thlon:Bundle-Ether104",
+      "link_type": "LAG",
+      "link_class": "metro.ma-ta",
+      "ne_1": "ma3.gfgui",
+      "interface_1": 500292,
+      "ne_2": "ta0.thlon",
+      "interface_2": 500293,
+      "rate": "100G",
+      "member_count": 2,
+      "capacity": 200000,
+      "is_active": true,
+      "atg": 2,
+      "dtg": null,
+      "domains": [
+        "metro"
+      ]
+    },
+    {
+      "id": 300039,
+      "name": "LAG~ma3.gfgui:Bundle-Ether43~ta1.thlon:Bundle-Ether161",
+      "link_type": "LAG",
+      "link_class": "metro.ma-ta",
+      "ne_1": "ma3.gfgui",
+      "interface_1": 500298,
+      "ne_2": "ta1.thlon",
+      "interface_2": 500299,
+      "rate": "100G",
+      "member_count": 4,
+      "capacity": 400000,
+      "is_active": true,
+      "atg": 2,
+      "dtg": null,
+      "domains": [
+        "metro"
+      ]
+    },
+    {
+      "id": 300040,
+      "name": "LAG~ma2.cfche:Bundle-Ether21~ta0.bllon:Bundle-Ether140",
+      "link_type": "LAG",
+      "link_class": "metro.ma-ta",
+      "ne_1": "ma2.cfche",
+      "interface_1": 500308,
+      "ne_2": "ta0.bllon",
+      "interface_2": 500309,
+      "rate": "100G",
+      "member_count": 2,
+      "capacity": 200000,
+      "is_active": true,
+      "atg": 2,
+      "dtg": null,
+      "domains": [
+        "metro"
+      ]
+    },
+    {
+      "id": 300041,
+      "name": "LAG~ma2.cfche:Bundle-Ether12~ta1.bllon:Bundle-Ether141",
+      "link_type": "LAG",
+      "link_class": "metro.ma-ta",
+      "ne_1": "ma2.cfche",
+      "interface_1": 500314,
+      "ne_2": "ta1.bllon",
+      "interface_2": 500315,
+      "rate": "100G",
+      "member_count": 2,
+      "capacity": 200000,
+      "is_active": true,
+      "atg": 2,
+      "dtg": null,
+      "domains": [
+        "metro"
+      ]
+    },
+    {
+      "id": 300042,
+      "name": "LAG~ma2.mssto:Bundle-Ether98~ta0.eqmnc:Bundle-Ether107",
+      "link_type": "LAG",
+      "link_class": "metro.ma-ta",
+      "ne_1": "ma2.mssto",
+      "interface_1": 500320,
+      "ne_2": "ta0.eqmnc",
+      "interface_2": 500321,
+      "rate": "100G",
+      "member_count": 3,
+      "capacity": 300000,
+      "is_active": true,
+      "atg": 2,
+      "dtg": null,
+      "domains": [
+        "metro"
+      ]
+    },
+    {
+      "id": 300043,
+      "name": "LAG~ma2.mssto:Bundle-Ether94~ta1.eqmnc:Bundle-Ether199",
+      "link_type": "LAG",
+      "link_class": "metro.ma-ta",
+      "ne_1": "ma2.mssto",
+      "interface_1": 500328,
+      "ne_2": "ta1.eqmnc",
+      "interface_2": 500329,
+      "rate": "100G",
+      "member_count": 3,
+      "capacity": 300000,
+      "is_active": true,
+      "atg": 2,
+      "dtg": null,
+      "domains": [
+        "metro"
+      ]
+    },
+    {
+      "id": 300044,
+      "name": "LAG~ma2.sasal:Bundle-Ether38~ta0.eqmnc:Bundle-Ether185",
+      "link_type": "LAG",
+      "link_class": "metro.ma-ta",
+      "ne_1": "ma2.sasal",
+      "interface_1": 500336,
+      "ne_2": "ta0.eqmnc",
+      "interface_2": 500337,
+      "rate": "100G",
+      "member_count": 2,
+      "capacity": 200000,
+      "is_active": true,
+      "atg": 2,
+      "dtg": null,
+      "domains": [
+        "metro"
+      ]
+    },
+    {
+      "id": 300045,
+      "name": "LAG~ma2.sasal:Bundle-Ether24~ta1.eqmnc:Bundle-Ether170",
+      "link_type": "LAG",
+      "link_class": "metro.ma-ta",
+      "ne_1": "ma2.sasal",
+      "interface_1": 500342,
+      "ne_2": "ta1.eqmnc",
+      "interface_2": 500343,
+      "rate": "100G",
+      "member_count": 4,
+      "capacity": 400000,
+      "is_active": true,
+      "atg": 2,
+      "dtg": null,
+      "domains": [
+        "metro"
+      ]
+    },
+    {
+      "id": 300046,
+      "name": "LAG~ma2.blbol:Bundle-Ether70~ta0.eqmnc:Bundle-Ether142",
+      "link_type": "LAG",
+      "link_class": "metro.ma-ta",
+      "ne_1": "ma2.blbol",
+      "interface_1": 500352,
+      "ne_2": "ta0.eqmnc",
+      "interface_2": 500353,
+      "rate": "100G",
+      "member_count": 2,
+      "capacity": 200000,
+      "is_active": true,
+      "atg": 2,
+      "dtg": null,
+      "domains": [
+        "metro"
+      ]
+    },
+    {
+      "id": 300047,
+      "name": "LAG~ma2.blbol:Bundle-Ether98~ta1.eqmnc:Bundle-Ether180",
+      "link_type": "LAG",
+      "link_class": "metro.ma-ta",
+      "ne_1": "ma2.blbol",
+      "interface_1": 500358,
+      "ne_2": "ta1.eqmnc",
+      "interface_2": 500359,
+      "rate": "100G",
+      "member_count": 2,
+      "capacity": 200000,
+      "is_active": true,
+      "atg": 2,
+      "dtg": null,
+      "domains": [
+        "metro"
+      ]
+    },
+    {
+      "id": 300048,
+      "name": "LAG~ma2.wgwig:Bundle-Ether47~ta0.eqmnc:Bundle-Ether192",
+      "link_type": "LAG",
+      "link_class": "metro.ma-ta",
+      "ne_1": "ma2.wgwig",
+      "interface_1": 500364,
+      "ne_2": "ta0.eqmnc",
+      "interface_2": 500365,
+      "rate": "100G",
+      "member_count": 2,
+      "capacity": 200000,
+      "is_active": true,
+      "atg": 2,
+      "dtg": null,
+      "domains": [
+        "metro"
+      ]
+    },
+    {
+      "id": 300049,
+      "name": "LAG~ma2.wgwig:Bundle-Ether59~ta1.eqmnc:Bundle-Ether167",
+      "link_type": "LAG",
+      "link_class": "metro.ma-ta",
+      "ne_1": "ma2.wgwig",
+      "interface_1": 500370,
+      "ne_2": "ta1.eqmnc",
+      "interface_2": 500371,
+      "rate": "100G",
+      "member_count": 2,
+      "capacity": 200000,
+      "is_active": true,
+      "atg": 2,
+      "dtg": null,
+      "domains": [
+        "metro"
+      ]
+    },
+    {
+      "id": 300050,
+      "name": "LAG~ma2.olold:Bundle-Ether66~ta0.eqmnc:Bundle-Ether178",
+      "link_type": "LAG",
+      "link_class": "metro.ma-ta",
+      "ne_1": "ma2.olold",
+      "interface_1": 500376,
+      "ne_2": "ta0.eqmnc",
+      "interface_2": 500377,
+      "rate": "100G",
+      "member_count": 2,
+      "capacity": 200000,
+      "is_active": true,
+      "atg": 2,
+      "dtg": null,
+      "domains": [
+        "metro"
+      ]
+    },
+    {
+      "id": 300051,
+      "name": "LAG~ma2.olold:Bundle-Ether88~ta1.eqmnc:Bundle-Ether148",
+      "link_type": "LAG",
+      "link_class": "metro.ma-ta",
+      "ne_1": "ma2.olold",
+      "interface_1": 500382,
+      "ne_2": "ta1.eqmnc",
+      "interface_2": 500383,
+      "rate": "100G",
+      "member_count": 2,
+      "capacity": 200000,
+      "is_active": true,
+      "atg": 2,
+      "dtg": null,
+      "domains": [
+        "metro"
+      ]
+    },
+    {
+      "id": 300052,
+      "name": "LAG~ma2.alalt:Bundle-Ether19~ta0.eqmnc:Bundle-Ether180",
+      "link_type": "LAG",
+      "link_class": "metro.ma-ta",
+      "ne_1": "ma2.alalt",
+      "interface_1": 500388,
+      "ne_2": "ta0.eqmnc",
+      "interface_2": 500389,
+      "rate": "100G",
+      "member_count": 2,
+      "capacity": 200000,
+      "is_active": true,
+      "atg": 2,
+      "dtg": null,
+      "domains": [
+        "metro"
+      ]
+    },
+    {
+      "id": 300053,
+      "name": "LAG~ma2.alalt:Bundle-Ether41~ta1.eqmnc:Bundle-Ether198",
+      "link_type": "LAG",
+      "link_class": "metro.ma-ta",
+      "ne_1": "ma2.alalt",
+      "interface_1": 500394,
+      "ne_2": "ta1.eqmnc",
+      "interface_2": 500395,
+      "rate": "100G",
+      "member_count": 2,
+      "capacity": 200000,
+      "is_active": true,
+      "atg": 2,
+      "dtg": null,
+      "domains": [
+        "metro"
+      ]
+    },
+    {
+      "id": 300054,
+      "name": "LAG~ma2.sosol:Bundle-Ether76~ta0.tcbir:Bundle-Ether132",
+      "link_type": "LAG",
+      "link_class": "metro.ma-ta",
+      "ne_1": "ma2.sosol",
+      "interface_1": 500400,
+      "ne_2": "ta0.tcbir",
+      "interface_2": 500401,
+      "rate": "100G",
+      "member_count": 2,
+      "capacity": 200000,
+      "is_active": true,
+      "atg": 2,
+      "dtg": null,
+      "domains": [
+        "metro"
+      ]
+    },
+    {
+      "id": 300055,
+      "name": "LAG~ma2.sosol:Bundle-Ether67~ta1.tcbir:Bundle-Ether130",
+      "link_type": "LAG",
+      "link_class": "metro.ma-ta",
+      "ne_1": "ma2.sosol",
+      "interface_1": 500406,
+      "ne_2": "ta1.tcbir",
+      "interface_2": 500407,
+      "rate": "100G",
+      "member_count": 2,
+      "capacity": 200000,
+      "is_active": true,
+      "atg": 2,
+      "dtg": null,
+      "domains": [
+        "metro"
+      ]
+    },
+    {
+      "id": 300056,
+      "name": "LAG~ma2.wswal:Bundle-Ether77~ta0.tcbir:Bundle-Ether188",
+      "link_type": "LAG",
+      "link_class": "metro.ma-ta",
+      "ne_1": "ma2.wswal",
+      "interface_1": 500412,
+      "ne_2": "ta0.tcbir",
+      "interface_2": 500413,
+      "rate": "100G",
+      "member_count": 4,
+      "capacity": 400000,
+      "is_active": true,
+      "atg": 2,
+      "dtg": null,
+      "domains": [
+        "metro"
+      ]
+    },
+    {
+      "id": 300057,
+      "name": "LAG~ma2.wswal:Bundle-Ether13~ta1.tcbir:Bundle-Ether146",
+      "link_type": "LAG",
+      "link_class": "metro.ma-ta",
+      "ne_1": "ma2.wswal",
+      "interface_1": 500422,
+      "ne_2": "ta1.tcbir",
+      "interface_2": 500423,
+      "rate": "100G",
+      "member_count": 3,
+      "capacity": 300000,
+      "is_active": true,
+      "atg": 2,
+      "dtg": null,
+      "domains": [
+        "metro"
+      ]
+    },
+    {
+      "id": 300058,
+      "name": "LAG~ma2.cvcov:Bundle-Ether64~ta0.tcbir:Bundle-Ether190",
+      "link_type": "LAG",
+      "link_class": "metro.ma-ta",
+      "ne_1": "ma2.cvcov",
+      "interface_1": 500430,
+      "ne_2": "ta0.tcbir",
+      "interface_2": 500431,
+      "rate": "100G",
+      "member_count": 2,
+      "capacity": 200000,
+      "is_active": true,
+      "atg": 2,
+      "dtg": null,
+      "domains": [
+        "metro"
+      ]
+    },
+    {
+      "id": 300059,
+      "name": "LAG~ma2.cvcov:Bundle-Ether59~ta1.tcbir:Bundle-Ether120",
+      "link_type": "LAG",
+      "link_class": "metro.ma-ta",
+      "ne_1": "ma2.cvcov",
+      "interface_1": 500436,
+      "ne_2": "ta1.tcbir",
+      "interface_2": 500437,
+      "rate": "100G",
+      "member_count": 4,
+      "capacity": 400000,
+      "is_active": true,
+      "atg": 2,
+      "dtg": null,
+      "domains": [
+        "metro"
+      ]
+    },
+    {
+      "id": 300060,
+      "name": "LAG~ma2.wvwol:Bundle-Ether81~ta0.tcbir:Bundle-Ether143",
+      "link_type": "LAG",
+      "link_class": "metro.ma-ta",
+      "ne_1": "ma2.wvwol",
+      "interface_1": 500446,
+      "ne_2": "ta0.tcbir",
+      "interface_2": 500447,
+      "rate": "100G",
+      "member_count": 4,
+      "capacity": 400000,
+      "is_active": true,
+      "atg": 2,
+      "dtg": null,
+      "domains": [
+        "metro"
+      ]
+    },
+    {
+      "id": 300061,
+      "name": "LAG~ma2.wvwol:Bundle-Ether41~ta1.tcbir:Bundle-Ether195",
+      "link_type": "LAG",
+      "link_class": "metro.ma-ta",
+      "ne_1": "ma2.wvwol",
+      "interface_1": 500456,
+      "ne_2": "ta1.tcbir",
+      "interface_2": 500457,
+      "rate": "100G",
+      "member_count": 2,
+      "capacity": 200000,
+      "is_active": true,
+      "atg": 2,
+      "dtg": null,
+      "domains": [
+        "metro"
+      ]
+    },
+    {
+      "id": 300062,
+      "name": "LAG~ma2.dudud:Bundle-Ether55~ta0.tcbir:Bundle-Ether140",
+      "link_type": "LAG",
+      "link_class": "metro.ma-ta",
+      "ne_1": "ma2.dudud",
+      "interface_1": 500462,
+      "ne_2": "ta0.tcbir",
+      "interface_2": 500463,
+      "rate": "100G",
+      "member_count": 2,
+      "capacity": 200000,
+      "is_active": true,
+      "atg": 2,
+      "dtg": null,
+      "domains": [
+        "metro"
+      ]
+    },
+    {
+      "id": 300063,
+      "name": "LAG~ma2.dudud:Bundle-Ether61~ta1.tcbir:Bundle-Ether196",
+      "link_type": "LAG",
+      "link_class": "metro.ma-ta",
+      "ne_1": "ma2.dudud",
+      "interface_1": 500468,
+      "ne_2": "ta1.tcbir",
+      "interface_2": 500469,
+      "rate": "100G",
+      "member_count": 3,
+      "capacity": 300000,
+      "is_active": true,
+      "atg": 2,
+      "dtg": null,
+      "domains": [
+        "metro"
+      ]
+    },
+    {
+      "id": 300064,
+      "name": "LAG~ma2.ellei:Bundle-Ether62~ta0.pledi:Bundle-Ether137",
+      "link_type": "LAG",
+      "link_class": "metro.ma-ta",
+      "ne_1": "ma2.ellei",
+      "interface_1": 500476,
+      "ne_2": "ta0.pledi",
+      "interface_2": 500477,
+      "rate": "100G",
+      "member_count": 2,
+      "capacity": 200000,
+      "is_active": true,
+      "atg": 2,
+      "dtg": null,
+      "domains": [
+        "metro"
+      ]
+    },
+    {
+      "id": 300065,
+      "name": "LAG~ma2.ellei:Bundle-Ether48~ta1.pledi:Bundle-Ether142",
+      "link_type": "LAG",
+      "link_class": "metro.ma-ta",
+      "ne_1": "ma2.ellei",
+      "interface_1": 500482,
+      "ne_2": "ta1.pledi",
+      "interface_2": 500483,
+      "rate": "100G",
+      "member_count": 3,
+      "capacity": 300000,
+      "is_active": true,
+      "atg": 2,
+      "dtg": null,
+      "domains": [
+        "metro"
+      ]
+    },
+    {
+      "id": 300066,
+      "name": "LAG~ma2.eppor:Bundle-Ether37~ta0.pledi:Bundle-Ether109",
+      "link_type": "LAG",
+      "link_class": "metro.ma-ta",
+      "ne_1": "ma2.eppor",
+      "interface_1": 500490,
+      "ne_2": "ta0.pledi",
+      "interface_2": 500491,
+      "rate": "100G",
+      "member_count": 2,
+      "capacity": 200000,
+      "is_active": true,
+      "atg": 2,
+      "dtg": null,
+      "domains": [
+        "metro"
+      ]
+    },
+    {
+      "id": 300067,
+      "name": "LAG~ma2.eppor:Bundle-Ether97~ta1.pledi:Bundle-Ether176",
+      "link_type": "LAG",
+      "link_class": "metro.ma-ta",
+      "ne_1": "ma2.eppor",
+      "interface_1": 500496,
+      "ne_2": "ta1.pledi",
+      "interface_2": 500497,
+      "rate": "100G",
+      "member_count": 2,
+      "capacity": 200000,
+      "is_active": true,
+      "atg": 2,
+      "dtg": null,
+      "domains": [
+        "metro"
+      ]
+    },
+    {
+      "id": 300068,
+      "name": "LAG~ma2.eddal:Bundle-Ether56~ta0.pledi:Bundle-Ether124",
+      "link_type": "LAG",
+      "link_class": "metro.ma-ta",
+      "ne_1": "ma2.eddal",
+      "interface_1": 500502,
+      "ne_2": "ta0.pledi",
+      "interface_2": 500503,
+      "rate": "100G",
+      "member_count": 3,
+      "capacity": 300000,
+      "is_active": true,
+      "atg": 2,
+      "dtg": null,
+      "domains": [
+        "metro"
+      ]
+    },
+    {
+      "id": 300069,
+      "name": "LAG~ma2.eddal:Bundle-Ether18~ta1.pledi:Bundle-Ether181",
+      "link_type": "LAG",
+      "link_class": "metro.ma-ta",
+      "ne_1": "ma2.eddal",
+      "interface_1": 500510,
+      "ne_2": "ta1.pledi",
+      "interface_2": 500511,
+      "rate": "100G",
+      "member_count": 4,
+      "capacity": 400000,
+      "is_active": true,
+      "atg": 2,
+      "dtg": null,
+      "domains": [
+        "metro"
+      ]
+    },
+    {
+      "id": 300070,
+      "name": "LAG~ma2.babat:Bundle-Ether80~ta0.brbri:Bundle-Ether161",
+      "link_type": "LAG",
+      "link_class": "metro.ma-ta",
+      "ne_1": "ma2.babat",
+      "interface_1": 500520,
+      "ne_2": "ta0.brbri",
+      "interface_2": 500521,
+      "rate": "100G",
+      "member_count": 3,
+      "capacity": 300000,
+      "is_active": true,
+      "atg": 2,
+      "dtg": null,
+      "domains": [
+        "metro"
+      ]
+    },
+    {
+      "id": 300071,
+      "name": "LAG~ma2.babat:Bundle-Ether77~ta1.brbri:Bundle-Ether135",
+      "link_type": "LAG",
+      "link_class": "metro.ma-ta",
+      "ne_1": "ma2.babat",
+      "interface_1": 500528,
+      "ne_2": "ta1.brbri",
+      "interface_2": 500529,
+      "rate": "100G",
+      "member_count": 2,
+      "capacity": 200000,
+      "is_active": true,
+      "atg": 2,
+      "dtg": null,
+      "domains": [
+        "metro"
+      ]
+    },
+    {
+      "id": 300072,
+      "name": "LAG~ma2.bccli:Bundle-Ether40~ta0.brbri:Bundle-Ether134",
+      "link_type": "LAG",
+      "link_class": "metro.ma-ta",
+      "ne_1": "ma2.bccli",
+      "interface_1": 500534,
+      "ne_2": "ta0.brbri",
+      "interface_2": 500535,
+      "rate": "100G",
+      "member_count": 4,
+      "capacity": 400000,
+      "is_active": true,
+      "atg": 2,
+      "dtg": null,
+      "domains": [
+        "metro"
+      ]
+    },
+    {
+      "id": 300073,
+      "name": "LAG~ma2.bccli:Bundle-Ether24~ta1.brbri:Bundle-Ether166",
+      "link_type": "LAG",
+      "link_class": "metro.ma-ta",
+      "ne_1": "ma2.bccli",
+      "interface_1": 500544,
+      "ne_2": "ta1.brbri",
+      "interface_2": 500545,
+      "rate": "100G",
+      "member_count": 2,
+      "capacity": 200000,
+      "is_active": true,
+      "atg": 2,
+      "dtg": null,
+      "domains": [
+        "metro"
+      ]
+    },
+    {
+      "id": 300074,
+      "name": "LAG~ma2.wewes:Bundle-Ether56~ta0.brbri:Bundle-Ether196",
+      "link_type": "LAG",
+      "link_class": "metro.ma-ta",
+      "ne_1": "ma2.wewes",
+      "interface_1": 500550,
+      "ne_2": "ta0.brbri",
+      "interface_2": 500551,
+      "rate": "100G",
+      "member_count": 3,
+      "capacity": 300000,
+      "is_active": true,
+      "atg": 2,
+      "dtg": null,
+      "domains": [
+        "metro"
+      ]
+    },
+    {
+      "id": 300075,
+      "name": "LAG~ma2.wewes:Bundle-Ether58~ta1.brbri:Bundle-Ether142",
+      "link_type": "LAG",
+      "link_class": "metro.ma-ta",
+      "ne_1": "ma2.wewes",
+      "interface_1": 500558,
+      "ne_2": "ta1.brbri",
+      "interface_2": 500559,
+      "rate": "100G",
+      "member_count": 2,
+      "capacity": 200000,
+      "is_active": true,
+      "atg": 2,
+      "dtg": null,
+      "domains": [
+        "metro"
+      ]
+    },
+    {
+      "id": 300076,
+      "name": "LAG~ma3.wewes:Bundle-Ether28~ta0.brbri:Bundle-Ether125",
+      "link_type": "LAG",
+      "link_class": "metro.ma-ta",
+      "ne_1": "ma3.wewes",
+      "interface_1": 500564,
+      "ne_2": "ta0.brbri",
+      "interface_2": 500565,
+      "rate": "100G",
+      "member_count": 3,
+      "capacity": 300000,
+      "is_active": true,
+      "atg": 2,
+      "dtg": null,
+      "domains": [
+        "metro"
+      ]
+    },
+    {
+      "id": 300077,
+      "name": "LAG~ma3.wewes:Bundle-Ether55~ta1.brbri:Bundle-Ether148",
+      "link_type": "LAG",
+      "link_class": "metro.ma-ta",
+      "ne_1": "ma3.wewes",
+      "interface_1": 500572,
+      "ne_2": "ta1.brbri",
+      "interface_2": 500573,
+      "rate": "100G",
+      "member_count": 3,
+      "capacity": 300000,
+      "is_active": true,
+      "atg": 2,
+      "dtg": null,
+      "domains": [
+        "metro"
+      ]
+    },
+    {
+      "id": 300078,
+      "name": "LAG~ma2.fifil:Bundle-Ether64~ta0.brbri:Bundle-Ether175",
+      "link_type": "LAG",
+      "link_class": "metro.ma-ta",
+      "ne_1": "ma2.fifil",
+      "interface_1": 500580,
+      "ne_2": "ta0.brbri",
+      "interface_2": 500581,
+      "rate": "100G",
+      "member_count": 4,
+      "capacity": 400000,
+      "is_active": true,
+      "atg": 2,
+      "dtg": null,
+      "domains": [
+        "metro"
+      ]
+    },
+    {
+      "id": 300079,
+      "name": "LAG~ma2.fifil:Bundle-Ether25~ta1.brbri:Bundle-Ether105",
+      "link_type": "LAG",
+      "link_class": "metro.ma-ta",
+      "ne_1": "ma2.fifil",
+      "interface_1": 500590,
+      "ne_2": "ta1.brbri",
+      "interface_2": 500591,
+      "rate": "100G",
+      "member_count": 2,
+      "capacity": 200000,
+      "is_active": true,
+      "atg": 2,
+      "dtg": null,
+      "domains": [
+        "metro"
+      ]
+    },
+    {
+      "id": 300080,
+      "name": "LAG~ma3.fifil:Bundle-Ether46~ta0.brbri:Bundle-Ether180",
+      "link_type": "LAG",
+      "link_class": "metro.ma-ta",
+      "ne_1": "ma3.fifil",
+      "interface_1": 500596,
+      "ne_2": "ta0.brbri",
+      "interface_2": 500597,
+      "rate": "100G",
+      "member_count": 2,
+      "capacity": 200000,
+      "is_active": true,
+      "atg": 2,
+      "dtg": null,
+      "domains": [
+        "metro"
+      ]
+    },
+    {
+      "id": 300081,
+      "name": "LAG~ma3.fifil:Bundle-Ether85~ta1.brbri:Bundle-Ether171",
+      "link_type": "LAG",
+      "link_class": "metro.ma-ta",
+      "ne_1": "ma3.fifil",
+      "interface_1": 500602,
+      "ne_2": "ta1.brbri",
+      "interface_2": 500603,
+      "rate": "100G",
+      "member_count": 3,
+      "capacity": 300000,
+      "is_active": true,
+      "atg": 2,
+      "dtg": null,
+      "domains": [
+        "metro"
+      ]
+    },
+    {
+      "id": 300082,
+      "name": "LAG~ma2.lhhea:Bundle-Ether30~ta0.ldlee:Bundle-Ether105",
+      "link_type": "LAG",
+      "link_class": "metro.ma-ta",
+      "ne_1": "ma2.lhhea",
+      "interface_1": 500610,
+      "ne_2": "ta0.ldlee",
+      "interface_2": 500611,
+      "rate": "100G",
+      "member_count": 3,
+      "capacity": 300000,
+      "is_active": true,
+      "atg": 2,
+      "dtg": null,
+      "domains": [
+        "metro"
+      ]
+    },
+    {
+      "id": 300083,
+      "name": "LAG~ma2.lhhea:Bundle-Ether60~ta1.ldlee:Bundle-Ether189",
+      "link_type": "LAG",
+      "link_class": "metro.ma-ta",
+      "ne_1": "ma2.lhhea",
+      "interface_1": 500618,
+      "ne_2": "ta1.ldlee",
+      "interface_2": 500619,
+      "rate": "100G",
+      "member_count": 3,
+      "capacity": 300000,
+      "is_active": true,
+      "atg": 2,
+      "dtg": null,
+      "domains": [
+        "metro"
+      ]
+    },
+    {
+      "id": 300084,
+      "name": "LAG~ma2.hghar:Bundle-Ether64~ta0.ldlee:Bundle-Ether162",
+      "link_type": "LAG",
+      "link_class": "metro.ma-ta",
+      "ne_1": "ma2.hghar",
+      "interface_1": 500626,
+      "ne_2": "ta0.ldlee",
+      "interface_2": 500627,
+      "rate": "100G",
+      "member_count": 3,
+      "capacity": 300000,
+      "is_active": true,
+      "atg": 2,
+      "dtg": null,
+      "domains": [
+        "metro"
+      ]
+    },
+    {
+      "id": 300085,
+      "name": "LAG~ma2.hghar:Bundle-Ether31~ta1.ldlee:Bundle-Ether152",
+      "link_type": "LAG",
+      "link_class": "metro.ma-ta",
+      "ne_1": "ma2.hghar",
+      "interface_1": 500634,
+      "ne_2": "ta1.ldlee",
+      "interface_2": 500635,
+      "rate": "100G",
+      "member_count": 2,
+      "capacity": 200000,
+      "is_active": true,
+      "atg": 2,
+      "dtg": null,
+      "domains": [
+        "metro"
+      ]
+    },
+    {
+      "id": 300086,
+      "name": "LAG~ma3.hghar:Bundle-Ether90~ta0.ldlee:Bundle-Ether177",
+      "link_type": "LAG",
+      "link_class": "metro.ma-ta",
+      "ne_1": "ma3.hghar",
+      "interface_1": 500640,
+      "ne_2": "ta0.ldlee",
+      "interface_2": 500641,
+      "rate": "100G",
+      "member_count": 3,
+      "capacity": 300000,
+      "is_active": true,
+      "atg": 2,
+      "dtg": null,
+      "domains": [
+        "metro"
+      ]
+    },
+    {
+      "id": 300087,
+      "name": "LAG~ma3.hghar:Bundle-Ether18~ta1.ldlee:Bundle-Ether107",
+      "link_type": "LAG",
+      "link_class": "metro.ma-ta",
+      "ne_1": "ma3.hghar",
+      "interface_1": 500648,
+      "ne_2": "ta1.ldlee",
+      "interface_2": 500649,
+      "rate": "100G",
+      "member_count": 2,
+      "capacity": 200000,
+      "is_active": true,
+      "atg": 2,
+      "dtg": null,
+      "domains": [
+        "metro"
+      ]
+    },
+    {
+      "id": 300088,
+      "name": "LAG~ma2.bdbra:Bundle-Ether16~ta0.ldlee:Bundle-Ether154",
+      "link_type": "LAG",
+      "link_class": "metro.ma-ta",
+      "ne_1": "ma2.bdbra",
+      "interface_1": 500654,
+      "ne_2": "ta0.ldlee",
+      "interface_2": 500655,
+      "rate": "100G",
+      "member_count": 2,
+      "capacity": 200000,
+      "is_active": true,
+      "atg": 2,
+      "dtg": null,
+      "domains": [
+        "metro"
+      ]
+    },
+    {
+      "id": 300089,
+      "name": "LAG~ma2.bdbra:Bundle-Ether58~ta1.ldlee:Bundle-Ether157",
+      "link_type": "LAG",
+      "link_class": "metro.ma-ta",
+      "ne_1": "ma2.bdbra",
+      "interface_1": 500660,
+      "ne_2": "ta1.ldlee",
+      "interface_2": 500661,
+      "rate": "100G",
+      "member_count": 2,
+      "capacity": 200000,
+      "is_active": true,
+      "atg": 2,
+      "dtg": null,
+      "domains": [
+        "metro"
+      ]
+    },
+    {
+      "id": 300090,
+      "name": "LAG~ma2.wfwak:Bundle-Ether59~ta0.ldlee:Bundle-Ether107",
+      "link_type": "LAG",
+      "link_class": "metro.ma-ta",
+      "ne_1": "ma2.wfwak",
+      "interface_1": 500666,
+      "ne_2": "ta0.ldlee",
+      "interface_2": 500667,
+      "rate": "100G",
+      "member_count": 4,
+      "capacity": 400000,
+      "is_active": true,
+      "atg": 2,
+      "dtg": null,
+      "domains": [
+        "metro"
+      ]
+    },
+    {
+      "id": 300091,
+      "name": "LAG~ma2.wfwak:Bundle-Ether28~ta1.ldlee:Bundle-Ether107",
+      "link_type": "LAG",
+      "link_class": "metro.ma-ta",
+      "ne_1": "ma2.wfwak",
+      "interface_1": 500676,
+      "ne_2": "ta1.ldlee",
+      "interface_2": 500677,
+      "rate": "100G",
+      "member_count": 2,
+      "capacity": 200000,
+      "is_active": true,
+      "atg": 2,
+      "dtg": null,
+      "domains": [
+        "metro"
+      ]
+    },
+    {
+      "id": 300092,
+      "name": "LAG~ma2.pspai:Bundle-Ether73~ta0.gsgla:Bundle-Ether141",
+      "link_type": "LAG",
+      "link_class": "metro.ma-ta",
+      "ne_1": "ma2.pspai",
+      "interface_1": 500682,
+      "ne_2": "ta0.gsgla",
+      "interface_2": 500683,
+      "rate": "100G",
+      "member_count": 2,
+      "capacity": 200000,
+      "is_active": true,
+      "atg": 2,
+      "dtg": null,
+      "domains": [
+        "metro"
+      ]
+    },
+    {
+      "id": 300093,
+      "name": "LAG~ma2.pspai:Bundle-Ether81~ta1.gsgla:Bundle-Ether195",
+      "link_type": "LAG",
+      "link_class": "metro.ma-ta",
+      "ne_1": "ma2.pspai",
+      "interface_1": 500688,
+      "ne_2": "ta1.gsgla",
+      "interface_2": 500689,
+      "rate": "100G",
+      "member_count": 2,
+      "capacity": 200000,
+      "is_active": true,
+      "atg": 2,
+      "dtg": null,
+      "domains": [
+        "metro"
+      ]
+    },
+    {
+      "id": 300094,
+      "name": "LAG~ma2.hmham:Bundle-Ether27~ta0.gsgla:Bundle-Ether112",
+      "link_type": "LAG",
+      "link_class": "metro.ma-ta",
+      "ne_1": "ma2.hmham",
+      "interface_1": 500694,
+      "ne_2": "ta0.gsgla",
+      "interface_2": 500695,
+      "rate": "100G",
+      "member_count": 4,
+      "capacity": 400000,
+      "is_active": true,
+      "atg": 2,
+      "dtg": null,
+      "domains": [
+        "metro"
+      ]
+    },
+    {
+      "id": 300095,
+      "name": "LAG~ma2.hmham:Bundle-Ether48~ta1.gsgla:Bundle-Ether154",
+      "link_type": "LAG",
+      "link_class": "metro.ma-ta",
+      "ne_1": "ma2.hmham",
+      "interface_1": 500704,
+      "ne_2": "ta1.gsgla",
+      "interface_2": 500705,
+      "rate": "100G",
+      "member_count": 3,
+      "capacity": 300000,
+      "is_active": true,
+      "atg": 2,
+      "dtg": null,
+      "domains": [
+        "metro"
+      ]
+    },
+    {
+      "id": 300096,
+      "name": "LAG~ma2.mwmot:Bundle-Ether40~ta0.gsgla:Bundle-Ether181",
+      "link_type": "LAG",
+      "link_class": "metro.ma-ta",
+      "ne_1": "ma2.mwmot",
+      "interface_1": 500712,
+      "ne_2": "ta0.gsgla",
+      "interface_2": 500713,
+      "rate": "100G",
+      "member_count": 2,
+      "capacity": 200000,
+      "is_active": true,
+      "atg": 2,
+      "dtg": null,
+      "domains": [
+        "metro"
+      ]
+    },
+    {
+      "id": 300097,
+      "name": "LAG~ma2.mwmot:Bundle-Ether14~ta1.gsgla:Bundle-Ether187",
+      "link_type": "LAG",
+      "link_class": "metro.ma-ta",
+      "ne_1": "ma2.mwmot",
+      "interface_1": 500718,
+      "ne_2": "ta1.gsgla",
+      "interface_2": 500719,
+      "rate": "100G",
+      "member_count": 3,
+      "capacity": 300000,
+      "is_active": true,
+      "atg": 2,
+      "dtg": null,
+      "domains": [
+        "metro"
+      ]
+    },
+    {
+      "id": 300098,
+      "name": "LAG~ma2.ekeas:Bundle-Ether99~ta0.gsgla:Bundle-Ether159",
+      "link_type": "LAG",
+      "link_class": "metro.ma-ta",
+      "ne_1": "ma2.ekeas",
+      "interface_1": 500726,
+      "ne_2": "ta0.gsgla",
+      "interface_2": 500727,
+      "rate": "100G",
+      "member_count": 4,
+      "capacity": 400000,
+      "is_active": true,
+      "atg": 2,
+      "dtg": null,
+      "domains": [
+        "metro"
+      ]
+    },
+    {
+      "id": 300099,
+      "name": "LAG~ma2.ekeas:Bundle-Ether66~ta1.gsgla:Bundle-Ether105",
+      "link_type": "LAG",
+      "link_class": "metro.ma-ta",
+      "ne_1": "ma2.ekeas",
+      "interface_1": 500736,
+      "ne_2": "ta1.gsgla",
+      "interface_2": 500737,
+      "rate": "100G",
+      "member_count": 2,
+      "capacity": 200000,
+      "is_active": true,
+      "atg": 2,
+      "dtg": null,
+      "domains": [
+        "metro"
+      ]
+    },
+    {
+      "id": 300100,
+      "name": "LAG~ma2.lulut:Bundle-Ether29~ta0.thlon:Bundle-Ether188",
+      "link_type": "LAG",
+      "link_class": "metro.ma-ta",
+      "ne_1": "ma2.lulut",
+      "interface_1": 500742,
+      "ne_2": "ta0.thlon",
+      "interface_2": 500743,
+      "rate": "100G",
+      "member_count": 4,
+      "capacity": 400000,
+      "is_active": true,
+      "atg": 2,
+      "dtg": null,
+      "domains": [
+        "metro"
+      ]
+    },
+    {
+      "id": 300101,
+      "name": "LAG~ma2.lulut:Bundle-Ether82~ta1.thlon:Bundle-Ether184",
+      "link_type": "LAG",
+      "link_class": "metro.ma-ta",
+      "ne_1": "ma2.lulut",
+      "interface_1": 500752,
+      "ne_2": "ta1.thlon",
+      "interface_2": 500753,
+      "rate": "100G",
+      "member_count": 2,
+      "capacity": 200000,
+      "is_active": true,
+      "atg": 2,
+      "dtg": null,
+      "domains": [
+        "metro"
+      ]
+    },
+    {
+      "id": 300102,
+      "name": "LAG~ma2.mkmil:Bundle-Ether32~ta0.tcbir:Bundle-Ether105",
+      "link_type": "LAG",
+      "link_class": "metro.ma-ta",
+      "ne_1": "ma2.mkmil",
+      "interface_1": 500758,
+      "ne_2": "ta0.tcbir",
+      "interface_2": 500759,
+      "rate": "100G",
+      "member_count": 4,
+      "capacity": 400000,
+      "is_active": true,
+      "atg": 2,
+      "dtg": null,
+      "domains": [
+        "metro"
+      ]
+    },
+    {
+      "id": 300103,
+      "name": "LAG~ma2.mkmil:Bundle-Ether92~ta1.tcbir:Bundle-Ether110",
+      "link_type": "LAG",
+      "link_class": "metro.ma-ta",
+      "ne_1": "ma2.mkmil",
+      "interface_1": 500768,
+      "ne_2": "ta1.tcbir",
+      "interface_2": 500769,
+      "rate": "100G",
+      "member_count": 3,
+      "capacity": 300000,
+      "is_active": true,
+      "atg": 2,
+      "dtg": null,
+      "domains": [
+        "metro"
+      ]
+    },
+    {
+      "id": 300104,
+      "name": "LAG~ma2.oxoxf:Bundle-Ether34~ta0.brbri:Bundle-Ether165",
+      "link_type": "LAG",
+      "link_class": "metro.ma-ta",
+      "ne_1": "ma2.oxoxf",
+      "interface_1": 500776,
+      "ne_2": "ta0.brbri",
+      "interface_2": 500777,
+      "rate": "100G",
+      "member_count": 2,
+      "capacity": 200000,
+      "is_active": true,
+      "atg": 2,
+      "dtg": null,
+      "domains": [
+        "metro"
+      ]
+    },
+    {
+      "id": 300105,
+      "name": "LAG~ma2.oxoxf:Bundle-Ether42~ta1.brbri:Bundle-Ether116",
+      "link_type": "LAG",
+      "link_class": "metro.ma-ta",
+      "ne_1": "ma2.oxoxf",
+      "interface_1": 500782,
+      "ne_2": "ta1.brbri",
+      "interface_2": 500783,
+      "rate": "100G",
+      "member_count": 4,
+      "capacity": 400000,
+      "is_active": true,
+      "atg": 2,
+      "dtg": null,
+      "domains": [
+        "metro"
+      ]
+    },
+    {
+      "id": 300106,
+      "name": "LAG~ma3.oxoxf:Bundle-Ether31~ta0.brbri:Bundle-Ether169",
+      "link_type": "LAG",
+      "link_class": "metro.ma-ta",
+      "ne_1": "ma3.oxoxf",
+      "interface_1": 500792,
+      "ne_2": "ta0.brbri",
+      "interface_2": 500793,
+      "rate": "100G",
+      "member_count": 3,
+      "capacity": 300000,
+      "is_active": true,
+      "atg": 2,
+      "dtg": null,
+      "domains": [
+        "metro"
+      ]
+    },
+    {
+      "id": 300107,
+      "name": "LAG~ma3.oxoxf:Bundle-Ether34~ta1.brbri:Bundle-Ether171",
+      "link_type": "LAG",
+      "link_class": "metro.ma-ta",
+      "ne_1": "ma3.oxoxf",
+      "interface_1": 500800,
+      "ne_2": "ta1.brbri",
+      "interface_2": 500801,
+      "rate": "100G",
+      "member_count": 4,
+      "capacity": 400000,
+      "is_active": true,
+      "atg": 2,
+      "dtg": null,
+      "domains": [
+        "metro"
+      ]
+    },
+    {
+      "id": 300108,
+      "name": "LAG~ma2.cbcam:Bundle-Ether39~ta0.bllon:Bundle-Ether198",
+      "link_type": "LAG",
+      "link_class": "metro.ma-ta",
+      "ne_1": "ma2.cbcam",
+      "interface_1": 500810,
+      "ne_2": "ta0.bllon",
+      "interface_2": 500811,
+      "rate": "100G",
+      "member_count": 2,
+      "capacity": 200000,
+      "is_active": true,
+      "atg": 2,
+      "dtg": null,
+      "domains": [
+        "metro"
+      ]
+    },
+    {
+      "id": 300109,
+      "name": "LAG~ma2.cbcam:Bundle-Ether11~ta1.bllon:Bundle-Ether151",
+      "link_type": "LAG",
+      "link_class": "metro.ma-ta",
+      "ne_1": "ma2.cbcam",
+      "interface_1": 500816,
+      "ne_2": "ta1.bllon",
+      "interface_2": 500817,
+      "rate": "100G",
+      "member_count": 4,
+      "capacity": 400000,
+      "is_active": true,
+      "atg": 2,
+      "dtg": null,
+      "domains": [
+        "metro"
+      ]
+    },
+    {
+      "id": 300110,
+      "name": "LAG~ma2.ipips:Bundle-Ether48~ta0.bllon:Bundle-Ether126",
+      "link_type": "LAG",
+      "link_class": "metro.ma-ta",
+      "ne_1": "ma2.ipips",
+      "interface_1": 500826,
+      "ne_2": "ta0.bllon",
+      "interface_2": 500827,
+      "rate": "100G",
+      "member_count": 2,
+      "capacity": 200000,
+      "is_active": true,
+      "atg": 2,
+      "dtg": null,
+      "domains": [
+        "metro"
+      ]
+    },
+    {
+      "id": 300111,
+      "name": "LAG~ma2.ipips:Bundle-Ether98~ta1.bllon:Bundle-Ether180",
+      "link_type": "LAG",
+      "link_class": "metro.ma-ta",
+      "ne_1": "ma2.ipips",
+      "interface_1": 500832,
+      "ne_2": "ta1.bllon",
+      "interface_2": 500833,
+      "rate": "100G",
+      "member_count": 4,
+      "capacity": 400000,
+      "is_active": true,
+      "atg": 2,
+      "dtg": null,
+      "domains": [
+        "metro"
+      ]
+    },
+    {
+      "id": 300112,
+      "name": "LAG~ma3.ipips:Bundle-Ether84~ta0.bllon:Bundle-Ether190",
+      "link_type": "LAG",
+      "link_class": "metro.ma-ta",
+      "ne_1": "ma3.ipips",
+      "interface_1": 500842,
+      "ne_2": "ta0.bllon",
+      "interface_2": 500843,
+      "rate": "100G",
+      "member_count": 4,
+      "capacity": 400000,
+      "is_active": true,
+      "atg": 2,
+      "dtg": null,
+      "domains": [
+        "metro"
+      ]
+    },
+    {
+      "id": 300113,
+      "name": "LAG~ma3.ipips:Bundle-Ether53~ta1.bllon:Bundle-Ether142",
+      "link_type": "LAG",
+      "link_class": "metro.ma-ta",
+      "ne_1": "ma3.ipips",
+      "interface_1": 500852,
+      "ne_2": "ta1.bllon",
+      "interface_2": 500853,
+      "rate": "100G",
+      "member_count": 2,
+      "capacity": 200000,
+      "is_active": true,
+      "atg": 2,
+      "dtg": null,
+      "domains": [
+        "metro"
+      ]
+    },
+    {
+      "id": 300114,
+      "name": "LAG~ma2.nrnor:Bundle-Ether93~ta0.bllon:Bundle-Ether167",
+      "link_type": "LAG",
+      "link_class": "metro.ma-ta",
+      "ne_1": "ma2.nrnor",
+      "interface_1": 500858,
+      "ne_2": "ta0.bllon",
+      "interface_2": 500859,
+      "rate": "100G",
+      "member_count": 4,
+      "capacity": 400000,
+      "is_active": true,
+      "atg": 2,
+      "dtg": null,
+      "domains": [
+        "metro"
+      ]
+    },
+    {
+      "id": 300115,
+      "name": "LAG~ma2.nrnor:Bundle-Ether62~ta1.bllon:Bundle-Ether172",
+      "link_type": "LAG",
+      "link_class": "metro.ma-ta",
+      "ne_1": "ma2.nrnor",
+      "interface_1": 500868,
+      "ne_2": "ta1.bllon",
+      "interface_2": 500869,
+      "rate": "100G",
+      "member_count": 3,
+      "capacity": 300000,
+      "is_active": true,
+      "atg": 2,
+      "dtg": null,
+      "domains": [
+        "metro"
+      ]
+    },
+    {
+      "id": 300116,
+      "name": "LAG~ma2.deder:Bundle-Ether87~ta0.tcbir:Bundle-Ether123",
+      "link_type": "LAG",
+      "link_class": "metro.ma-ta",
+      "ne_1": "ma2.deder",
+      "interface_1": 500876,
+      "ne_2": "ta0.tcbir",
+      "interface_2": 500877,
+      "rate": "100G",
+      "member_count": 3,
+      "capacity": 300000,
+      "is_active": true,
+      "atg": 2,
+      "dtg": null,
+      "domains": [
+        "metro"
+      ]
+    },
+    {
+      "id": 300117,
+      "name": "LAG~ma2.deder:Bundle-Ether27~ta1.tcbir:Bundle-Ether126",
+      "link_type": "LAG",
+      "link_class": "metro.ma-ta",
+      "ne_1": "ma2.deder",
+      "interface_1": 500884,
+      "ne_2": "ta1.tcbir",
+      "interface_2": 500885,
+      "rate": "100G",
+      "member_count": 4,
+      "capacity": 400000,
+      "is_active": true,
+      "atg": 2,
+      "dtg": null,
+      "domains": [
+        "metro"
+      ]
+    },
+    {
+      "id": 300118,
+      "name": "LAG~ma2.nmnot:Bundle-Ether52~ta0.tcbir:Bundle-Ether186",
+      "link_type": "LAG",
+      "link_class": "metro.ma-ta",
+      "ne_1": "ma2.nmnot",
+      "interface_1": 500894,
+      "ne_2": "ta0.tcbir",
+      "interface_2": 500895,
+      "rate": "100G",
+      "member_count": 3,
+      "capacity": 300000,
+      "is_active": true,
+      "atg": 2,
+      "dtg": null,
+      "domains": [
+        "metro"
+      ]
+    },
+    {
+      "id": 300119,
+      "name": "LAG~ma2.nmnot:Bundle-Ether10~ta1.tcbir:Bundle-Ether100",
+      "link_type": "LAG",
+      "link_class": "metro.ma-ta",
+      "ne_1": "ma2.nmnot",
+      "interface_1": 500902,
+      "ne_2": "ta1.tcbir",
+      "interface_2": 500903,
+      "rate": "100G",
+      "member_count": 3,
+      "capacity": 300000,
+      "is_active": true,
+      "atg": 2,
+      "dtg": null,
+      "domains": [
+        "metro"
+      ]
+    },
+    {
+      "id": 300120,
+      "name": "LAG~ma2.lclei:Bundle-Ether41~ta0.tcbir:Bundle-Ether180",
+      "link_type": "LAG",
+      "link_class": "metro.ma-ta",
+      "ne_1": "ma2.lclei",
+      "interface_1": 500910,
+      "ne_2": "ta0.tcbir",
+      "interface_2": 500911,
+      "rate": "100G",
+      "member_count": 4,
+      "capacity": 400000,
+      "is_active": true,
+      "atg": 2,
+      "dtg": null,
+      "domains": [
+        "metro"
+      ]
+    },
+    {
+      "id": 300121,
+      "name": "LAG~ma2.lclei:Bundle-Ether21~ta1.tcbir:Bundle-Ether161",
+      "link_type": "LAG",
+      "link_class": "metro.ma-ta",
+      "ne_1": "ma2.lclei",
+      "interface_1": 500920,
+      "ne_2": "ta1.tcbir",
+      "interface_2": 500921,
+      "rate": "100G",
+      "member_count": 2,
+      "capacity": 200000,
+      "is_active": true,
+      "atg": 2,
+      "dtg": null,
+      "domains": [
+        "metro"
+      ]
+    },
+    {
+      "id": 300122,
+      "name": "LAG~ma2.sfshe:Bundle-Ether79~ta0.ldlee:Bundle-Ether158",
+      "link_type": "LAG",
+      "link_class": "metro.ma-ta",
+      "ne_1": "ma2.sfshe",
+      "interface_1": 500926,
+      "ne_2": "ta0.ldlee",
+      "interface_2": 500927,
+      "rate": "100G",
+      "member_count": 4,
+      "capacity": 400000,
+      "is_active": true,
+      "atg": 2,
+      "dtg": null,
+      "domains": [
+        "metro"
+      ]
+    },
+    {
+      "id": 300123,
+      "name": "LAG~ma2.sfshe:Bundle-Ether59~ta1.ldlee:Bundle-Ether122",
+      "link_type": "LAG",
+      "link_class": "metro.ma-ta",
+      "ne_1": "ma2.sfshe",
+      "interface_1": 500936,
+      "ne_2": "ta1.ldlee",
+      "interface_2": 500937,
+      "rate": "100G",
+      "member_count": 2,
+      "capacity": 200000,
+      "is_active": true,
+      "atg": 2,
+      "dtg": null,
+      "domains": [
+        "metro"
+      ]
+    },
+    {
+      "id": 300124,
+      "name": "LAG~ma2.ykyor:Bundle-Ether59~ta0.ldlee:Bundle-Ether116",
+      "link_type": "LAG",
+      "link_class": "metro.ma-ta",
+      "ne_1": "ma2.ykyor",
+      "interface_1": 500942,
+      "ne_2": "ta0.ldlee",
+      "interface_2": 500943,
+      "rate": "100G",
+      "member_count": 2,
+      "capacity": 200000,
+      "is_active": true,
+      "atg": 2,
+      "dtg": null,
+      "domains": [
+        "metro"
+      ]
+    },
+    {
+      "id": 300125,
+      "name": "LAG~ma2.ykyor:Bundle-Ether22~ta1.ldlee:Bundle-Ether138",
+      "link_type": "LAG",
+      "link_class": "metro.ma-ta",
+      "ne_1": "ma2.ykyor",
+      "interface_1": 500948,
+      "ne_2": "ta1.ldlee",
+      "interface_2": 500949,
+      "rate": "100G",
+      "member_count": 2,
+      "capacity": 200000,
+      "is_active": true,
+      "atg": 2,
+      "dtg": null,
+      "domains": [
+        "metro"
+      ]
+    },
+    {
+      "id": 300126,
+      "name": "LAG~ma2.huhul:Bundle-Ether47~ta0.ldlee:Bundle-Ether112",
+      "link_type": "LAG",
+      "link_class": "metro.ma-ta",
+      "ne_1": "ma2.huhul",
+      "interface_1": 500954,
+      "ne_2": "ta0.ldlee",
+      "interface_2": 500955,
+      "rate": "100G",
+      "member_count": 4,
+      "capacity": 400000,
+      "is_active": true,
+      "atg": 2,
+      "dtg": null,
+      "domains": [
+        "metro"
+      ]
+    },
+    {
+      "id": 300127,
+      "name": "LAG~ma2.huhul:Bundle-Ether19~ta1.ldlee:Bundle-Ether138",
+      "link_type": "LAG",
+      "link_class": "metro.ma-ta",
+      "ne_1": "ma2.huhul",
+      "interface_1": 500964,
+      "ne_2": "ta1.ldlee",
+      "interface_2": 500965,
+      "rate": "100G",
+      "member_count": 4,
+      "capacity": 400000,
+      "is_active": true,
+      "atg": 2,
+      "dtg": null,
+      "domains": [
+        "metro"
+      ]
+    },
+    {
+      "id": 300128,
+      "name": "LAG~ma2.prpre:Bundle-Ether74~ta0.eqmnc:Bundle-Ether188",
+      "link_type": "LAG",
+      "link_class": "metro.ma-ta",
+      "ne_1": "ma2.prpre",
+      "interface_1": 500974,
+      "ne_2": "ta0.eqmnc",
+      "interface_2": 500975,
+      "rate": "100G",
+      "member_count": 4,
+      "capacity": 400000,
+      "is_active": true,
+      "atg": 2,
+      "dtg": null,
+      "domains": [
+        "metro"
+      ]
+    },
+    {
+      "id": 300129,
+      "name": "LAG~ma2.prpre:Bundle-Ether71~ta1.eqmnc:Bundle-Ether141",
+      "link_type": "LAG",
+      "link_class": "metro.ma-ta",
+      "ne_1": "ma2.prpre",
+      "interface_1": 500984,
+      "ne_2": "ta1.eqmnc",
+      "interface_2": 500985,
+      "rate": "100G",
+      "member_count": 2,
+      "capacity": 200000,
+      "is_active": true,
+      "atg": 2,
+      "dtg": null,
+      "domains": [
+        "metro"
+      ]
+    },
+    {
+      "id": 300130,
+      "name": "LAG~ma3.prpre:Bundle-Ether23~ta0.eqmnc:Bundle-Ether134",
+      "link_type": "LAG",
+      "link_class": "metro.ma-ta",
+      "ne_1": "ma3.prpre",
+      "interface_1": 500990,
+      "ne_2": "ta0.eqmnc",
+      "interface_2": 500991,
+      "rate": "100G",
+      "member_count": 4,
+      "capacity": 400000,
+      "is_active": true,
+      "atg": 2,
+      "dtg": null,
+      "domains": [
+        "metro"
+      ]
+    },
+    {
+      "id": 300131,
+      "name": "LAG~ma3.prpre:Bundle-Ether29~ta1.eqmnc:Bundle-Ether147",
+      "link_type": "LAG",
+      "link_class": "metro.ma-ta",
+      "ne_1": "ma3.prpre",
+      "interface_1": 501000,
+      "ne_2": "ta1.eqmnc",
+      "interface_2": 501001,
+      "rate": "100G",
+      "member_count": 2,
+      "capacity": 200000,
+      "is_active": true,
+      "atg": 2,
+      "dtg": null,
+      "domains": [
+        "metro"
+      ]
+    },
+    {
+      "id": 300132,
+      "name": "LAG~ma2.bpbla:Bundle-Ether39~ta0.eqmnc:Bundle-Ether123",
+      "link_type": "LAG",
+      "link_class": "metro.ma-ta",
+      "ne_1": "ma2.bpbla",
+      "interface_1": 501006,
+      "ne_2": "ta0.eqmnc",
+      "interface_2": 501007,
+      "rate": "100G",
+      "member_count": 2,
+      "capacity": 200000,
+      "is_active": true,
+      "atg": 2,
+      "dtg": null,
+      "domains": [
+        "metro"
+      ]
+    },
+    {
+      "id": 300133,
+      "name": "LAG~ma2.bpbla:Bundle-Ether31~ta1.eqmnc:Bundle-Ether192",
+      "link_type": "LAG",
+      "link_class": "metro.ma-ta",
+      "ne_1": "ma2.bpbla",
+      "interface_1": 501012,
+      "ne_2": "ta1.eqmnc",
+      "interface_2": 501013,
+      "rate": "100G",
+      "member_count": 4,
+      "capacity": 400000,
+      "is_active": true,
+      "atg": 2,
+      "dtg": null,
+      "domains": [
+        "metro"
+      ]
+    },
+    {
+      "id": 300134,
+      "name": "LAG~ma2.chche:Bundle-Ether39~ta0.eqmnc:Bundle-Ether125",
+      "link_type": "LAG",
+      "link_class": "metro.ma-ta",
+      "ne_1": "ma2.chche",
+      "interface_1": 501022,
+      "ne_2": "ta0.eqmnc",
+      "interface_2": 501023,
+      "rate": "100G",
+      "member_count": 2,
+      "capacity": 200000,
+      "is_active": true,
+      "atg": 2,
+      "dtg": null,
+      "domains": [
+        "metro"
+      ]
+    },
+    {
+      "id": 300135,
+      "name": "LAG~ma2.chche:Bundle-Ether71~ta1.eqmnc:Bundle-Ether169",
+      "link_type": "LAG",
+      "link_class": "metro.ma-ta",
+      "ne_1": "ma2.chche",
+      "interface_1": 501028,
+      "ne_2": "ta1.eqmnc",
+      "interface_2": 501029,
+      "rate": "100G",
+      "member_count": 4,
+      "capacity": 400000,
+      "is_active": true,
+      "atg": 2,
+      "dtg": null,
+      "domains": [
+        "metro"
+      ]
+    },
+    {
+      "id": 300136,
+      "name": "LAG~ma2.cwcre:Bundle-Ether77~ta0.eqmnc:Bundle-Ether174",
+      "link_type": "LAG",
+      "link_class": "metro.ma-ta",
+      "ne_1": "ma2.cwcre",
+      "interface_1": 501038,
+      "ne_2": "ta0.eqmnc",
+      "interface_2": 501039,
+      "rate": "100G",
+      "member_count": 4,
+      "capacity": 400000,
+      "is_active": true,
+      "atg": 2,
+      "dtg": null,
+      "domains": [
+        "metro"
+      ]
+    },
+    {
+      "id": 300137,
+      "name": "LAG~ma2.cwcre:Bundle-Ether70~ta1.eqmnc:Bundle-Ether166",
+      "link_type": "LAG",
+      "link_class": "metro.ma-ta",
+      "ne_1": "ma2.cwcre",
+      "interface_1": 501048,
+      "ne_2": "ta1.eqmnc",
+      "interface_2": 501049,
+      "rate": "100G",
+      "member_count": 2,
+      "capacity": 200000,
+      "is_active": true,
+      "atg": 2,
+      "dtg": null,
+      "domains": [
+        "metro"
+      ]
+    },
+    {
+      "id": 300138,
+      "name": "LAG~ma2.snswi:Bundle-Ether64~ta0.brbri:Bundle-Ether138",
+      "link_type": "LAG",
+      "link_class": "metro.ma-ta",
+      "ne_1": "ma2.snswi",
+      "interface_1": 501054,
+      "ne_2": "ta0.brbri",
+      "interface_2": 501055,
+      "rate": "100G",
+      "member_count": 2,
+      "capacity": 200000,
+      "is_active": true,
+      "atg": 2,
+      "dtg": null,
+      "domains": [
+        "metro"
+      ]
+    },
+    {
+      "id": 300139,
+      "name": "LAG~ma2.snswi:Bundle-Ether62~ta1.brbri:Bundle-Ether186",
+      "link_type": "LAG",
+      "link_class": "metro.ma-ta",
+      "ne_1": "ma2.snswi",
+      "interface_1": 501060,
+      "ne_2": "ta1.brbri",
+      "interface_2": 501061,
+      "rate": "100G",
+      "member_count": 2,
+      "capacity": 200000,
+      "is_active": true,
+      "atg": 2,
+      "dtg": null,
+      "domains": [
+        "metro"
+      ]
+    },
+    {
+      "id": 300140,
+      "name": "LAG~ma2.glglo:Bundle-Ether15~ta0.brbri:Bundle-Ether161",
+      "link_type": "LAG",
+      "link_class": "metro.ma-ta",
+      "ne_1": "ma2.glglo",
+      "interface_1": 501066,
+      "ne_2": "ta0.brbri",
+      "interface_2": 501067,
+      "rate": "100G",
+      "member_count": 3,
+      "capacity": 300000,
+      "is_active": true,
+      "atg": 2,
+      "dtg": null,
+      "domains": [
+        "metro"
+      ]
+    },
+    {
+      "id": 300141,
+      "name": "LAG~ma2.glglo:Bundle-Ether73~ta1.brbri:Bundle-Ether167",
+      "link_type": "LAG",
+      "link_class": "metro.ma-ta",
+      "ne_1": "ma2.glglo",
+      "interface_1": 501074,
+      "ne_2": "ta1.brbri",
+      "interface_2": 501075,
+      "rate": "100G",
+      "member_count": 4,
+      "capacity": 400000,
+      "is_active": true,
+      "atg": 2,
+      "dtg": null,
+      "domains": [
+        "metro"
+      ]
+    },
+    {
+      "id": 300142,
+      "name": "LAG~bng0.thlon:Bundle-Ether70~ta0.thlon:Bundle-Ether181",
+      "link_type": "LAG",
+      "link_class": "pop.ta-bng",
+      "ne_1": "bng0.thlon",
+      "interface_1": 501084,
+      "ne_2": "ta0.thlon",
+      "interface_2": 501085,
+      "rate": "400G",
+      "member_count": 3,
+      "capacity": 1200000,
+      "is_active": true,
+      "atg": 2,
+      "dtg": null,
+      "domains": [
+        "pop"
+      ]
+    },
+    {
+      "id": 300143,
+      "name": "LAG~bng0.thlon:Bundle-Ether80~pr0.thlon:Bundle-Ether139",
+      "link_type": "LAG",
+      "link_class": "pop.bng-pr",
+      "ne_1": "bng0.thlon",
+      "interface_1": 501092,
+      "ne_2": "pr0.thlon",
+      "interface_2": 501093,
+      "rate": "400G",
+      "member_count": 2,
+      "capacity": 800000,
+      "is_active": true,
+      "atg": 2,
+      "dtg": null,
+      "domains": [
+        "pop"
+      ]
+    },
+    {
+      "id": 300144,
+      "name": "LAG~pr0.thlon:Bundle-Ether49~ta0.thlon:Bundle-Ether114",
+      "link_type": "LAG",
+      "link_class": "pop.ta-pr",
+      "ne_1": "pr0.thlon",
+      "interface_1": 501098,
+      "ne_2": "ta0.thlon",
+      "interface_2": 501099,
+      "rate": "400G",
+      "member_count": 3,
+      "capacity": 1200000,
+      "is_active": true,
+      "atg": 2,
+      "dtg": null,
+      "domains": [
+        "pop"
+      ]
+    },
+    {
+      "id": 300145,
+      "name": "LAG~bng1.thlon:Bundle-Ether51~ta1.thlon:Bundle-Ether172",
+      "link_type": "LAG",
+      "link_class": "pop.ta-bng",
+      "ne_1": "bng1.thlon",
+      "interface_1": 501106,
+      "ne_2": "ta1.thlon",
+      "interface_2": 501107,
+      "rate": "400G",
+      "member_count": 3,
+      "capacity": 1200000,
+      "is_active": true,
+      "atg": 2,
+      "dtg": null,
+      "domains": [
+        "pop"
+      ]
+    },
+    {
+      "id": 300146,
+      "name": "LAG~bng1.thlon:Bundle-Ether65~pr1.thlon:Bundle-Ether144",
+      "link_type": "LAG",
+      "link_class": "pop.bng-pr",
+      "ne_1": "bng1.thlon",
+      "interface_1": 501114,
+      "ne_2": "pr1.thlon",
+      "interface_2": 501115,
+      "rate": "400G",
+      "member_count": 3,
+      "capacity": 1200000,
+      "is_active": true,
+      "atg": 2,
+      "dtg": null,
+      "domains": [
+        "pop"
+      ]
+    },
+    {
+      "id": 300147,
+      "name": "LAG~pr1.thlon:Bundle-Ether50~ta1.thlon:Bundle-Ether168",
+      "link_type": "LAG",
+      "link_class": "pop.ta-pr",
+      "ne_1": "pr1.thlon",
+      "interface_1": 501122,
+      "ne_2": "ta1.thlon",
+      "interface_2": 501123,
+      "rate": "400G",
+      "member_count": 3,
+      "capacity": 1200000,
+      "is_active": true,
+      "atg": 2,
+      "dtg": null,
+      "domains": [
+        "pop"
+      ]
+    },
+    {
+      "id": 300148,
+      "name": "LAG~pr0.thlon:Bundle-Ether29~pr1.thlon:Bundle-Ether115",
+      "link_type": "LAG",
+      "link_class": "pop.pr-pr",
+      "ne_1": "pr0.thlon",
+      "interface_1": 501130,
+      "ne_2": "pr1.thlon",
+      "interface_2": 501131,
+      "rate": "400G",
+      "member_count": 2,
+      "capacity": 800000,
+      "is_active": true,
+      "atg": 2,
+      "dtg": null,
+      "domains": [
+        "pop"
+      ]
+    },
+    {
+      "id": 300149,
+      "name": "LAG~pr0.thlon:Bundle-Ether78~sc0.thlon:Bundle-Ether111",
+      "link_type": "LAG",
+      "link_class": "sc.pr-sc",
+      "ne_1": "pr0.thlon",
+      "interface_1": 501136,
+      "ne_2": "sc0.thlon",
+      "interface_2": 501137,
+      "rate": "400G",
+      "member_count": 6,
+      "capacity": 2400000,
+      "is_active": true,
+      "atg": 2,
+      "dtg": null,
+      "domains": [
+        "supercore"
+      ]
+    },
+    {
+      "id": 300150,
+      "name": "LAG~pr1.thlon:Bundle-Ether70~sc1.thlon:Bundle-Ether145",
+      "link_type": "LAG",
+      "link_class": "sc.pr-sc",
+      "ne_1": "pr1.thlon",
+      "interface_1": 501150,
+      "ne_2": "sc1.thlon",
+      "interface_2": 501151,
+      "rate": "400G",
+      "member_count": 4,
+      "capacity": 1600000,
+      "is_active": true,
+      "atg": 2,
+      "dtg": null,
+      "domains": [
+        "supercore"
+      ]
+    },
+    {
+      "id": 300151,
+      "name": "LAG~bng0.bllon:Bundle-Ether14~ta0.bllon:Bundle-Ether193",
+      "link_type": "LAG",
+      "link_class": "pop.ta-bng",
+      "ne_1": "bng0.bllon",
+      "interface_1": 501160,
+      "ne_2": "ta0.bllon",
+      "interface_2": 501161,
+      "rate": "400G",
+      "member_count": 4,
+      "capacity": 1600000,
+      "is_active": true,
+      "atg": 2,
+      "dtg": null,
+      "domains": [
+        "pop"
+      ]
+    },
+    {
+      "id": 300152,
+      "name": "LAG~bng0.bllon:Bundle-Ether96~pr0.bllon:Bundle-Ether174",
+      "link_type": "LAG",
+      "link_class": "pop.bng-pr",
+      "ne_1": "bng0.bllon",
+      "interface_1": 501170,
+      "ne_2": "pr0.bllon",
+      "interface_2": 501171,
+      "rate": "400G",
+      "member_count": 2,
+      "capacity": 800000,
+      "is_active": true,
+      "atg": 2,
+      "dtg": null,
+      "domains": [
+        "pop"
+      ]
+    },
+    {
+      "id": 300153,
+      "name": "LAG~pr0.bllon:Bundle-Ether11~ta0.bllon:Bundle-Ether195",
+      "link_type": "LAG",
+      "link_class": "pop.ta-pr",
+      "ne_1": "pr0.bllon",
+      "interface_1": 501176,
+      "ne_2": "ta0.bllon",
+      "interface_2": 501177,
+      "rate": "400G",
+      "member_count": 2,
+      "capacity": 800000,
+      "is_active": true,
+      "atg": 2,
+      "dtg": null,
+      "domains": [
+        "pop"
+      ]
+    },
+    {
+      "id": 300154,
+      "name": "LAG~bng1.bllon:Bundle-Ether70~ta1.bllon:Bundle-Ether170",
+      "link_type": "LAG",
+      "link_class": "pop.ta-bng",
+      "ne_1": "bng1.bllon",
+      "interface_1": 501182,
+      "ne_2": "ta1.bllon",
+      "interface_2": 501183,
+      "rate": "400G",
+      "member_count": 3,
+      "capacity": 1200000,
+      "is_active": true,
+      "atg": 2,
+      "dtg": null,
+      "domains": [
+        "pop"
+      ]
+    },
+    {
+      "id": 300155,
+      "name": "LAG~bng1.bllon:Bundle-Ether94~pr1.bllon:Bundle-Ether157",
+      "link_type": "LAG",
+      "link_class": "pop.bng-pr",
+      "ne_1": "bng1.bllon",
+      "interface_1": 501190,
+      "ne_2": "pr1.bllon",
+      "interface_2": 501191,
+      "rate": "400G",
+      "member_count": 3,
+      "capacity": 1200000,
+      "is_active": true,
+      "atg": 2,
+      "dtg": null,
+      "domains": [
+        "pop"
+      ]
+    },
+    {
+      "id": 300156,
+      "name": "LAG~pr1.bllon:Bundle-Ether21~ta1.bllon:Bundle-Ether109",
+      "link_type": "LAG",
+      "link_class": "pop.ta-pr",
+      "ne_1": "pr1.bllon",
+      "interface_1": 501198,
+      "ne_2": "ta1.bllon",
+      "interface_2": 501199,
+      "rate": "400G",
+      "member_count": 3,
+      "capacity": 1200000,
+      "is_active": true,
+      "atg": 2,
+      "dtg": null,
+      "domains": [
+        "pop"
+      ]
+    },
+    {
+      "id": 300157,
+      "name": "LAG~pr0.bllon:Bundle-Ether66~pr1.bllon:Bundle-Ether151",
+      "link_type": "LAG",
+      "link_class": "pop.pr-pr",
+      "ne_1": "pr0.bllon",
+      "interface_1": 501206,
+      "ne_2": "pr1.bllon",
+      "interface_2": 501207,
+      "rate": "400G",
+      "member_count": 2,
+      "capacity": 800000,
+      "is_active": true,
+      "atg": 2,
+      "dtg": null,
+      "domains": [
+        "pop"
+      ]
+    },
+    {
+      "id": 300158,
+      "name": "LAG~pr0.bllon:Bundle-Ether28~sc0.bllon:Bundle-Ether169",
+      "link_type": "LAG",
+      "link_class": "sc.pr-sc",
+      "ne_1": "pr0.bllon",
+      "interface_1": 501212,
+      "ne_2": "sc0.bllon",
+      "interface_2": 501213,
+      "rate": "400G",
+      "member_count": 8,
+      "capacity": 3200000,
+      "is_active": true,
+      "atg": 2,
+      "dtg": null,
+      "domains": [
+        "supercore"
+      ]
+    },
+    {
+      "id": 300159,
+      "name": "LAG~pr1.bllon:Bundle-Ether12~sc1.bllon:Bundle-Ether112",
+      "link_type": "LAG",
+      "link_class": "sc.pr-sc",
+      "ne_1": "pr1.bllon",
+      "interface_1": 501230,
+      "ne_2": "sc1.bllon",
+      "interface_2": 501231,
+      "rate": "400G",
+      "member_count": 6,
+      "capacity": 2400000,
+      "is_active": true,
+      "atg": 2,
+      "dtg": null,
+      "domains": [
+        "supercore"
+      ]
+    },
+    {
+      "id": 300160,
+      "name": "LAG~bng0.eqmnc:Bundle-Ether60~ta0.eqmnc:Bundle-Ether172",
+      "link_type": "LAG",
+      "link_class": "pop.ta-bng",
+      "ne_1": "bng0.eqmnc",
+      "interface_1": 501244,
+      "ne_2": "ta0.eqmnc",
+      "interface_2": 501245,
+      "rate": "400G",
+      "member_count": 4,
+      "capacity": 1600000,
+      "is_active": true,
+      "atg": 2,
+      "dtg": null,
+      "domains": [
+        "pop"
+      ]
+    },
+    {
+      "id": 300161,
+      "name": "LAG~bng0.eqmnc:Bundle-Ether33~pr0.eqmnc:Bundle-Ether137",
+      "link_type": "LAG",
+      "link_class": "pop.bng-pr",
+      "ne_1": "bng0.eqmnc",
+      "interface_1": 501254,
+      "ne_2": "pr0.eqmnc",
+      "interface_2": 501255,
+      "rate": "400G",
+      "member_count": 3,
+      "capacity": 1200000,
+      "is_active": true,
+      "atg": 2,
+      "dtg": null,
+      "domains": [
+        "pop"
+      ]
+    },
+    {
+      "id": 300162,
+      "name": "LAG~pr0.eqmnc:Bundle-Ether31~ta0.eqmnc:Bundle-Ether135",
+      "link_type": "LAG",
+      "link_class": "pop.ta-pr",
+      "ne_1": "pr0.eqmnc",
+      "interface_1": 501262,
+      "ne_2": "ta0.eqmnc",
+      "interface_2": 501263,
+      "rate": "400G",
+      "member_count": 3,
+      "capacity": 1200000,
+      "is_active": true,
+      "atg": 2,
+      "dtg": null,
+      "domains": [
+        "pop"
+      ]
+    },
+    {
+      "id": 300163,
+      "name": "LAG~bng1.eqmnc:Bundle-Ether54~ta1.eqmnc:Bundle-Ether128",
+      "link_type": "LAG",
+      "link_class": "pop.ta-bng",
+      "ne_1": "bng1.eqmnc",
+      "interface_1": 501270,
+      "ne_2": "ta1.eqmnc",
+      "interface_2": 501271,
+      "rate": "400G",
+      "member_count": 3,
+      "capacity": 1200000,
+      "is_active": true,
+      "atg": 2,
+      "dtg": null,
+      "domains": [
+        "pop"
+      ]
+    },
+    {
+      "id": 300164,
+      "name": "LAG~bng1.eqmnc:Bundle-Ether58~pr1.eqmnc:Bundle-Ether141",
+      "link_type": "LAG",
+      "link_class": "pop.bng-pr",
+      "ne_1": "bng1.eqmnc",
+      "interface_1": 501278,
+      "ne_2": "pr1.eqmnc",
+      "interface_2": 501279,
+      "rate": "400G",
+      "member_count": 3,
+      "capacity": 1200000,
+      "is_active": true,
+      "atg": 2,
+      "dtg": null,
+      "domains": [
+        "pop"
+      ]
+    },
+    {
+      "id": 300165,
+      "name": "LAG~pr1.eqmnc:Bundle-Ether32~ta1.eqmnc:Bundle-Ether153",
+      "link_type": "LAG",
+      "link_class": "pop.ta-pr",
+      "ne_1": "pr1.eqmnc",
+      "interface_1": 501286,
+      "ne_2": "ta1.eqmnc",
+      "interface_2": 501287,
+      "rate": "400G",
+      "member_count": 2,
+      "capacity": 800000,
+      "is_active": true,
+      "atg": 2,
+      "dtg": null,
+      "domains": [
+        "pop"
+      ]
+    },
+    {
+      "id": 300166,
+      "name": "LAG~pr0.eqmnc:Bundle-Ether10~pr1.eqmnc:Bundle-Ether180",
+      "link_type": "LAG",
+      "link_class": "pop.pr-pr",
+      "ne_1": "pr0.eqmnc",
+      "interface_1": 501292,
+      "ne_2": "pr1.eqmnc",
+      "interface_2": 501293,
+      "rate": "400G",
+      "member_count": 2,
+      "capacity": 800000,
+      "is_active": true,
+      "atg": 2,
+      "dtg": null,
+      "domains": [
+        "pop"
+      ]
+    },
+    {
+      "id": 300167,
+      "name": "LAG~pr0.eqmnc:Bundle-Ether94~sc0.eqmnc:Bundle-Ether194",
+      "link_type": "LAG",
+      "link_class": "sc.pr-sc",
+      "ne_1": "pr0.eqmnc",
+      "interface_1": 501298,
+      "ne_2": "sc0.eqmnc",
+      "interface_2": 501299,
+      "rate": "400G",
+      "member_count": 6,
+      "capacity": 2400000,
+      "is_active": true,
+      "atg": 2,
+      "dtg": null,
+      "domains": [
+        "supercore"
+      ]
+    },
+    {
+      "id": 300168,
+      "name": "LAG~pr1.eqmnc:Bundle-Ether25~sc1.eqmnc:Bundle-Ether107",
+      "link_type": "LAG",
+      "link_class": "sc.pr-sc",
+      "ne_1": "pr1.eqmnc",
+      "interface_1": 501312,
+      "ne_2": "sc1.eqmnc",
+      "interface_2": 501313,
+      "rate": "400G",
+      "member_count": 6,
+      "capacity": 2400000,
+      "is_active": true,
+      "atg": 2,
+      "dtg": null,
+      "domains": [
+        "supercore"
+      ]
+    },
+    {
+      "id": 300169,
+      "name": "LAG~bng0.tcbir:Bundle-Ether57~ta0.tcbir:Bundle-Ether102",
+      "link_type": "LAG",
+      "link_class": "pop.ta-bng",
+      "ne_1": "bng0.tcbir",
+      "interface_1": 501326,
+      "ne_2": "ta0.tcbir",
+      "interface_2": 501327,
+      "rate": "400G",
+      "member_count": 4,
+      "capacity": 1600000,
+      "is_active": true,
+      "atg": 2,
+      "dtg": null,
+      "domains": [
+        "pop"
+      ]
+    },
+    {
+      "id": 300170,
+      "name": "LAG~bng0.tcbir:Bundle-Ether48~pr0.tcbir:Bundle-Ether148",
+      "link_type": "LAG",
+      "link_class": "pop.bng-pr",
+      "ne_1": "bng0.tcbir",
+      "interface_1": 501336,
+      "ne_2": "pr0.tcbir",
+      "interface_2": 501337,
+      "rate": "400G",
+      "member_count": 3,
+      "capacity": 1200000,
+      "is_active": true,
+      "atg": 2,
+      "dtg": null,
+      "domains": [
+        "pop"
+      ]
+    },
+    {
+      "id": 300171,
+      "name": "LAG~pr0.tcbir:Bundle-Ether43~ta0.tcbir:Bundle-Ether124",
+      "link_type": "LAG",
+      "link_class": "pop.ta-pr",
+      "ne_1": "pr0.tcbir",
+      "interface_1": 501344,
+      "ne_2": "ta0.tcbir",
+      "interface_2": 501345,
+      "rate": "400G",
+      "member_count": 2,
+      "capacity": 800000,
+      "is_active": true,
+      "atg": 2,
+      "dtg": null,
+      "domains": [
+        "pop"
+      ]
+    },
+    {
+      "id": 300172,
+      "name": "LAG~bng1.tcbir:Bundle-Ether20~ta1.tcbir:Bundle-Ether197",
+      "link_type": "LAG",
+      "link_class": "pop.ta-bng",
+      "ne_1": "bng1.tcbir",
+      "interface_1": 501350,
+      "ne_2": "ta1.tcbir",
+      "interface_2": 501351,
+      "rate": "400G",
+      "member_count": 3,
+      "capacity": 1200000,
+      "is_active": true,
+      "atg": 2,
+      "dtg": null,
+      "domains": [
+        "pop"
+      ]
+    },
+    {
+      "id": 300173,
+      "name": "LAG~bng1.tcbir:Bundle-Ether38~pr1.tcbir:Bundle-Ether163",
+      "link_type": "LAG",
+      "link_class": "pop.bng-pr",
+      "ne_1": "bng1.tcbir",
+      "interface_1": 501358,
+      "ne_2": "pr1.tcbir",
+      "interface_2": 501359,
+      "rate": "400G",
+      "member_count": 4,
+      "capacity": 1600000,
+      "is_active": true,
+      "atg": 2,
+      "dtg": null,
+      "domains": [
+        "pop"
+      ]
+    },
+    {
+      "id": 300174,
+      "name": "LAG~pr1.tcbir:Bundle-Ether47~ta1.tcbir:Bundle-Ether153",
+      "link_type": "LAG",
+      "link_class": "pop.ta-pr",
+      "ne_1": "pr1.tcbir",
+      "interface_1": 501368,
+      "ne_2": "ta1.tcbir",
+      "interface_2": 501369,
+      "rate": "400G",
+      "member_count": 3,
+      "capacity": 1200000,
+      "is_active": true,
+      "atg": 2,
+      "dtg": null,
+      "domains": [
+        "pop"
+      ]
+    },
+    {
+      "id": 300175,
+      "name": "LAG~pr0.tcbir:Bundle-Ether86~pr1.tcbir:Bundle-Ether107",
+      "link_type": "LAG",
+      "link_class": "pop.pr-pr",
+      "ne_1": "pr0.tcbir",
+      "interface_1": 501376,
+      "ne_2": "pr1.tcbir",
+      "interface_2": 501377,
+      "rate": "400G",
+      "member_count": 2,
+      "capacity": 800000,
+      "is_active": true,
+      "atg": 2,
+      "dtg": null,
+      "domains": [
+        "pop"
+      ]
+    },
+    {
+      "id": 300176,
+      "name": "LAG~pr0.tcbir:Bundle-Ether44~sc0.tcbir:Bundle-Ether111",
+      "link_type": "LAG",
+      "link_class": "sc.pr-sc",
+      "ne_1": "pr0.tcbir",
+      "interface_1": 501382,
+      "ne_2": "sc0.tcbir",
+      "interface_2": 501383,
+      "rate": "400G",
+      "member_count": 4,
+      "capacity": 1600000,
+      "is_active": true,
+      "atg": 2,
+      "dtg": null,
+      "domains": [
+        "supercore"
+      ]
+    },
+    {
+      "id": 300177,
+      "name": "LAG~pr1.tcbir:Bundle-Ether71~sc1.tcbir:Bundle-Ether141",
+      "link_type": "LAG",
+      "link_class": "sc.pr-sc",
+      "ne_1": "pr1.tcbir",
+      "interface_1": 501392,
+      "ne_2": "sc1.tcbir",
+      "interface_2": 501393,
+      "rate": "400G",
+      "member_count": 6,
+      "capacity": 2400000,
+      "is_active": true,
+      "atg": 2,
+      "dtg": null,
+      "domains": [
+        "supercore"
+      ]
+    },
+    {
+      "id": 300178,
+      "name": "LAG~bng0.pledi:Bundle-Ether41~ta0.pledi:Bundle-Ether143",
+      "link_type": "LAG",
+      "link_class": "pop.ta-bng",
+      "ne_1": "bng0.pledi",
+      "interface_1": 501406,
+      "ne_2": "ta0.pledi",
+      "interface_2": 501407,
+      "rate": "400G",
+      "member_count": 3,
+      "capacity": 1200000,
+      "is_active": true,
+      "atg": 2,
+      "dtg": null,
+      "domains": [
+        "pop"
+      ]
+    },
+    {
+      "id": 300179,
+      "name": "LAG~bng0.pledi:Bundle-Ether92~pr0.pledi:Bundle-Ether110",
+      "link_type": "LAG",
+      "link_class": "pop.bng-pr",
+      "ne_1": "bng0.pledi",
+      "interface_1": 501414,
+      "ne_2": "pr0.pledi",
+      "interface_2": 501415,
+      "rate": "400G",
+      "member_count": 4,
+      "capacity": 1600000,
+      "is_active": true,
+      "atg": 2,
+      "dtg": null,
+      "domains": [
+        "pop"
+      ]
+    },
+    {
+      "id": 300180,
+      "name": "LAG~pr0.pledi:Bundle-Ether40~ta0.pledi:Bundle-Ether123",
+      "link_type": "LAG",
+      "link_class": "pop.ta-pr",
+      "ne_1": "pr0.pledi",
+      "interface_1": 501424,
+      "ne_2": "ta0.pledi",
+      "interface_2": 501425,
+      "rate": "400G",
+      "member_count": 3,
+      "capacity": 1200000,
+      "is_active": true,
+      "atg": 2,
+      "dtg": null,
+      "domains": [
+        "pop"
+      ]
+    },
+    {
+      "id": 300181,
+      "name": "LAG~bng1.pledi:Bundle-Ether89~ta1.pledi:Bundle-Ether106",
+      "link_type": "LAG",
+      "link_class": "pop.ta-bng",
+      "ne_1": "bng1.pledi",
+      "interface_1": 501432,
+      "ne_2": "ta1.pledi",
+      "interface_2": 501433,
+      "rate": "400G",
+      "member_count": 3,
+      "capacity": 1200000,
+      "is_active": true,
+      "atg": 2,
+      "dtg": null,
+      "domains": [
+        "pop"
+      ]
+    },
+    {
+      "id": 300182,
+      "name": "LAG~bng1.pledi:Bundle-Ether56~pr1.pledi:Bundle-Ether179",
+      "link_type": "LAG",
+      "link_class": "pop.bng-pr",
+      "ne_1": "bng1.pledi",
+      "interface_1": 501440,
+      "ne_2": "pr1.pledi",
+      "interface_2": 501441,
+      "rate": "400G",
+      "member_count": 2,
+      "capacity": 800000,
+      "is_active": true,
+      "atg": 2,
+      "dtg": null,
+      "domains": [
+        "pop"
+      ]
+    },
+    {
+      "id": 300183,
+      "name": "LAG~pr1.pledi:Bundle-Ether80~ta1.pledi:Bundle-Ether179",
+      "link_type": "LAG",
+      "link_class": "pop.ta-pr",
+      "ne_1": "pr1.pledi",
+      "interface_1": 501446,
+      "ne_2": "ta1.pledi",
+      "interface_2": 501447,
+      "rate": "400G",
+      "member_count": 2,
+      "capacity": 800000,
+      "is_active": true,
+      "atg": 2,
+      "dtg": null,
+      "domains": [
+        "pop"
+      ]
+    },
+    {
+      "id": 300184,
+      "name": "LAG~pr0.pledi:Bundle-Ether83~pr1.pledi:Bundle-Ether154",
+      "link_type": "LAG",
+      "link_class": "pop.pr-pr",
+      "ne_1": "pr0.pledi",
+      "interface_1": 501452,
+      "ne_2": "pr1.pledi",
+      "interface_2": 501453,
+      "rate": "400G",
+      "member_count": 2,
+      "capacity": 800000,
+      "is_active": true,
+      "atg": 2,
+      "dtg": null,
+      "domains": [
+        "pop"
+      ]
+    },
+    {
+      "id": 300185,
+      "name": "LAG~pr0.pledi:Bundle-Ether31~sc0.eqmnc:Bundle-Ether174",
+      "link_type": "LAG",
+      "link_class": "sc.pr-sc",
+      "ne_1": "pr0.pledi",
+      "interface_1": 501458,
+      "ne_2": "sc0.eqmnc",
+      "interface_2": 501459,
+      "rate": "400G",
+      "member_count": 4,
+      "capacity": 1600000,
+      "is_active": true,
+      "atg": 2,
+      "dtg": null,
+      "domains": [
+        "supercore"
+      ]
+    },
+    {
+      "id": 300186,
+      "name": "LAG~pr1.pledi:Bundle-Ether38~sc1.eqmnc:Bundle-Ether140",
+      "link_type": "LAG",
+      "link_class": "sc.pr-sc",
+      "ne_1": "pr1.pledi",
+      "interface_1": 501468,
+      "ne_2": "sc1.eqmnc",
+      "interface_2": 501469,
+      "rate": "400G",
+      "member_count": 4,
+      "capacity": 1600000,
+      "is_active": true,
+      "atg": 2,
+      "dtg": null,
+      "domains": [
+        "supercore"
+      ]
+    },
+    {
+      "id": 300187,
+      "name": "LAG~bng0.brbri:Bundle-Ether99~ta0.brbri:Bundle-Ether139",
+      "link_type": "LAG",
+      "link_class": "pop.ta-bng",
+      "ne_1": "bng0.brbri",
+      "interface_1": 501478,
+      "ne_2": "ta0.brbri",
+      "interface_2": 501479,
+      "rate": "400G",
+      "member_count": 3,
+      "capacity": 1200000,
+      "is_active": true,
+      "atg": 2,
+      "dtg": null,
+      "domains": [
+        "pop"
+      ]
+    },
+    {
+      "id": 300188,
+      "name": "LAG~bng0.brbri:Bundle-Ether93~pr0.brbri:Bundle-Ether177",
+      "link_type": "LAG",
+      "link_class": "pop.bng-pr",
+      "ne_1": "bng0.brbri",
+      "interface_1": 501486,
+      "ne_2": "pr0.brbri",
+      "interface_2": 501487,
+      "rate": "400G",
+      "member_count": 3,
+      "capacity": 1200000,
+      "is_active": true,
+      "atg": 2,
+      "dtg": null,
+      "domains": [
+        "pop"
+      ]
+    },
+    {
+      "id": 300189,
+      "name": "LAG~pr0.brbri:Bundle-Ether93~ta0.brbri:Bundle-Ether108",
+      "link_type": "LAG",
+      "link_class": "pop.ta-pr",
+      "ne_1": "pr0.brbri",
+      "interface_1": 501494,
+      "ne_2": "ta0.brbri",
+      "interface_2": 501495,
+      "rate": "400G",
+      "member_count": 3,
+      "capacity": 1200000,
+      "is_active": true,
+      "atg": 2,
+      "dtg": null,
+      "domains": [
+        "pop"
+      ]
+    },
+    {
+      "id": 300190,
+      "name": "LAG~bng1.brbri:Bundle-Ether21~ta1.brbri:Bundle-Ether107",
+      "link_type": "LAG",
+      "link_class": "pop.ta-bng",
+      "ne_1": "bng1.brbri",
+      "interface_1": 501502,
+      "ne_2": "ta1.brbri",
+      "interface_2": 501503,
+      "rate": "400G",
+      "member_count": 3,
+      "capacity": 1200000,
+      "is_active": true,
+      "atg": 2,
+      "dtg": null,
+      "domains": [
+        "pop"
+      ]
+    },
+    {
+      "id": 300191,
+      "name": "LAG~bng1.brbri:Bundle-Ether87~pr1.brbri:Bundle-Ether146",
+      "link_type": "LAG",
+      "link_class": "pop.bng-pr",
+      "ne_1": "bng1.brbri",
+      "interface_1": 501510,
+      "ne_2": "pr1.brbri",
+      "interface_2": 501511,
+      "rate": "400G",
+      "member_count": 2,
+      "capacity": 800000,
+      "is_active": true,
+      "atg": 2,
+      "dtg": null,
+      "domains": [
+        "pop"
+      ]
+    },
+    {
+      "id": 300192,
+      "name": "LAG~pr1.brbri:Bundle-Ether74~ta1.brbri:Bundle-Ether104",
+      "link_type": "LAG",
+      "link_class": "pop.ta-pr",
+      "ne_1": "pr1.brbri",
+      "interface_1": 501516,
+      "ne_2": "ta1.brbri",
+      "interface_2": 501517,
+      "rate": "400G",
+      "member_count": 3,
+      "capacity": 1200000,
+      "is_active": true,
+      "atg": 2,
+      "dtg": null,
+      "domains": [
+        "pop"
+      ]
+    },
+    {
+      "id": 300193,
+      "name": "LAG~pr0.brbri:Bundle-Ether36~pr1.brbri:Bundle-Ether138",
+      "link_type": "LAG",
+      "link_class": "pop.pr-pr",
+      "ne_1": "pr0.brbri",
+      "interface_1": 501524,
+      "ne_2": "pr1.brbri",
+      "interface_2": 501525,
+      "rate": "400G",
+      "member_count": 2,
+      "capacity": 800000,
+      "is_active": true,
+      "atg": 2,
+      "dtg": null,
+      "domains": [
+        "pop"
+      ]
+    },
+    {
+      "id": 300194,
+      "name": "LAG~pr0.brbri:Bundle-Ether93~sc0.tcbir:Bundle-Ether126",
+      "link_type": "LAG",
+      "link_class": "sc.pr-sc",
+      "ne_1": "pr0.brbri",
+      "interface_1": 501530,
+      "ne_2": "sc0.tcbir",
+      "interface_2": 501531,
+      "rate": "400G",
+      "member_count": 8,
+      "capacity": 3200000,
+      "is_active": true,
+      "atg": 2,
+      "dtg": null,
+      "domains": [
+        "supercore"
+      ]
+    },
+    {
+      "id": 300195,
+      "name": "LAG~pr1.brbri:Bundle-Ether32~sc1.tcbir:Bundle-Ether157",
+      "link_type": "LAG",
+      "link_class": "sc.pr-sc",
+      "ne_1": "pr1.brbri",
+      "interface_1": 501548,
+      "ne_2": "sc1.tcbir",
+      "interface_2": 501549,
+      "rate": "400G",
+      "member_count": 6,
+      "capacity": 2400000,
+      "is_active": true,
+      "atg": 2,
+      "dtg": null,
+      "domains": [
+        "supercore"
+      ]
+    },
+    {
+      "id": 300196,
+      "name": "LAG~bng0.ldlee:Bundle-Ether40~ta0.ldlee:Bundle-Ether124",
+      "link_type": "LAG",
+      "link_class": "pop.ta-bng",
+      "ne_1": "bng0.ldlee",
+      "interface_1": 501562,
+      "ne_2": "ta0.ldlee",
+      "interface_2": 501563,
+      "rate": "400G",
+      "member_count": 4,
+      "capacity": 1600000,
+      "is_active": true,
+      "atg": 2,
+      "dtg": null,
+      "domains": [
+        "pop"
+      ]
+    },
+    {
+      "id": 300197,
+      "name": "LAG~bng0.ldlee:Bundle-Ether17~pr0.ldlee:Bundle-Ether156",
+      "link_type": "LAG",
+      "link_class": "pop.bng-pr",
+      "ne_1": "bng0.ldlee",
+      "interface_1": 501572,
+      "ne_2": "pr0.ldlee",
+      "interface_2": 501573,
+      "rate": "400G",
+      "member_count": 4,
+      "capacity": 1600000,
+      "is_active": true,
+      "atg": 2,
+      "dtg": null,
+      "domains": [
+        "pop"
+      ]
+    },
+    {
+      "id": 300198,
+      "name": "LAG~pr0.ldlee:Bundle-Ether66~ta0.ldlee:Bundle-Ether179",
+      "link_type": "LAG",
+      "link_class": "pop.ta-pr",
+      "ne_1": "pr0.ldlee",
+      "interface_1": 501582,
+      "ne_2": "ta0.ldlee",
+      "interface_2": 501583,
+      "rate": "400G",
+      "member_count": 2,
+      "capacity": 800000,
+      "is_active": true,
+      "atg": 2,
+      "dtg": null,
+      "domains": [
+        "pop"
+      ]
+    },
+    {
+      "id": 300199,
+      "name": "LAG~bng1.ldlee:Bundle-Ether30~ta1.ldlee:Bundle-Ether149",
+      "link_type": "LAG",
+      "link_class": "pop.ta-bng",
+      "ne_1": "bng1.ldlee",
+      "interface_1": 501588,
+      "ne_2": "ta1.ldlee",
+      "interface_2": 501589,
+      "rate": "400G",
+      "member_count": 3,
+      "capacity": 1200000,
+      "is_active": true,
+      "atg": 2,
+      "dtg": null,
+      "domains": [
+        "pop"
+      ]
+    },
+    {
+      "id": 300200,
+      "name": "LAG~bng1.ldlee:Bundle-Ether21~pr1.ldlee:Bundle-Ether132",
+      "link_type": "LAG",
+      "link_class": "pop.bng-pr",
+      "ne_1": "bng1.ldlee",
+      "interface_1": 501596,
+      "ne_2": "pr1.ldlee",
+      "interface_2": 501597,
+      "rate": "400G",
+      "member_count": 3,
+      "capacity": 1200000,
+      "is_active": true,
+      "atg": 2,
+      "dtg": null,
+      "domains": [
+        "pop"
+      ]
+    },
+    {
+      "id": 300201,
+      "name": "LAG~pr1.ldlee:Bundle-Ether85~ta1.ldlee:Bundle-Ether133",
+      "link_type": "LAG",
+      "link_class": "pop.ta-pr",
+      "ne_1": "pr1.ldlee",
+      "interface_1": 501604,
+      "ne_2": "ta1.ldlee",
+      "interface_2": 501605,
+      "rate": "400G",
+      "member_count": 3,
+      "capacity": 1200000,
+      "is_active": true,
+      "atg": 2,
+      "dtg": null,
+      "domains": [
+        "pop"
+      ]
+    },
+    {
+      "id": 300202,
+      "name": "LAG~pr0.ldlee:Bundle-Ether46~pr1.ldlee:Bundle-Ether158",
+      "link_type": "LAG",
+      "link_class": "pop.pr-pr",
+      "ne_1": "pr0.ldlee",
+      "interface_1": 501612,
+      "ne_2": "pr1.ldlee",
+      "interface_2": 501613,
+      "rate": "400G",
+      "member_count": 2,
+      "capacity": 800000,
+      "is_active": true,
+      "atg": 2,
+      "dtg": null,
+      "domains": [
+        "pop"
+      ]
+    },
+    {
+      "id": 300203,
+      "name": "LAG~pr0.ldlee:Bundle-Ether16~sc0.eqmnc:Bundle-Ether162",
+      "link_type": "LAG",
+      "link_class": "sc.pr-sc",
+      "ne_1": "pr0.ldlee",
+      "interface_1": 501618,
+      "ne_2": "sc0.eqmnc",
+      "interface_2": 501619,
+      "rate": "400G",
+      "member_count": 8,
+      "capacity": 3200000,
+      "is_active": true,
+      "atg": 2,
+      "dtg": null,
+      "domains": [
+        "supercore"
+      ]
+    },
+    {
+      "id": 300204,
+      "name": "LAG~pr1.ldlee:Bundle-Ether14~sc1.eqmnc:Bundle-Ether194",
+      "link_type": "LAG",
+      "link_class": "sc.pr-sc",
+      "ne_1": "pr1.ldlee",
+      "interface_1": 501636,
+      "ne_2": "sc1.eqmnc",
+      "interface_2": 501637,
+      "rate": "400G",
+      "member_count": 6,
+      "capacity": 2400000,
+      "is_active": true,
+      "atg": 2,
+      "dtg": null,
+      "domains": [
+        "supercore"
+      ]
+    },
+    {
+      "id": 300205,
+      "name": "LAG~bng0.gsgla:Bundle-Ether51~ta0.gsgla:Bundle-Ether121",
+      "link_type": "LAG",
+      "link_class": "pop.ta-bng",
+      "ne_1": "bng0.gsgla",
+      "interface_1": 501650,
+      "ne_2": "ta0.gsgla",
+      "interface_2": 501651,
+      "rate": "400G",
+      "member_count": 4,
+      "capacity": 1600000,
+      "is_active": true,
+      "atg": 2,
+      "dtg": null,
+      "domains": [
+        "pop"
+      ]
+    },
+    {
+      "id": 300206,
+      "name": "LAG~bng0.gsgla:Bundle-Ether10~pr0.gsgla:Bundle-Ether126",
+      "link_type": "LAG",
+      "link_class": "pop.bng-pr",
+      "ne_1": "bng0.gsgla",
+      "interface_1": 501660,
+      "ne_2": "pr0.gsgla",
+      "interface_2": 501661,
+      "rate": "400G",
+      "member_count": 4,
+      "capacity": 1600000,
+      "is_active": true,
+      "atg": 2,
+      "dtg": null,
+      "domains": [
+        "pop"
+      ]
+    },
+    {
+      "id": 300207,
+      "name": "LAG~pr0.gsgla:Bundle-Ether99~ta0.gsgla:Bundle-Ether193",
+      "link_type": "LAG",
+      "link_class": "pop.ta-pr",
+      "ne_1": "pr0.gsgla",
+      "interface_1": 501670,
+      "ne_2": "ta0.gsgla",
+      "interface_2": 501671,
+      "rate": "400G",
+      "member_count": 3,
+      "capacity": 1200000,
+      "is_active": true,
+      "atg": 2,
+      "dtg": null,
+      "domains": [
+        "pop"
+      ]
+    },
+    {
+      "id": 300208,
+      "name": "LAG~bng1.gsgla:Bundle-Ether31~ta1.gsgla:Bundle-Ether119",
+      "link_type": "LAG",
+      "link_class": "pop.ta-bng",
+      "ne_1": "bng1.gsgla",
+      "interface_1": 501678,
+      "ne_2": "ta1.gsgla",
+      "interface_2": 501679,
+      "rate": "400G",
+      "member_count": 4,
+      "capacity": 1600000,
+      "is_active": true,
+      "atg": 2,
+      "dtg": null,
+      "domains": [
+        "pop"
+      ]
+    },
+    {
+      "id": 300209,
+      "name": "LAG~bng1.gsgla:Bundle-Ether67~pr1.gsgla:Bundle-Ether102",
+      "link_type": "LAG",
+      "link_class": "pop.bng-pr",
+      "ne_1": "bng1.gsgla",
+      "interface_1": 501688,
+      "ne_2": "pr1.gsgla",
+      "interface_2": 501689,
+      "rate": "400G",
+      "member_count": 4,
+      "capacity": 1600000,
+      "is_active": true,
+      "atg": 2,
+      "dtg": null,
+      "domains": [
+        "pop"
+      ]
+    },
+    {
+      "id": 300210,
+      "name": "LAG~pr1.gsgla:Bundle-Ether15~ta1.gsgla:Bundle-Ether112",
+      "link_type": "LAG",
+      "link_class": "pop.ta-pr",
+      "ne_1": "pr1.gsgla",
+      "interface_1": 501698,
+      "ne_2": "ta1.gsgla",
+      "interface_2": 501699,
+      "rate": "400G",
+      "member_count": 2,
+      "capacity": 800000,
+      "is_active": true,
+      "atg": 2,
+      "dtg": null,
+      "domains": [
+        "pop"
+      ]
+    },
+    {
+      "id": 300211,
+      "name": "LAG~pr0.gsgla:Bundle-Ether73~pr1.gsgla:Bundle-Ether159",
+      "link_type": "LAG",
+      "link_class": "pop.pr-pr",
+      "ne_1": "pr0.gsgla",
+      "interface_1": 501704,
+      "ne_2": "pr1.gsgla",
+      "interface_2": 501705,
+      "rate": "400G",
+      "member_count": 2,
+      "capacity": 800000,
+      "is_active": true,
+      "atg": 2,
+      "dtg": null,
+      "domains": [
+        "pop"
+      ]
+    },
+    {
+      "id": 300212,
+      "name": "LAG~pr0.gsgla:Bundle-Ether13~sc0.eqmnc:Bundle-Ether145",
+      "link_type": "LAG",
+      "link_class": "sc.pr-sc",
+      "ne_1": "pr0.gsgla",
+      "interface_1": 501710,
+      "ne_2": "sc0.eqmnc",
+      "interface_2": 501711,
+      "rate": "400G",
+      "member_count": 8,
+      "capacity": 3200000,
+      "is_active": true,
+      "atg": 2,
+      "dtg": null,
+      "domains": [
+        "supercore"
+      ]
+    },
+    {
+      "id": 300213,
+      "name": "LAG~pr1.gsgla:Bundle-Ether54~sc1.eqmnc:Bundle-Ether186",
+      "link_type": "LAG",
+      "link_class": "sc.pr-sc",
+      "ne_1": "pr1.gsgla",
+      "interface_1": 501728,
+      "ne_2": "sc1.eqmnc",
+      "interface_2": 501729,
+      "rate": "400G",
+      "member_count": 8,
+      "capacity": 3200000,
+      "is_active": true,
+      "atg": 2,
+      "dtg": null,
+      "domains": [
+        "supercore"
+      ]
+    },
+    {
+      "id": 300214,
+      "name": "LAG~sc0.bllon:Bundle-Ether88~sc0.thlon:Bundle-Ether128",
+      "link_type": "LAG",
+      "link_class": "sc.sc-sc",
+      "ne_1": "sc0.bllon",
+      "interface_1": 501746,
+      "ne_2": "sc0.thlon",
+      "interface_2": 501747,
+      "rate": "400G",
+      "member_count": 8,
+      "capacity": 3200000,
+      "is_active": true,
+      "atg": 2,
+      "dtg": null,
+      "domains": [
+        "supercore"
+      ]
+    },
+    {
+      "id": 300215,
+      "name": "LAG~sc1.bllon:Bundle-Ether99~sc1.thlon:Bundle-Ether176",
+      "link_type": "LAG",
+      "link_class": "sc.sc-sc",
+      "ne_1": "sc1.bllon",
+      "interface_1": 501764,
+      "ne_2": "sc1.thlon",
+      "interface_2": 501765,
+      "rate": "400G",
+      "member_count": 10,
+      "capacity": 4000000,
+      "is_active": true,
+      "atg": 2,
+      "dtg": null,
+      "domains": [
+        "supercore"
+      ]
+    },
+    {
+      "id": 300216,
+      "name": "LAG~sc0.eqmnc:Bundle-Ether94~sc0.thlon:Bundle-Ether103",
+      "link_type": "LAG",
+      "link_class": "sc.sc-sc",
+      "ne_1": "sc0.eqmnc",
+      "interface_1": 501786,
+      "ne_2": "sc0.thlon",
+      "interface_2": 501787,
+      "rate": "400G",
+      "member_count": 12,
+      "capacity": 4800000,
+      "is_active": true,
+      "atg": 2,
+      "dtg": null,
+      "domains": [
+        "supercore"
+      ]
+    },
+    {
+      "id": 300217,
+      "name": "LAG~sc1.eqmnc:Bundle-Ether14~sc1.thlon:Bundle-Ether133",
+      "link_type": "LAG",
+      "link_class": "sc.sc-sc",
+      "ne_1": "sc1.eqmnc",
+      "interface_1": 501812,
+      "ne_2": "sc1.thlon",
+      "interface_2": 501813,
+      "rate": "400G",
+      "member_count": 8,
+      "capacity": 3200000,
+      "is_active": true,
+      "atg": 2,
+      "dtg": null,
+      "domains": [
+        "supercore"
+      ]
+    },
+    {
+      "id": 300218,
+      "name": "LAG~sc0.bllon:Bundle-Ether98~sc0.tcbir:Bundle-Ether152",
+      "link_type": "LAG",
+      "link_class": "sc.sc-sc",
+      "ne_1": "sc0.bllon",
+      "interface_1": 501830,
+      "ne_2": "sc0.tcbir",
+      "interface_2": 501831,
+      "rate": "400G",
+      "member_count": 8,
+      "capacity": 3200000,
+      "is_active": true,
+      "atg": 2,
+      "dtg": null,
+      "domains": [
+        "supercore"
+      ]
+    },
+    {
+      "id": 300219,
+      "name": "LAG~sc1.bllon:Bundle-Ether50~sc1.tcbir:Bundle-Ether182",
+      "link_type": "LAG",
+      "link_class": "sc.sc-sc",
+      "ne_1": "sc1.bllon",
+      "interface_1": 501848,
+      "ne_2": "sc1.tcbir",
+      "interface_2": 501849,
+      "rate": "400G",
+      "member_count": 12,
+      "capacity": 4800000,
+      "is_active": true,
+      "atg": 2,
+      "dtg": null,
+      "domains": [
+        "supercore"
+      ]
+    },
+    {
+      "id": 300220,
+      "name": "LAG~sc0.eqmnc:Bundle-Ether70~sc0.tcbir:Bundle-Ether156",
+      "link_type": "LAG",
+      "link_class": "sc.sc-sc",
+      "ne_1": "sc0.eqmnc",
+      "interface_1": 501874,
+      "ne_2": "sc0.tcbir",
+      "interface_2": 501875,
+      "rate": "400G",
+      "member_count": 10,
+      "capacity": 4000000,
+      "is_active": true,
+      "atg": 2,
+      "dtg": null,
+      "domains": [
+        "supercore"
+      ]
+    },
+    {
+      "id": 300221,
+      "name": "LAG~sc1.eqmnc:Bundle-Ether32~sc1.tcbir:Bundle-Ether184",
+      "link_type": "LAG",
+      "link_class": "sc.sc-sc",
+      "ne_1": "sc1.eqmnc",
+      "interface_1": 501896,
+      "ne_2": "sc1.tcbir",
+      "interface_2": 501897,
+      "rate": "400G",
+      "member_count": 10,
+      "capacity": 4000000,
+      "is_active": true,
+      "atg": 2,
+      "dtg": null,
+      "domains": [
+        "supercore"
+      ]
+    },
+    {
+      "id": 300222,
+      "name": "LAG~sc0.tcbir:Bundle-Ether16~sc0.thlon:Bundle-Ether129",
+      "link_type": "LAG",
+      "link_class": "sc.sc-sc",
+      "ne_1": "sc0.tcbir",
+      "interface_1": 501918,
+      "ne_2": "sc0.thlon",
+      "interface_2": 501919,
+      "rate": "400G",
+      "member_count": 10,
+      "capacity": 4000000,
+      "is_active": true,
+      "atg": 2,
+      "dtg": null,
+      "domains": [
+        "supercore"
+      ]
+    },
+    {
+      "id": 300223,
+      "name": "LAG~sc1.tcbir:Bundle-Ether80~sc1.thlon:Bundle-Ether143",
+      "link_type": "LAG",
+      "link_class": "sc.sc-sc",
+      "ne_1": "sc1.tcbir",
+      "interface_1": 501940,
+      "ne_2": "sc1.thlon",
+      "interface_2": 501941,
+      "rate": "400G",
+      "member_count": 8,
+      "capacity": 3200000,
+      "is_active": true,
+      "atg": 2,
+      "dtg": null,
+      "domains": [
+        "supercore"
+      ]
+    },
+    {
+      "id": 300224,
+      "name": "LAG~sc0.bllon:Bundle-Ether28~sc0.eqmnc:Bundle-Ether141",
+      "link_type": "LAG",
+      "link_class": "sc.sc-sc",
+      "ne_1": "sc0.bllon",
+      "interface_1": 501958,
+      "ne_2": "sc0.eqmnc",
+      "interface_2": 501959,
+      "rate": "400G",
+      "member_count": 8,
+      "capacity": 3200000,
+      "is_active": true,
+      "atg": 2,
+      "dtg": null,
+      "domains": [
+        "supercore"
+      ]
+    },
+    {
+      "id": 300225,
+      "name": "LAG~sc1.bllon:Bundle-Ether40~sc1.eqmnc:Bundle-Ether187",
+      "link_type": "LAG",
+      "link_class": "sc.sc-sc",
+      "ne_1": "sc1.bllon",
+      "interface_1": 501976,
+      "ne_2": "sc1.eqmnc",
+      "interface_2": 501977,
+      "rate": "400G",
+      "member_count": 12,
+      "capacity": 4800000,
+      "is_active": true,
+      "atg": 2,
+      "dtg": null,
+      "domains": [
+        "supercore"
+      ]
+    },
+    {
+      "id": 300226,
+      "name": "LAG~sc0.thlon:Bundle-Ether58~sc1.thlon:Bundle-Ether190",
+      "link_type": "LAG",
+      "link_class": "sc.sc-sc",
+      "ne_1": "sc0.thlon",
+      "interface_1": 502002,
+      "ne_2": "sc1.thlon",
+      "interface_2": 502003,
+      "rate": "400G",
+      "member_count": 8,
+      "capacity": 3200000,
+      "is_active": true,
+      "atg": 2,
+      "dtg": null,
+      "domains": [
+        "supercore"
+      ]
+    },
+    {
+      "id": 300227,
+      "name": "LAG~sc0.bllon:Bundle-Ether35~sc1.bllon:Bundle-Ether165",
+      "link_type": "LAG",
+      "link_class": "sc.sc-sc",
+      "ne_1": "sc0.bllon",
+      "interface_1": 502020,
+      "ne_2": "sc1.bllon",
+      "interface_2": 502021,
+      "rate": "400G",
+      "member_count": 8,
+      "capacity": 3200000,
+      "is_active": true,
+      "atg": 2,
+      "dtg": null,
+      "domains": [
+        "supercore"
+      ]
+    },
+    {
+      "id": 300228,
+      "name": "LAG~sc0.eqmnc:Bundle-Ether25~sc1.eqmnc:Bundle-Ether109",
+      "link_type": "LAG",
+      "link_class": "sc.sc-sc",
+      "ne_1": "sc0.eqmnc",
+      "interface_1": 502038,
+      "ne_2": "sc1.eqmnc",
+      "interface_2": 502039,
+      "rate": "400G",
+      "member_count": 8,
+      "capacity": 3200000,
+      "is_active": true,
+      "atg": 2,
+      "dtg": null,
+      "domains": [
+        "supercore"
+      ]
+    },
+    {
+      "id": 300229,
+      "name": "LAG~sc0.tcbir:Bundle-Ether69~sc1.tcbir:Bundle-Ether190",
+      "link_type": "LAG",
+      "link_class": "sc.sc-sc",
+      "ne_1": "sc0.tcbir",
+      "interface_1": 502056,
+      "ne_2": "sc1.tcbir",
+      "interface_2": 502057,
+      "rate": "400G",
+      "member_count": 8,
+      "capacity": 3200000,
+      "is_active": true,
+      "atg": 2,
+      "dtg": null,
+      "domains": [
+        "supercore"
+      ]
+    },
+    {
+      "id": 300230,
+      "name": "LAG~cda0.thlon:Bundle-Ether51~sc0.thlon:Bundle-Ether105",
+      "link_type": "LAG",
+      "link_class": "cdn.agg-sc",
+      "ne_1": "cda0.thlon",
+      "interface_1": 502074,
+      "ne_2": "sc0.thlon",
+      "interface_2": 502075,
+      "rate": "400G",
+      "member_count": 6,
+      "capacity": 2400000,
+      "is_active": true,
+      "atg": 2,
+      "dtg": null,
+      "domains": [
+        "cdn"
+      ]
+    },
+    {
+      "id": 300231,
+      "name": "LAG~cda0.thlon:Bundle-Ether45~sc1.thlon:Bundle-Ether173",
+      "link_type": "LAG",
+      "link_class": "cdn.agg-sc",
+      "ne_1": "cda0.thlon",
+      "interface_1": 502088,
+      "ne_2": "sc1.thlon",
+      "interface_2": 502089,
+      "rate": "400G",
+      "member_count": 6,
+      "capacity": 2400000,
+      "is_active": true,
+      "atg": 2,
+      "dtg": null,
+      "domains": [
+        "cdn"
+      ]
+    },
+    {
+      "id": 300232,
+      "name": "LAG~cda0.thlon:Bundle-Ether87~cdn-cache-01.thlon:Bundle-Ether192",
+      "link_type": "LAG",
+      "link_class": "cdn.cache-agg",
+      "ne_1": "cda0.thlon",
+      "interface_1": 502102,
+      "ne_2": "cdn-cache-01.thlon",
+      "interface_2": 502103,
+      "rate": "100G",
+      "member_count": 4,
+      "capacity": 400000,
+      "is_active": true,
+      "atg": 2,
+      "dtg": null,
+      "domains": [
+        "cdn"
+      ]
+    },
+    {
+      "id": 300233,
+      "name": "LAG~cda0.thlon:Bundle-Ether60~cdn-cache-02.thlon:Bundle-Ether157",
+      "link_type": "LAG",
+      "link_class": "cdn.cache-agg",
+      "ne_1": "cda0.thlon",
+      "interface_1": 502112,
+      "ne_2": "cdn-cache-02.thlon",
+      "interface_2": 502113,
+      "rate": "100G",
+      "member_count": 4,
+      "capacity": 400000,
+      "is_active": true,
+      "atg": 2,
+      "dtg": null,
+      "domains": [
+        "cdn"
+      ]
+    },
+    {
+      "id": 300234,
+      "name": "LAG~cda0.thlon:Bundle-Ether21~cdn-cache-03.thlon:Bundle-Ether146",
+      "link_type": "LAG",
+      "link_class": "cdn.cache-agg",
+      "ne_1": "cda0.thlon",
+      "interface_1": 502122,
+      "ne_2": "cdn-cache-03.thlon",
+      "interface_2": 502123,
+      "rate": "100G",
+      "member_count": 4,
+      "capacity": 400000,
+      "is_active": true,
+      "atg": 2,
+      "dtg": null,
+      "domains": [
+        "cdn"
+      ]
+    },
+    {
+      "id": 300235,
+      "name": "LAG~cda0.thlon:Bundle-Ether27~cdn-cache-04.thlon:Bundle-Ether124",
+      "link_type": "LAG",
+      "link_class": "cdn.cache-agg",
+      "ne_1": "cda0.thlon",
+      "interface_1": 502132,
+      "ne_2": "cdn-cache-04.thlon",
+      "interface_2": 502133,
+      "rate": "100G",
+      "member_count": 4,
+      "capacity": 400000,
+      "is_active": true,
+      "atg": 2,
+      "dtg": null,
+      "domains": [
+        "cdn"
+      ]
+    },
+    {
+      "id": 300236,
+      "name": "LAG~cda0.bllon:Bundle-Ether25~sc0.bllon:Bundle-Ether116",
+      "link_type": "LAG",
+      "link_class": "cdn.agg-sc",
+      "ne_1": "cda0.bllon",
+      "interface_1": 502142,
+      "ne_2": "sc0.bllon",
+      "interface_2": 502143,
+      "rate": "400G",
+      "member_count": 4,
+      "capacity": 1600000,
+      "is_active": true,
+      "atg": 2,
+      "dtg": null,
+      "domains": [
+        "cdn"
+      ]
+    },
+    {
+      "id": 300237,
+      "name": "LAG~cda0.bllon:Bundle-Ether57~sc1.bllon:Bundle-Ether168",
+      "link_type": "LAG",
+      "link_class": "cdn.agg-sc",
+      "ne_1": "cda0.bllon",
+      "interface_1": 502152,
+      "ne_2": "sc1.bllon",
+      "interface_2": 502153,
+      "rate": "400G",
+      "member_count": 6,
+      "capacity": 2400000,
+      "is_active": true,
+      "atg": 2,
+      "dtg": null,
+      "domains": [
+        "cdn"
+      ]
+    },
+    {
+      "id": 300238,
+      "name": "LAG~cda0.bllon:Bundle-Ether80~cdn-cache-01.bllon:Bundle-Ether160",
+      "link_type": "LAG",
+      "link_class": "cdn.cache-agg",
+      "ne_1": "cda0.bllon",
+      "interface_1": 502166,
+      "ne_2": "cdn-cache-01.bllon",
+      "interface_2": 502167,
+      "rate": "100G",
+      "member_count": 4,
+      "capacity": 400000,
+      "is_active": true,
+      "atg": 2,
+      "dtg": null,
+      "domains": [
+        "cdn"
+      ]
+    },
+    {
+      "id": 300239,
+      "name": "LAG~cda0.bllon:Bundle-Ether53~cdn-cache-02.bllon:Bundle-Ether107",
+      "link_type": "LAG",
+      "link_class": "cdn.cache-agg",
+      "ne_1": "cda0.bllon",
+      "interface_1": 502176,
+      "ne_2": "cdn-cache-02.bllon",
+      "interface_2": 502177,
+      "rate": "100G",
+      "member_count": 4,
+      "capacity": 400000,
+      "is_active": true,
+      "atg": 2,
+      "dtg": null,
+      "domains": [
+        "cdn"
+      ]
+    },
+    {
+      "id": 300240,
+      "name": "LAG~cda0.bllon:Bundle-Ether32~cdn-cache-03.bllon:Bundle-Ether104",
+      "link_type": "LAG",
+      "link_class": "cdn.cache-agg",
+      "ne_1": "cda0.bllon",
+      "interface_1": 502186,
+      "ne_2": "cdn-cache-03.bllon",
+      "interface_2": 502187,
+      "rate": "100G",
+      "member_count": 4,
+      "capacity": 400000,
+      "is_active": true,
+      "atg": 2,
+      "dtg": null,
+      "domains": [
+        "cdn"
+      ]
+    },
+    {
+      "id": 300241,
+      "name": "LAG~cda0.bllon:Bundle-Ether10~cdn-cache-04.bllon:Bundle-Ether135",
+      "link_type": "LAG",
+      "link_class": "cdn.cache-agg",
+      "ne_1": "cda0.bllon",
+      "interface_1": 502196,
+      "ne_2": "cdn-cache-04.bllon",
+      "interface_2": 502197,
+      "rate": "100G",
+      "member_count": 4,
+      "capacity": 400000,
+      "is_active": true,
+      "atg": 2,
+      "dtg": null,
+      "domains": [
+        "cdn"
+      ]
+    },
+    {
+      "id": 300242,
+      "name": "LAG~cda0.eqmnc:Bundle-Ether93~sc0.eqmnc:Bundle-Ether127",
+      "link_type": "LAG",
+      "link_class": "cdn.agg-sc",
+      "ne_1": "cda0.eqmnc",
+      "interface_1": 502206,
+      "ne_2": "sc0.eqmnc",
+      "interface_2": 502207,
+      "rate": "400G",
+      "member_count": 6,
+      "capacity": 2400000,
+      "is_active": true,
+      "atg": 2,
+      "dtg": null,
+      "domains": [
+        "cdn"
+      ]
+    },
+    {
+      "id": 300243,
+      "name": "LAG~cda0.eqmnc:Bundle-Ether34~sc1.eqmnc:Bundle-Ether102",
+      "link_type": "LAG",
+      "link_class": "cdn.agg-sc",
+      "ne_1": "cda0.eqmnc",
+      "interface_1": 502220,
+      "ne_2": "sc1.eqmnc",
+      "interface_2": 502221,
+      "rate": "400G",
+      "member_count": 6,
+      "capacity": 2400000,
+      "is_active": true,
+      "atg": 2,
+      "dtg": null,
+      "domains": [
+        "cdn"
+      ]
+    },
+    {
+      "id": 300244,
+      "name": "LAG~cda0.eqmnc:Bundle-Ether52~cdn-cache-01.eqmnc:Bundle-Ether124",
+      "link_type": "LAG",
+      "link_class": "cdn.cache-agg",
+      "ne_1": "cda0.eqmnc",
+      "interface_1": 502234,
+      "ne_2": "cdn-cache-01.eqmnc",
+      "interface_2": 502235,
+      "rate": "100G",
+      "member_count": 4,
+      "capacity": 400000,
+      "is_active": true,
+      "atg": 2,
+      "dtg": null,
+      "domains": [
+        "cdn"
+      ]
+    },
+    {
+      "id": 300245,
+      "name": "LAG~cda0.eqmnc:Bundle-Ether23~cdn-cache-02.eqmnc:Bundle-Ether197",
+      "link_type": "LAG",
+      "link_class": "cdn.cache-agg",
+      "ne_1": "cda0.eqmnc",
+      "interface_1": 502244,
+      "ne_2": "cdn-cache-02.eqmnc",
+      "interface_2": 502245,
+      "rate": "100G",
+      "member_count": 4,
+      "capacity": 400000,
+      "is_active": true,
+      "atg": 2,
+      "dtg": null,
+      "domains": [
+        "cdn"
+      ]
+    },
+    {
+      "id": 300246,
+      "name": "LAG~cda0.tcbir:Bundle-Ether78~sc0.tcbir:Bundle-Ether146",
+      "link_type": "LAG",
+      "link_class": "cdn.agg-sc",
+      "ne_1": "cda0.tcbir",
+      "interface_1": 502254,
+      "ne_2": "sc0.tcbir",
+      "interface_2": 502255,
+      "rate": "400G",
+      "member_count": 6,
+      "capacity": 2400000,
+      "is_active": true,
+      "atg": 2,
+      "dtg": null,
+      "domains": [
+        "cdn"
+      ]
+    },
+    {
+      "id": 300247,
+      "name": "LAG~cda0.tcbir:Bundle-Ether32~sc1.tcbir:Bundle-Ether142",
+      "link_type": "LAG",
+      "link_class": "cdn.agg-sc",
+      "ne_1": "cda0.tcbir",
+      "interface_1": 502268,
+      "ne_2": "sc1.tcbir",
+      "interface_2": 502269,
+      "rate": "400G",
+      "member_count": 4,
+      "capacity": 1600000,
+      "is_active": true,
+      "atg": 2,
+      "dtg": null,
+      "domains": [
+        "cdn"
+      ]
+    },
+    {
+      "id": 300248,
+      "name": "LAG~cda0.tcbir:Bundle-Ether35~cdn-cache-01.tcbir:Bundle-Ether175",
+      "link_type": "LAG",
+      "link_class": "cdn.cache-agg",
+      "ne_1": "cda0.tcbir",
+      "interface_1": 502278,
+      "ne_2": "cdn-cache-01.tcbir",
+      "interface_2": 502279,
+      "rate": "100G",
+      "member_count": 4,
+      "capacity": 400000,
+      "is_active": true,
+      "atg": 2,
+      "dtg": null,
+      "domains": [
+        "cdn"
+      ]
+    },
+    {
+      "id": 300249,
+      "name": "LAG~cda0.tcbir:Bundle-Ether64~cdn-cache-02.tcbir:Bundle-Ether186",
+      "link_type": "LAG",
+      "link_class": "cdn.cache-agg",
+      "ne_1": "cda0.tcbir",
+      "interface_1": 502288,
+      "ne_2": "cdn-cache-02.tcbir",
+      "interface_2": 502289,
+      "rate": "100G",
+      "member_count": 4,
+      "capacity": 400000,
+      "is_active": true,
+      "atg": 2,
+      "dtg": null,
+      "domains": [
+        "cdn"
+      ]
+    },
+    {
+      "id": 300250,
+      "name": "LAG~cda0.pledi:Bundle-Ether73~sc0.eqmnc:Bundle-Ether199",
+      "link_type": "LAG",
+      "link_class": "cdn.agg-sc",
+      "ne_1": "cda0.pledi",
+      "interface_1": 502298,
+      "ne_2": "sc0.eqmnc",
+      "interface_2": 502299,
+      "rate": "400G",
+      "member_count": 4,
+      "capacity": 1600000,
+      "is_active": true,
+      "atg": 2,
+      "dtg": null,
+      "domains": [
+        "cdn"
+      ]
+    },
+    {
+      "id": 300251,
+      "name": "LAG~cda0.pledi:Bundle-Ether96~sc1.eqmnc:Bundle-Ether149",
+      "link_type": "LAG",
+      "link_class": "cdn.agg-sc",
+      "ne_1": "cda0.pledi",
+      "interface_1": 502308,
+      "ne_2": "sc1.eqmnc",
+      "interface_2": 502309,
+      "rate": "400G",
+      "member_count": 4,
+      "capacity": 1600000,
+      "is_active": true,
+      "atg": 2,
+      "dtg": null,
+      "domains": [
+        "cdn"
+      ]
+    },
+    {
+      "id": 300252,
+      "name": "LAG~cda0.pledi:Bundle-Ether75~cdn-cache-01.pledi:Bundle-Ether183",
+      "link_type": "LAG",
+      "link_class": "cdn.cache-agg",
+      "ne_1": "cda0.pledi",
+      "interface_1": 502318,
+      "ne_2": "cdn-cache-01.pledi",
+      "interface_2": 502319,
+      "rate": "100G",
+      "member_count": 4,
+      "capacity": 400000,
+      "is_active": true,
+      "atg": 2,
+      "dtg": null,
+      "domains": [
+        "cdn"
+      ]
+    },
+    {
+      "id": 300253,
+      "name": "LAG~cda0.pledi:Bundle-Ether77~cdn-cache-02.pledi:Bundle-Ether147",
+      "link_type": "LAG",
+      "link_class": "cdn.cache-agg",
+      "ne_1": "cda0.pledi",
+      "interface_1": 502328,
+      "ne_2": "cdn-cache-02.pledi",
+      "interface_2": 502329,
+      "rate": "100G",
+      "member_count": 4,
+      "capacity": 400000,
+      "is_active": true,
+      "atg": 2,
+      "dtg": null,
+      "domains": [
+        "cdn"
+      ]
+    },
+    {
+      "id": 300254,
+      "name": "LAG~cda0.brbri:Bundle-Ether76~sc0.tcbir:Bundle-Ether173",
+      "link_type": "LAG",
+      "link_class": "cdn.agg-sc",
+      "ne_1": "cda0.brbri",
+      "interface_1": 502338,
+      "ne_2": "sc0.tcbir",
+      "interface_2": 502339,
+      "rate": "400G",
+      "member_count": 4,
+      "capacity": 1600000,
+      "is_active": true,
+      "atg": 2,
+      "dtg": null,
+      "domains": [
+        "cdn"
+      ]
+    },
+    {
+      "id": 300255,
+      "name": "LAG~cda0.brbri:Bundle-Ether59~sc1.tcbir:Bundle-Ether197",
+      "link_type": "LAG",
+      "link_class": "cdn.agg-sc",
+      "ne_1": "cda0.brbri",
+      "interface_1": 502348,
+      "ne_2": "sc1.tcbir",
+      "interface_2": 502349,
+      "rate": "400G",
+      "member_count": 4,
+      "capacity": 1600000,
+      "is_active": true,
+      "atg": 2,
+      "dtg": null,
+      "domains": [
+        "cdn"
+      ]
+    },
+    {
+      "id": 300256,
+      "name": "LAG~cda0.brbri:Bundle-Ether69~cdn-cache-01.brbri:Bundle-Ether197",
+      "link_type": "LAG",
+      "link_class": "cdn.cache-agg",
+      "ne_1": "cda0.brbri",
+      "interface_1": 502358,
+      "ne_2": "cdn-cache-01.brbri",
+      "interface_2": 502359,
+      "rate": "100G",
+      "member_count": 4,
+      "capacity": 400000,
+      "is_active": true,
+      "atg": 2,
+      "dtg": null,
+      "domains": [
+        "cdn"
+      ]
+    },
+    {
+      "id": 300257,
+      "name": "LAG~cda0.brbri:Bundle-Ether62~cdn-cache-02.brbri:Bundle-Ether137",
+      "link_type": "LAG",
+      "link_class": "cdn.cache-agg",
+      "ne_1": "cda0.brbri",
+      "interface_1": 502368,
+      "ne_2": "cdn-cache-02.brbri",
+      "interface_2": 502369,
+      "rate": "100G",
+      "member_count": 4,
+      "capacity": 400000,
+      "is_active": true,
+      "atg": 2,
+      "dtg": null,
+      "domains": [
+        "cdn"
+      ]
+    },
+    {
+      "id": 300258,
+      "name": "LAG~pt0.thlon:Bundle-Ether58~sc0.thlon:Bundle-Ether157",
+      "link_type": "LAG",
+      "link_class": "pnt.pt-sc",
+      "ne_1": "pt0.thlon",
+      "interface_1": 502378,
+      "ne_2": "sc0.thlon",
+      "interface_2": 502379,
+      "rate": "400G",
+      "member_count": 4,
+      "capacity": 1600000,
+      "is_active": true,
+      "atg": 2,
+      "dtg": null,
+      "domains": [
+        "pnt"
+      ]
+    },
+    {
+      "id": 300259,
+      "name": "LAG~pt1.thlon:Bundle-Ether27~sc1.thlon:Bundle-Ether196",
+      "link_type": "LAG",
+      "link_class": "pnt.pt-sc",
+      "ne_1": "pt1.thlon",
+      "interface_1": 502388,
+      "ne_2": "sc1.thlon",
+      "interface_2": 502389,
+      "rate": "400G",
+      "member_count": 6,
+      "capacity": 2400000,
+      "is_active": true,
+      "atg": 2,
+      "dtg": null,
+      "domains": [
+        "pnt"
+      ]
+    },
+    {
+      "id": 300260,
+      "name": "LAG~pt0.bllon:Bundle-Ether83~sc0.bllon:Bundle-Ether117",
+      "link_type": "LAG",
+      "link_class": "pnt.pt-sc",
+      "ne_1": "pt0.bllon",
+      "interface_1": 502402,
+      "ne_2": "sc0.bllon",
+      "interface_2": 502403,
+      "rate": "400G",
+      "member_count": 6,
+      "capacity": 2400000,
+      "is_active": true,
+      "atg": 2,
+      "dtg": null,
+      "domains": [
+        "pnt"
+      ]
+    },
+    {
+      "id": 300261,
+      "name": "LAG~pt1.bllon:Bundle-Ether77~sc1.bllon:Bundle-Ether172",
+      "link_type": "LAG",
+      "link_class": "pnt.pt-sc",
+      "ne_1": "pt1.bllon",
+      "interface_1": 502416,
+      "ne_2": "sc1.bllon",
+      "interface_2": 502417,
+      "rate": "400G",
+      "member_count": 4,
+      "capacity": 1600000,
+      "is_active": true,
+      "atg": 2,
+      "dtg": null,
+      "domains": [
+        "pnt"
+      ]
+    },
+    {
+      "id": 300262,
+      "name": "LAG~pt0.eqmnc:Bundle-Ether77~sc0.eqmnc:Bundle-Ether167",
+      "link_type": "LAG",
+      "link_class": "pnt.pt-sc",
+      "ne_1": "pt0.eqmnc",
+      "interface_1": 502426,
+      "ne_2": "sc0.eqmnc",
+      "interface_2": 502427,
+      "rate": "400G",
+      "member_count": 4,
+      "capacity": 1600000,
+      "is_active": true,
+      "atg": 2,
+      "dtg": null,
+      "domains": [
+        "pnt"
+      ]
+    },
+    {
+      "id": 300263,
+      "name": "LAG~pt1.eqmnc:Bundle-Ether69~sc1.eqmnc:Bundle-Ether118",
+      "link_type": "LAG",
+      "link_class": "pnt.pt-sc",
+      "ne_1": "pt1.eqmnc",
+      "interface_1": 502436,
+      "ne_2": "sc1.eqmnc",
+      "interface_2": 502437,
+      "rate": "400G",
+      "member_count": 4,
+      "capacity": 1600000,
+      "is_active": true,
+      "atg": 2,
+      "dtg": null,
+      "domains": [
+        "pnt"
+      ]
+    },
+    {
+      "id": 300264,
+      "name": "LAG~ma3.mrmer:Bundle-Ether12~ta1.bllon:Bundle-Ether127",
+      "link_type": "LAG",
+      "link_class": "metro.ma-ta",
+      "ne_1": "ta1.bllon",
+      "interface_1": 500049,
+      "ne_2": "ma3.mrmer",
+      "interface_2": 500048,
+      "rate": "100G",
+      "member_count": 4,
+      "capacity": 400000,
+      "is_active": true,
+      "atg": 2,
+      "dtg": null,
+      "domains": [
+        "metro"
+      ]
+    }
+  ]
+}

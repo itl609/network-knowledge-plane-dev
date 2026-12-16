@@ -1,0 +1,46 @@
+{
+  "count": 3,
+  "next": null,
+  "previous": null,
+  "_synthetic_export": {
+    "endpoint": "https://plannet.example-test.local/api/dcim/tgs/",
+    "exported_at": "2026-12-14T06:00:12Z"
+  },
+  "results": [
+    {
+      "id": 2,
+      "name": "Default Start Transition",
+      "date": "2000-01-02",
+      "description": "Default Start Transition",
+      "nis_ref": "TG0001",
+      "domains": [],
+      "dependencies": []
+    },
+    {
+      "id": 57,
+      "name": "SC Refresh THLON Wave 1",
+      "date": "2027-12-06",
+      "description": "SuperCore refresh: sc2.thlon in, sc0.thlon migration",
+      "nis_ref": "TG0457",
+      "domains": [
+        "supercore"
+      ],
+      "dependencies": [
+        2
+      ]
+    },
+    {
+      "id": 61,
+      "name": "TA Uplift THLON",
+      "date": "2027-04-12",
+      "description": "ta0/ta1.thlon uplink augment to pr0/pr1",
+      "nis_ref": "TG0461",
+      "domains": [
+        "pop"
+      ],
+      "dependencies": [
+        2
+      ]
+    }
+  ]
+}

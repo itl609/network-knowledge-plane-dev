@@ -1,0 +1,5 @@
+number,type,state,planned_start,planned_end,cmdb_ci,short_description,risk,tg_ref
+CHG0331190,Emergency,Closed,2026-11-23 10:30,2026-11-23 11:30,cdn-cache-03.bllon,Rollback SkyCDN edge to 4.17.3,Moderate,
+CHG0331455,Normal,Scheduled,2027-04-12 00:00,2027-04-12 05:00,ta0.thlon,Augment ta0.thlon-pr0.thlon Bundle-Ether114 +1x400G (UPG-POP-0039),Low,TG0461
+CHG0331602,Normal,Draft,2027-12-06 00:00,2027-12-07 05:00,sc2.thlon,"SuperCore refresh wave 1 - commission sc2.thlon, migrate sc0.thlon links",High,TG0457
+CHG0330987,Standard,Closed,2026-10-14 00:00,2026-10-14 03:00,ma2.clber,GEA migration batch MIG-B14 cutover,Low,

@@ -1,0 +1,82 @@
+# Scheduled agentic loop: read sources, extract and reconcile knowledge,
+# open or update ONE pull request on the wiki repo for human review.
+name: knowledge-run
+
+on:
+  schedule:
+    - cron: "0 6 * * 1"   # weekly, Mondays 06:00 UTC. Use "0 6 * * *" for daily.
+  workflow_dispatch:
+    inputs:
+      exclude:
+        description: "Comma-separated globs of source items to hold back (demo: simulate data arriving later)"
+        required: false
+        default: ""
+      max_items:
+        description: "Max changed items to process in this run (blank = config default)"
+        required: false
+        default: ""
+      publish:
+        description: "Push and open/update the PR (false = dry run, artifacts only)"
+        type: boolean
+        default: true
+
+concurrency:
+  group: knowledge-run
+  cancel-in-progress: false
+
+permissions:
+  contents: read
+  copilot-requests: write   # lets the built-in token call Copilot where the account allows it
+
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    steps:
+      - name: Check out the agents (this repo)
+        uses: actions/checkout@v4
+
+      - name: Check out the wiki repo
+        uses: actions/checkout@v4
+        with:
+          repository: ismailtacine11/network-knowledge-plane
+          path: wiki
+          token: ${{ secrets.NKP_WIKI_TOKEN }}
+          fetch-depth: 0
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: pip
+
+      - name: Install
+        run: pip install -e .
+
+      - name: Run the knowledge loop
+        env:
+          # Prefer a dedicated token from the Copilot-licensed account; fall back to the built-in token.
+          COPILOT_GITHUB_TOKEN: ${{ secrets.COPILOT_GITHUB_TOKEN || github.token }}
+          NKP_GITHUB_TOKEN: ${{ secrets.NKP_WIKI_TOKEN }}
+          NKP_EXCLUDE: ${{ github.event.inputs.exclude }}
+          NKP_MODEL_HEAVY: ${{ vars.NKP_MODEL_HEAVY }}
+          NKP_MODEL_LIGHT: ${{ vars.NKP_MODEL_LIGHT }}
+        run: |
+          args="--wiki wiki"
+          if [ -n "${{ github.event.inputs.max_items }}" ]; then args="$args --max-items ${{ github.event.inputs.max_items }}"; fi
+          if [ "${{ github.event.inputs.publish }}" = "false" ]; then args="$args --no-publish"; fi
+          nkp run $args
+
+      - name: Evaluate against the sample pack ground truth (fact coverage, no LLM)
+        if: always()
+        run: nkp eval --wiki wiki --no-llm || true
+
+      - name: Keep logs and reports
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: nkp-run-${{ github.run_id }}
+          path: |
+            .nkp_work/logs/
+            .nkp_work/reports/
+            .nkp_work/eval/
+          if-no-files-found: ignore

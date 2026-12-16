@@ -1,0 +1,29 @@
+{
+  "policy_id": "NDSS-PLAN-POLICY-2026",
+  "_synthetic": true,
+  "planning_horizon_months": 36,
+  "thresholds": {
+    "METRO_GEA_cablelink_util": 0.8,
+    "POP_link_util": 0.75,
+    "POP_bng_session_util": 0.85,
+    "SUPERCORE_link_util": 0.7,
+    "CDN_agg_util": 0.75,
+    "PNT_peer_port_util": 0.7
+  },
+  "resilience": {
+    "POP": "N-1 at TA and PR",
+    "SUPERCORE": "N-1 per SRLG",
+    "PNT": "PNI loss must spill to transit without exceeding 90%"
+  },
+  "lead_times_weeks": {
+    "METRO": 12,
+    "POP": 16,
+    "SUPERCORE": 26,
+    "CDN": 14,
+    "PNT": 8
+  },
+  "approval": {
+    "capex_over_gbp": 250000,
+    "approver": "Head of NDSS (fictional)"
+  }
+}

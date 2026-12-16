@@ -1,0 +1,7 @@
+name: scout
+role: Find new or changed source items
+llm: none
+memory_bank: null
+notes: >
+  Runs every connector in sources.yaml, hashes each item and keeps only items
+  whose hash differs from the last published run (.nkp/state/sources.json).

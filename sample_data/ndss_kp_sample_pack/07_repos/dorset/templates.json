@@ -1,0 +1,207 @@
+{
+  "_synthetic": true,
+  "version": 5,
+  "devices": {
+    "8201-32FH": {
+      "slots": {
+        "0/0/0": {
+          "ports": 32,
+          "port_type": "QDD-400G",
+          "breakout": [
+            "4x100G"
+          ]
+        }
+      },
+      "default_optic": "QDD-400G-ZR-S"
+    },
+    "NCS-5508": {
+      "slots": {
+        "0/0": {
+          "ports": 36,
+          "port_type": "QSFP28-100G"
+        },
+        "0/1": {
+          "ports": 36,
+          "port_type": "QSFP28-100G"
+        },
+        "0/2": {
+          "ports": 36,
+          "port_type": "QSFP28-100G"
+        },
+        "0/3": {
+          "ports": 36,
+          "port_type": "QSFP28-100G"
+        },
+        "0/4": {
+          "ports": 36,
+          "port_type": "QSFP28-100G"
+        },
+        "0/5": {
+          "ports": 36,
+          "port_type": "QSFP28-100G"
+        },
+        "0/6": {
+          "ports": 36,
+          "port_type": "QSFP28-100G"
+        },
+        "0/7": {
+          "ports": 36,
+          "port_type": "QSFP28-100G"
+        }
+      },
+      "line_card": "NC55-36X100G",
+      "default_optic": "QSFP28-100G-LR4"
+    },
+    "8812": {
+      "slots": {
+        "0/0": {
+          "ports": 36,
+          "port_type": "QDD-400G"
+        },
+        "0/1": {
+          "ports": 36,
+          "port_type": "QDD-400G"
+        },
+        "0/2": {
+          "ports": 36,
+          "port_type": "QDD-400G"
+        },
+        "0/3": {
+          "ports": 36,
+          "port_type": "QDD-400G"
+        },
+        "0/4": {
+          "ports": 36,
+          "port_type": "QDD-400G"
+        },
+        "0/5": {
+          "ports": 36,
+          "port_type": "QDD-400G"
+        },
+        "0/6": {
+          "ports": 36,
+          "port_type": "QDD-400G"
+        },
+        "0/7": {
+          "ports": 36,
+          "port_type": "QDD-400G"
+        },
+        "0/8": {
+          "ports": 36,
+          "port_type": "QDD-400G"
+        },
+        "0/9": {
+          "ports": 36,
+          "port_type": "QDD-400G"
+        },
+        "0/10": {
+          "ports": 36,
+          "port_type": "QDD-400G"
+        },
+        "0/11": {
+          "ports": 36,
+          "port_type": "QDD-400G"
+        }
+      },
+      "line_card": "88-LC1-36EH",
+      "default_optic": "QDD-400G-ZR-S"
+    },
+    "8818": {
+      "slots": {
+        "0/0": {
+          "ports": 36,
+          "port_type": "QDD-400G"
+        },
+        "0/1": {
+          "ports": 36,
+          "port_type": "QDD-400G"
+        },
+        "0/2": {
+          "ports": 36,
+          "port_type": "QDD-400G"
+        },
+        "0/3": {
+          "ports": 36,
+          "port_type": "QDD-400G"
+        },
+        "0/4": {
+          "ports": 36,
+          "port_type": "QDD-400G"
+        },
+        "0/5": {
+          "ports": 36,
+          "port_type": "QDD-400G"
+        },
+        "0/6": {
+          "ports": 36,
+          "port_type": "QDD-400G"
+        },
+        "0/7": {
+          "ports": 36,
+          "port_type": "QDD-400G"
+        },
+        "0/8": {
+          "ports": 36,
+          "port_type": "QDD-400G"
+        },
+        "0/9": {
+          "ports": 36,
+          "port_type": "QDD-400G"
+        },
+        "0/10": {
+          "ports": 36,
+          "port_type": "QDD-400G"
+        },
+        "0/11": {
+          "ports": 36,
+          "port_type": "QDD-400G"
+        },
+        "0/12": {
+          "ports": 36,
+          "port_type": "QDD-400G"
+        },
+        "0/13": {
+          "ports": 36,
+          "port_type": "QDD-400G"
+        },
+        "0/14": {
+          "ports": 36,
+          "port_type": "QDD-400G"
+        },
+        "0/15": {
+          "ports": 36,
+          "port_type": "QDD-400G"
+        },
+        "0/16": {
+          "ports": 36,
+          "port_type": "QDD-400G"
+        },
+        "0/17": {
+          "ports": 36,
+          "port_type": "QDD-400G"
+        }
+      },
+      "line_card": "88-LC1-36EH",
+      "default_optic": "QDD-400G-ZR-S",
+      "_note": "new device for SC refresh"
+    }
+  },
+  "planning_rules": {
+    "SC": {
+      "lag_member_rate": "400G",
+      "same_slot_pair": false,
+      "spread_across_lcs": true
+    },
+    "PNT": {
+      "lag_member_rate": "100G",
+      "max_lag_members": 8
+    },
+    "TA": {
+      "lag_member_rate": "400G"
+    }
+  },
+  "virtual_stock": {
+    "enabled": true,
+    "initial": {}
+  }
+}

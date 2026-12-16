@@ -1,0 +1,17 @@
+resources:
+- name: usdp-repo
+  type: git
+  source: {uri: git@git.example-test.local:ndss/usdp.git, branch: main}
+jobs:
+- name: test
+  plan:
+  - get: usdp-repo
+    trigger: true
+  - task: unit-tests
+    file: usdp-repo/ci/tasks/test.yml
+- name: deploy-composer2
+  plan:
+  - get: usdp-repo
+    passed: [test]
+  - task: sync-dags
+    file: usdp-repo/ci/tasks/sync_dags.yml

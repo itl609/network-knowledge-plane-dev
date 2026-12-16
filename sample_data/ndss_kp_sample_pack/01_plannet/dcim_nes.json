@@ -1,0 +1,4162 @@
+{
+  "count": 166,
+  "next": null,
+  "previous": null,
+  "_synthetic_export": {
+    "endpoint": "https://plannet.example-test.local/api/dcim/nes/",
+    "exported_at": "2026-12-14T06:00:12Z"
+  },
+  "results": [
+    {
+      "id": 20001,
+      "name": "ma2.clber",
+      "hostname": "ma2.clber",
+      "ne_type": {
+        "name": "NCS-55A1-24H",
+        "manufacturer": "Cisco"
+      },
+      "ne_role": "ma",
+      "site": {
+        "id": 109,
+        "name": "CLBER"
+      },
+      "status": "active",
+      "tenant": 1,
+      "domains": [
+        "metro"
+      ],
+      "atg": 2,
+      "dtg": null,
+      "serial": "FOC463597787",
+      "software_version": "7.11.2",
+      "created": "2024-03-01T09:00:00Z",
+      "last_updated": "2026-12-01T03:12:44Z"
+    },
+    {
+      "id": 20002,
+      "name": "ma2.mrmer",
+      "hostname": "ma2.mrmer",
+      "ne_type": {
+        "name": "NCS-55A1-24H",
+        "manufacturer": "Cisco"
+      },
+      "ne_role": "ma",
+      "site": {
+        "id": 110,
+        "name": "MRMER"
+      },
+      "status": "active",
+      "tenant": 1,
+      "domains": [
+        "metro"
+      ],
+      "atg": 2,
+      "dtg": null,
+      "serial": "FOC294489915",
+      "software_version": "7.9.2",
+      "created": "2024-03-01T09:00:00Z",
+      "last_updated": "2026-12-01T03:12:44Z"
+    },
+    {
+      "id": 20003,
+      "name": "ma3.mrmer",
+      "hostname": "ma3.mrmer",
+      "ne_type": {
+        "name": "NCS-57C3-MOD",
+        "manufacturer": "Cisco"
+      },
+      "ne_role": "ma",
+      "site": {
+        "id": 110,
+        "name": "MRMER"
+      },
+      "status": "active",
+      "tenant": 1,
+      "domains": [
+        "metro"
+      ],
+      "atg": 2,
+      "dtg": null,
+      "serial": "FOC351004293",
+      "software_version": "24.2.11",
+      "created": "2024-03-01T09:00:00Z",
+      "last_updated": "2026-12-01T03:12:44Z"
+    },
+    {
+      "id": 20004,
+      "name": "ma2.ememe",
+      "hostname": "ma2.ememe",
+      "ne_type": {
+        "name": "NCS-55A1-24H",
+        "manufacturer": "Cisco"
+      },
+      "ne_role": "ma",
+      "site": {
+        "id": 111,
+        "name": "EMEME"
+      },
+      "status": "active",
+      "tenant": 1,
+      "domains": [
+        "metro"
+      ],
+      "atg": 2,
+      "dtg": null,
+      "serial": "FOC554912079",
+      "software_version": "7.11.2",
+      "created": "2024-03-01T09:00:00Z",
+      "last_updated": "2026-12-01T03:12:44Z"
+    },
+    {
+      "id": 20005,
+      "name": "ma2.lhhac",
+      "hostname": "ma2.lhhac",
+      "ne_type": {
+        "name": "NCS-55A1-24H",
+        "manufacturer": "Cisco"
+      },
+      "ne_role": "ma",
+      "site": {
+        "id": 112,
+        "name": "LHHAC"
+      },
+      "status": "active",
+      "tenant": 1,
+      "domains": [
+        "metro"
+      ],
+      "atg": 2,
+      "dtg": null,
+      "serial": "FOC591798715",
+      "software_version": "7.9.2",
+      "created": "2024-03-01T09:00:00Z",
+      "last_updated": "2026-12-01T03:12:44Z"
+    },
+    {
+      "id": 20006,
+      "name": "ma2.crcro",
+      "hostname": "ma2.crcro",
+      "ne_type": {
+        "name": "NCS-55A1-24H",
+        "manufacturer": "Cisco"
+      },
+      "ne_role": "ma",
+      "site": {
+        "id": 113,
+        "name": "CRCRO"
+      },
+      "status": "active",
+      "tenant": 1,
+      "domains": [
+        "metro"
+      ],
+      "atg": 2,
+      "dtg": null,
+      "serial": "FOC829378600",
+      "software_version": "7.11.2",
+      "created": "2024-03-01T09:00:00Z",
+      "last_updated": "2026-12-01T03:12:44Z"
+    },
+    {
+      "id": 20007,
+      "name": "ma2.eaeal",
+      "hostname": "ma2.eaeal",
+      "ne_type": {
+        "name": "NCS-55A1-24H",
+        "manufacturer": "Cisco"
+      },
+      "ne_role": "ma",
+      "site": {
+        "id": 114,
+        "name": "EAEAL"
+      },
+      "status": "active",
+      "tenant": 1,
+      "domains": [
+        "metro"
+      ],
+      "atg": 2,
+      "dtg": null,
+      "serial": "FOC231940144",
+      "software_version": "7.11.2",
+      "created": "2024-03-01T09:00:00Z",
+      "last_updated": "2026-12-01T03:12:44Z"
+    },
+    {
+      "id": 20008,
+      "name": "ma2.ststr",
+      "hostname": "ma2.ststr",
+      "ne_type": {
+        "name": "NCS-55A1-24H",
+        "manufacturer": "Cisco"
+      },
+      "ne_role": "ma",
+      "site": {
+        "id": 115,
+        "name": "STSTR"
+      },
+      "status": "active",
+      "tenant": 1,
+      "domains": [
+        "metro"
+      ],
+      "atg": 2,
+      "dtg": null,
+      "serial": "FOC835094208",
+      "software_version": "7.9.2",
+      "created": "2024-03-01T09:00:00Z",
+      "last_updated": "2026-12-01T03:12:44Z"
+    },
+    {
+      "id": 20009,
+      "name": "ma2.wmwim",
+      "hostname": "ma2.wmwim",
+      "ne_type": {
+        "name": "NCS-55A1-24H",
+        "manufacturer": "Cisco"
+      },
+      "ne_role": "ma",
+      "site": {
+        "id": 116,
+        "name": "WMWIM"
+      },
+      "status": "active",
+      "tenant": 1,
+      "domains": [
+        "metro"
+      ],
+      "atg": 2,
+      "dtg": null,
+      "serial": "FOC557544692",
+      "software_version": "24.2.11",
+      "created": "2024-03-01T09:00:00Z",
+      "last_updated": "2026-12-01T03:12:44Z"
+    },
+    {
+      "id": 20010,
+      "name": "ma2.isisl",
+      "hostname": "ma2.isisl",
+      "ne_type": {
+        "name": "NCS-55A1-24H",
+        "manufacturer": "Cisco"
+      },
+      "ne_role": "ma",
+      "site": {
+        "id": 117,
+        "name": "ISISL"
+      },
+      "status": "active",
+      "tenant": 1,
+      "domains": [
+        "metro"
+      ],
+      "atg": 2,
+      "dtg": null,
+      "serial": "FOC506177825",
+      "software_version": "7.11.2",
+      "created": "2024-03-01T09:00:00Z",
+      "last_updated": "2026-12-01T03:12:44Z"
+    },
+    {
+      "id": 20011,
+      "name": "ma3.isisl",
+      "hostname": "ma3.isisl",
+      "ne_type": {
+        "name": "NCS-57C3-MOD",
+        "manufacturer": "Cisco"
+      },
+      "ne_role": "ma",
+      "site": {
+        "id": 117,
+        "name": "ISISL"
+      },
+      "status": "active",
+      "tenant": 1,
+      "domains": [
+        "metro"
+      ],
+      "atg": 2,
+      "dtg": null,
+      "serial": "FOC240607451",
+      "software_version": "7.11.2",
+      "created": "2024-03-01T09:00:00Z",
+      "last_updated": "2026-12-01T03:12:44Z"
+    },
+    {
+      "id": 20012,
+      "name": "ma2.bxbri",
+      "hostname": "ma2.bxbri",
+      "ne_type": {
+        "name": "NCS-55A1-24H",
+        "manufacturer": "Cisco"
+      },
+      "ne_role": "ma",
+      "site": {
+        "id": 118,
+        "name": "BXBRI"
+      },
+      "status": "active",
+      "tenant": 1,
+      "domains": [
+        "metro"
+      ],
+      "atg": 2,
+      "dtg": null,
+      "serial": "FOC178715914",
+      "software_version": "7.11.2",
+      "created": "2024-03-01T09:00:00Z",
+      "last_updated": "2026-12-01T03:12:44Z"
+    },
+    {
+      "id": 20013,
+      "name": "ma2.rfrom",
+      "hostname": "ma2.rfrom",
+      "ne_type": {
+        "name": "NCS-55A1-24H",
+        "manufacturer": "Cisco"
+      },
+      "ne_role": "ma",
+      "site": {
+        "id": 119,
+        "name": "RFROM"
+      },
+      "status": "active",
+      "tenant": 1,
+      "domains": [
+        "metro"
+      ],
+      "atg": 2,
+      "dtg": null,
+      "serial": "FOC221128934",
+      "software_version": "7.11.2",
+      "created": "2024-03-01T09:00:00Z",
+      "last_updated": "2026-12-01T03:12:44Z"
+    },
+    {
+      "id": 20014,
+      "name": "ma2.wdwat",
+      "hostname": "ma2.wdwat",
+      "ne_type": {
+        "name": "NCS-55A1-24H",
+        "manufacturer": "Cisco"
+      },
+      "ne_role": "ma",
+      "site": {
+        "id": 120,
+        "name": "WDWAT"
+      },
+      "status": "active",
+      "tenant": 1,
+      "domains": [
+        "metro"
+      ],
+      "atg": 2,
+      "dtg": null,
+      "serial": "FOC672542849",
+      "software_version": "24.2.11",
+      "created": "2024-03-01T09:00:00Z",
+      "last_updated": "2026-12-01T03:12:44Z"
+    },
+    {
+      "id": 20015,
+      "name": "ma3.wdwat",
+      "hostname": "ma3.wdwat",
+      "ne_type": {
+        "name": "NCS-57C3-MOD",
+        "manufacturer": "Cisco"
+      },
+      "ne_role": "ma",
+      "site": {
+        "id": 120,
+        "name": "WDWAT"
+      },
+      "status": "active",
+      "tenant": 1,
+      "domains": [
+        "metro"
+      ],
+      "atg": 2,
+      "dtg": null,
+      "serial": "FOC207111105",
+      "software_version": "24.2.11",
+      "created": "2024-03-01T09:00:00Z",
+      "last_updated": "2026-12-01T03:12:44Z"
+    },
+    {
+      "id": 20016,
+      "name": "ma2.slslo",
+      "hostname": "ma2.slslo",
+      "ne_type": {
+        "name": "NCS-55A1-24H",
+        "manufacturer": "Cisco"
+      },
+      "ne_role": "ma",
+      "site": {
+        "id": 121,
+        "name": "SLSLO"
+      },
+      "status": "active",
+      "tenant": 1,
+      "domains": [
+        "metro"
+      ],
+      "atg": 2,
+      "dtg": null,
+      "serial": "FOC416678238",
+      "software_version": "24.2.11",
+      "created": "2024-03-01T09:00:00Z",
+      "last_updated": "2026-12-01T03:12:44Z"
+    },
+    {
+      "id": 20017,
+      "name": "ma2.rdrea",
+      "hostname": "ma2.rdrea",
+      "ne_type": {
+        "name": "NCS-55A1-24H",
+        "manufacturer": "Cisco"
+      },
+      "ne_role": "ma",
+      "site": {
+        "id": 122,
+        "name": "RDREA"
+      },
+      "status": "active",
+      "tenant": 1,
+      "domains": [
+        "metro"
+      ],
+      "atg": 2,
+      "dtg": null,
+      "serial": "FOC762568132",
+      "software_version": "7.11.2",
+      "created": "2024-03-01T09:00:00Z",
+      "last_updated": "2026-12-01T03:12:44Z"
+    },
+    {
+      "id": 20018,
+      "name": "ma2.gfgui",
+      "hostname": "ma2.gfgui",
+      "ne_type": {
+        "name": "NCS-55A1-24H",
+        "manufacturer": "Cisco"
+      },
+      "ne_role": "ma",
+      "site": {
+        "id": null,
+        "name": null
+      },
+      "status": "active",
+      "tenant": 1,
+      "domains": [
+        "metro"
+      ],
+      "atg": 2,
+      "dtg": null,
+      "serial": "FOC895310339",
+      "software_version": "7.9.2",
+      "created": "2024-03-01T09:00:00Z",
+      "last_updated": "2026-12-01T03:12:44Z",
+      "_dq_note": null
+    },
+    {
+      "id": 20019,
+      "name": "ma3.gfgui",
+      "hostname": "ma3.gfgui",
+      "ne_type": {
+        "name": "NCS-57C3-MOD",
+        "manufacturer": "Cisco"
+      },
+      "ne_role": "ma",
+      "site": {
+        "id": 123,
+        "name": "GFGUI"
+      },
+      "status": "active",
+      "tenant": 1,
+      "domains": [
+        "metro"
+      ],
+      "atg": 2,
+      "dtg": null,
+      "serial": "FOC789859509",
+      "software_version": "7.9.2",
+      "created": "2024-03-01T09:00:00Z",
+      "last_updated": "2026-12-01T03:12:44Z"
+    },
+    {
+      "id": 20020,
+      "name": "ma2.cfche",
+      "hostname": "ma2.cfche",
+      "ne_type": {
+        "name": "NCS-55A1-24H",
+        "manufacturer": "Cisco"
+      },
+      "ne_role": "ma",
+      "site": {
+        "id": 124,
+        "name": "CFCHE"
+      },
+      "status": "active",
+      "tenant": 1,
+      "domains": [
+        "metro"
+      ],
+      "atg": 2,
+      "dtg": null,
+      "serial": "FOC633966152",
+      "software_version": "7.9.2",
+      "created": "2024-03-01T09:00:00Z",
+      "last_updated": "2026-12-01T03:12:44Z"
+    },
+    {
+      "id": 20021,
+      "name": "ma2.mssto",
+      "hostname": "ma2.mssto",
+      "ne_type": {
+        "name": "NCS-55A1-24H",
+        "manufacturer": "Cisco"
+      },
+      "ne_role": "ma",
+      "site": {
+        "id": 125,
+        "name": "MSSTO"
+      },
+      "status": "active",
+      "tenant": 1,
+      "domains": [
+        "metro"
+      ],
+      "atg": 2,
+      "dtg": null,
+      "serial": "FOC754527679",
+      "software_version": "24.2.11",
+      "created": "2024-03-01T09:00:00Z",
+      "last_updated": "2026-12-01T03:12:44Z"
+    },
+    {
+      "id": 20022,
+      "name": "ma2.sasal",
+      "hostname": "ma2.sasal",
+      "ne_type": {
+        "name": "NCS-55A1-24H",
+        "manufacturer": "Cisco"
+      },
+      "ne_role": "ma",
+      "site": {
+        "id": 126,
+        "name": "SASAL"
+      },
+      "status": "active",
+      "tenant": 1,
+      "domains": [
+        "metro"
+      ],
+      "atg": 2,
+      "dtg": null,
+      "serial": "FOC832890427",
+      "software_version": "7.9.2",
+      "created": "2024-03-01T09:00:00Z",
+      "last_updated": "2026-12-01T03:12:44Z"
+    },
+    {
+      "id": 20023,
+      "name": "ma2.blbol",
+      "hostname": "ma2.blbol",
+      "ne_type": {
+        "name": "NCS-55A1-24H",
+        "manufacturer": "Cisco"
+      },
+      "ne_role": "ma",
+      "site": {
+        "id": 127,
+        "name": "BLBOL"
+      },
+      "status": "active",
+      "tenant": 1,
+      "domains": [
+        "metro"
+      ],
+      "atg": 2,
+      "dtg": null,
+      "serial": "FOC975117584",
+      "software_version": "7.9.2",
+      "created": "2024-03-01T09:00:00Z",
+      "last_updated": "2026-12-01T03:12:44Z"
+    },
+    {
+      "id": 20024,
+      "name": "ma2.wgwig",
+      "hostname": "ma2.wgwig",
+      "ne_type": {
+        "name": "NCS-55A1-24H",
+        "manufacturer": "Cisco"
+      },
+      "ne_role": "ma",
+      "site": {
+        "id": 128,
+        "name": "WGWIG"
+      },
+      "status": "active",
+      "tenant": 1,
+      "domains": [
+        "metro"
+      ],
+      "atg": 2,
+      "dtg": null,
+      "serial": "FOC933931980",
+      "software_version": "7.11.2",
+      "created": "2024-03-01T09:00:00Z",
+      "last_updated": "2026-12-01T03:12:44Z"
+    },
+    {
+      "id": 20025,
+      "name": "ma2.olold",
+      "hostname": "ma2.olold",
+      "ne_type": {
+        "name": "NCS-55A1-24H",
+        "manufacturer": "Cisco"
+      },
+      "ne_role": "ma",
+      "site": {
+        "id": 129,
+        "name": "OLOLD"
+      },
+      "status": "active",
+      "tenant": 1,
+      "domains": [
+        "metro"
+      ],
+      "atg": 2,
+      "dtg": null,
+      "serial": "FOC998496142",
+      "software_version": "7.11.2",
+      "created": "2024-03-01T09:00:00Z",
+      "last_updated": "2026-12-01T03:12:44Z"
+    },
+    {
+      "id": 20026,
+      "name": "ma2.alalt",
+      "hostname": "ma2.alalt",
+      "ne_type": {
+        "name": "NCS-55A1-24H",
+        "manufacturer": "Cisco"
+      },
+      "ne_role": "ma",
+      "site": {
+        "id": 130,
+        "name": "ALALT"
+      },
+      "status": "active",
+      "tenant": 1,
+      "domains": [
+        "metro"
+      ],
+      "atg": 2,
+      "dtg": null,
+      "serial": "FOC841168041",
+      "software_version": "7.11.2",
+      "created": "2024-03-01T09:00:00Z",
+      "last_updated": "2026-12-01T03:12:44Z"
+    },
+    {
+      "id": 20027,
+      "name": "ma2.sosol",
+      "hostname": "ma2.sosol",
+      "ne_type": {
+        "name": "NCS-55A1-24H",
+        "manufacturer": "Cisco"
+      },
+      "ne_role": "ma",
+      "site": {
+        "id": 131,
+        "name": "SOSOL"
+      },
+      "status": "active",
+      "tenant": 1,
+      "domains": [
+        "metro"
+      ],
+      "atg": 2,
+      "dtg": null,
+      "serial": "FOC254666343",
+      "software_version": "7.9.2",
+      "created": "2024-03-01T09:00:00Z",
+      "last_updated": "2026-12-01T03:12:44Z"
+    },
+    {
+      "id": 20028,
+      "name": "ma2.wswal",
+      "hostname": "ma2.wswal",
+      "ne_type": {
+        "name": "NCS-55A1-24H",
+        "manufacturer": "Cisco"
+      },
+      "ne_role": "ma",
+      "site": {
+        "id": 132,
+        "name": "WSWAL"
+      },
+      "status": "active",
+      "tenant": 1,
+      "domains": [
+        "metro"
+      ],
+      "atg": 2,
+      "dtg": null,
+      "serial": "FOC810287231",
+      "software_version": "24.2.11",
+      "created": "2024-03-01T09:00:00Z",
+      "last_updated": "2026-12-01T03:12:44Z"
+    },
+    {
+      "id": 20029,
+      "name": "ma2.cvcov",
+      "hostname": "ma2.cvcov",
+      "ne_type": {
+        "name": "NCS-55A1-24H",
+        "manufacturer": "Cisco"
+      },
+      "ne_role": "ma",
+      "site": {
+        "id": 133,
+        "name": "CVCOV"
+      },
+      "status": "active",
+      "tenant": 1,
+      "domains": [
+        "metro"
+      ],
+      "atg": 2,
+      "dtg": null,
+      "serial": "FOC685612404",
+      "software_version": "24.2.11",
+      "created": "2024-03-01T09:00:00Z",
+      "last_updated": "2026-12-01T03:12:44Z"
+    },
+    {
+      "id": 20030,
+      "name": "ma2.wvwol",
+      "hostname": "ma2.wvwol",
+      "ne_type": {
+        "name": "NCS-55A1-24H",
+        "manufacturer": "Cisco"
+      },
+      "ne_role": "ma",
+      "site": {
+        "id": 134,
+        "name": "WVWOL"
+      },
+      "status": "active",
+      "tenant": 1,
+      "domains": [
+        "metro"
+      ],
+      "atg": 2,
+      "dtg": null,
+      "serial": "FOC282365061",
+      "software_version": "7.11.2",
+      "created": "2024-03-01T09:00:00Z",
+      "last_updated": "2026-12-01T03:12:44Z"
+    },
+    {
+      "id": 20031,
+      "name": "ma2.dudud",
+      "hostname": "ma2.dudud",
+      "ne_type": {
+        "name": "NCS-55A1-24H",
+        "manufacturer": "Cisco"
+      },
+      "ne_role": "ma",
+      "site": {
+        "id": 135,
+        "name": "DUDUD"
+      },
+      "status": "active",
+      "tenant": 1,
+      "domains": [
+        "metro"
+      ],
+      "atg": 2,
+      "dtg": null,
+      "serial": "FOC849914412",
+      "software_version": "7.11.2",
+      "created": "2024-03-01T09:00:00Z",
+      "last_updated": "2026-12-01T03:12:44Z"
+    },
+    {
+      "id": 20032,
+      "name": "ma2.ellei",
+      "hostname": "ma2.ellei",
+      "ne_type": {
+        "name": "NCS-55A1-24H",
+        "manufacturer": "Cisco"
+      },
+      "ne_role": "ma",
+      "site": {
+        "id": 136,
+        "name": "ELLEI"
+      },
+      "status": "active",
+      "tenant": 1,
+      "domains": [
+        "metro"
+      ],
+      "atg": 2,
+      "dtg": null,
+      "serial": "FOC164714026",
+      "software_version": "24.2.11",
+      "created": "2024-03-01T09:00:00Z",
+      "last_updated": "2026-12-01T03:12:44Z"
+    },
+    {
+      "id": 20033,
+      "name": "ma2.eppor",
+      "hostname": "ma2.eppor",
+      "ne_type": {
+        "name": "NCS-55A1-24H",
+        "manufacturer": "Cisco"
+      },
+      "ne_role": "ma",
+      "site": {
+        "id": 137,
+        "name": "EPPOR"
+      },
+      "status": "active",
+      "tenant": 1,
+      "domains": [
+        "metro"
+      ],
+      "atg": 2,
+      "dtg": null,
+      "serial": "FOC152826598",
+      "software_version": "7.11.2",
+      "created": "2024-03-01T09:00:00Z",
+      "last_updated": "2026-12-01T03:12:44Z"
+    },
+    {
+      "id": 20034,
+      "name": "ma2.eddal",
+      "hostname": "ma2.eddal",
+      "ne_type": {
+        "name": "NCS-55A1-24H",
+        "manufacturer": "Cisco"
+      },
+      "ne_role": "ma",
+      "site": {
+        "id": 138,
+        "name": "EDDAL"
+      },
+      "status": "active",
+      "tenant": 1,
+      "domains": [
+        "metro"
+      ],
+      "atg": 2,
+      "dtg": null,
+      "serial": "FOC725493133",
+      "software_version": "7.11.2",
+      "created": "2024-03-01T09:00:00Z",
+      "last_updated": "2026-12-01T03:12:44Z"
+    },
+    {
+      "id": 20035,
+      "name": "ma2.babat",
+      "hostname": "ma2.babat",
+      "ne_type": {
+        "name": "NCS-55A1-24H",
+        "manufacturer": "Cisco"
+      },
+      "ne_role": "ma",
+      "site": {
+        "id": 139,
+        "name": "BABAT"
+      },
+      "status": "active",
+      "tenant": 1,
+      "domains": [
+        "metro"
+      ],
+      "atg": 2,
+      "dtg": null,
+      "serial": "FOC103351964",
+      "software_version": "7.11.2",
+      "created": "2024-03-01T09:00:00Z",
+      "last_updated": "2026-12-01T03:12:44Z"
+    },
+    {
+      "id": 20036,
+      "name": "ma2.bccli",
+      "hostname": "ma2.bccli",
+      "ne_type": {
+        "name": "NCS-55A1-24H",
+        "manufacturer": "Cisco"
+      },
+      "ne_role": "ma",
+      "site": {
+        "id": 140,
+        "name": "BCCLI"
+      },
+      "status": "active",
+      "tenant": 1,
+      "domains": [
+        "metro"
+      ],
+      "atg": 2,
+      "dtg": null,
+      "serial": "FOC889640013",
+      "software_version": "7.9.2",
+      "created": "2024-03-01T09:00:00Z",
+      "last_updated": "2026-12-01T03:12:44Z"
+    },
+    {
+      "id": 20037,
+      "name": "ma2.wewes",
+      "hostname": "ma2.wewes",
+      "ne_type": {
+        "name": "NCS-55A1-24H",
+        "manufacturer": "Cisco"
+      },
+      "ne_role": "ma",
+      "site": {
+        "id": 141,
+        "name": "WEWES"
+      },
+      "status": "active",
+      "tenant": 1,
+      "domains": [
+        "metro"
+      ],
+      "atg": 2,
+      "dtg": null,
+      "serial": "FOC168728417",
+      "software_version": "7.9.2",
+      "created": "2024-03-01T09:00:00Z",
+      "last_updated": "2026-12-01T03:12:44Z"
+    },
+    {
+      "id": 20038,
+      "name": "ma3.wewes",
+      "hostname": "ma3.wewes",
+      "ne_type": {
+        "name": "NCS-57C3-MOD",
+        "manufacturer": "Cisco"
+      },
+      "ne_role": "ma",
+      "site": {
+        "id": 141,
+        "name": "WEWES"
+      },
+      "status": "active",
+      "tenant": 1,
+      "domains": [
+        "metro"
+      ],
+      "atg": 2,
+      "dtg": null,
+      "serial": "FOC189258924",
+      "software_version": "7.9.2",
+      "created": "2024-03-01T09:00:00Z",
+      "last_updated": "2026-12-01T03:12:44Z"
+    },
+    {
+      "id": 20039,
+      "name": "ma2.fifil",
+      "hostname": "ma2.fifil",
+      "ne_type": {
+        "name": "NCS-55A1-24H",
+        "manufacturer": "Cisco"
+      },
+      "ne_role": "ma",
+      "site": {
+        "id": 142,
+        "name": "FIFIL"
+      },
+      "status": "active",
+      "tenant": 1,
+      "domains": [
+        "metro"
+      ],
+      "atg": 2,
+      "dtg": null,
+      "serial": "FOC375522420",
+      "software_version": "7.9.2",
+      "created": "2024-03-01T09:00:00Z",
+      "last_updated": "2026-12-01T03:12:44Z"
+    },
+    {
+      "id": 20040,
+      "name": "ma3.fifil",
+      "hostname": "ma3.fifil",
+      "ne_type": {
+        "name": "NCS-57C3-MOD",
+        "manufacturer": "Cisco"
+      },
+      "ne_role": "ma",
+      "site": {
+        "id": 142,
+        "name": "FIFIL"
+      },
+      "status": "active",
+      "tenant": 1,
+      "domains": [
+        "metro"
+      ],
+      "atg": 2,
+      "dtg": null,
+      "serial": "FOC396987168",
+      "software_version": "7.9.2",
+      "created": "2024-03-01T09:00:00Z",
+      "last_updated": "2026-12-01T03:12:44Z"
+    },
+    {
+      "id": 20041,
+      "name": "ma2.lhhea",
+      "hostname": "ma2.lhhea",
+      "ne_type": {
+        "name": "NCS-55A1-24H",
+        "manufacturer": "Cisco"
+      },
+      "ne_role": "ma",
+      "site": {
+        "id": 143,
+        "name": "LHHEA"
+      },
+      "status": "active",
+      "tenant": 1,
+      "domains": [
+        "metro"
+      ],
+      "atg": 2,
+      "dtg": null,
+      "serial": "FOC988278471",
+      "software_version": "7.9.2",
+      "created": "2024-03-01T09:00:00Z",
+      "last_updated": "2026-12-01T03:12:44Z"
+    },
+    {
+      "id": 20042,
+      "name": "ma2.hghar",
+      "hostname": "ma2.hghar",
+      "ne_type": {
+        "name": "NCS-55A1-24H",
+        "manufacturer": "Cisco"
+      },
+      "ne_role": "ma",
+      "site": {
+        "id": 144,
+        "name": "HGHAR"
+      },
+      "status": "active",
+      "tenant": 1,
+      "domains": [
+        "metro"
+      ],
+      "atg": 2,
+      "dtg": null,
+      "serial": "FOC874816552",
+      "software_version": "7.9.2",
+      "created": "2024-03-01T09:00:00Z",
+      "last_updated": "2026-12-01T03:12:44Z"
+    },
+    {
+      "id": 20043,
+      "name": "ma3.hghar",
+      "hostname": "ma3.hghar",
+      "ne_type": {
+        "name": "NCS-57C3-MOD",
+        "manufacturer": "Cisco"
+      },
+      "ne_role": "ma",
+      "site": {
+        "id": 144,
+        "name": "HGHAR"
+      },
+      "status": "active",
+      "tenant": 1,
+      "domains": [
+        "metro"
+      ],
+      "atg": 2,
+      "dtg": null,
+      "serial": "FOC711854957",
+      "software_version": "7.9.2",
+      "created": "2024-03-01T09:00:00Z",
+      "last_updated": "2026-12-01T03:12:44Z"
+    },
+    {
+      "id": 20044,
+      "name": "ma2.bdbra",
+      "hostname": "ma2.bdbra",
+      "ne_type": {
+        "name": "NCS-55A1-24H",
+        "manufacturer": "Cisco"
+      },
+      "ne_role": "ma",
+      "site": {
+        "id": 145,
+        "name": "BDBRA"
+      },
+      "status": "active",
+      "tenant": 1,
+      "domains": [
+        "metro"
+      ],
+      "atg": 2,
+      "dtg": null,
+      "serial": "FOC795915184",
+      "software_version": "7.11.2",
+      "created": "2024-03-01T09:00:00Z",
+      "last_updated": "2026-12-01T03:12:44Z"
+    },
+    {
+      "id": 20045,
+      "name": "ma2.wfwak",
+      "hostname": "ma2.wfwak",
+      "ne_type": {
+        "name": "NCS-55A1-24H",
+        "manufacturer": "Cisco"
+      },
+      "ne_role": "ma",
+      "site": {
+        "id": 146,
+        "name": "WFWAK"
+      },
+      "status": "active",
+      "tenant": 1,
+      "domains": [
+        "metro"
+      ],
+      "atg": 2,
+      "dtg": null,
+      "serial": "FOC365970266",
+      "software_version": "7.11.2",
+      "created": "2024-03-01T09:00:00Z",
+      "last_updated": "2026-12-01T03:12:44Z"
+    },
+    {
+      "id": 20046,
+      "name": "ma2.pspai",
+      "hostname": "ma2.pspai",
+      "ne_type": {
+        "name": "NCS-55A1-24H",
+        "manufacturer": "Cisco"
+      },
+      "ne_role": "ma",
+      "site": {
+        "id": 147,
+        "name": "PSPAI"
+      },
+      "status": "active",
+      "tenant": 1,
+      "domains": [
+        "metro"
+      ],
+      "atg": 2,
+      "dtg": null,
+      "serial": "FOC537902786",
+      "software_version": "7.11.2",
+      "created": "2024-03-01T09:00:00Z",
+      "last_updated": "2026-12-01T03:12:44Z"
+    },
+    {
+      "id": 20047,
+      "name": "ma2.hmham",
+      "hostname": "ma2.hmham",
+      "ne_type": {
+        "name": "NCS-55A1-24H",
+        "manufacturer": "Cisco"
+      },
+      "ne_role": "ma",
+      "site": {
+        "id": 148,
+        "name": "HMHAM"
+      },
+      "status": "active",
+      "tenant": 1,
+      "domains": [
+        "metro"
+      ],
+      "atg": 2,
+      "dtg": null,
+      "serial": "FOC733420211",
+      "software_version": "7.9.2",
+      "created": "2024-03-01T09:00:00Z",
+      "last_updated": "2026-12-01T03:12:44Z"
+    },
+    {
+      "id": 20048,
+      "name": "ma2.mwmot",
+      "hostname": "ma2.mwmot",
+      "ne_type": {
+        "name": "NCS-55A1-24H",
+        "manufacturer": "Cisco"
+      },
+      "ne_role": "ma",
+      "site": {
+        "id": 149,
+        "name": "MWMOT"
+      },
+      "status": "active",
+      "tenant": 1,
+      "domains": [
+        "metro"
+      ],
+      "atg": 2,
+      "dtg": null,
+      "serial": "FOC695371999",
+      "software_version": "24.2.11",
+      "created": "2024-03-01T09:00:00Z",
+      "last_updated": "2026-12-01T03:12:44Z"
+    },
+    {
+      "id": 20049,
+      "name": "ma2.ekeas",
+      "hostname": "ma2.ekeas",
+      "ne_type": {
+        "name": "NCS-55A1-24H",
+        "manufacturer": "Cisco"
+      },
+      "ne_role": "ma",
+      "site": {
+        "id": 150,
+        "name": "EKEAS"
+      },
+      "status": "active",
+      "tenant": 1,
+      "domains": [
+        "metro"
+      ],
+      "atg": 2,
+      "dtg": null,
+      "serial": "FOC158018460",
+      "software_version": "24.2.11",
+      "created": "2024-03-01T09:00:00Z",
+      "last_updated": "2026-12-01T03:12:44Z"
+    },
+    {
+      "id": 20050,
+      "name": "ma2.lulut",
+      "hostname": "ma2.lulut",
+      "ne_type": {
+        "name": "NCS-55A1-24H",
+        "manufacturer": "Cisco"
+      },
+      "ne_role": "ma",
+      "site": {
+        "id": 151,
+        "name": "LULUT"
+      },
+      "status": "active",
+      "tenant": 1,
+      "domains": [
+        "metro"
+      ],
+      "atg": 2,
+      "dtg": null,
+      "serial": "FOC221534412",
+      "software_version": "7.9.2",
+      "created": "2024-03-01T09:00:00Z",
+      "last_updated": "2026-12-01T03:12:44Z"
+    },
+    {
+      "id": 20051,
+      "name": "ma2.mkmil",
+      "hostname": "ma2.mkmil",
+      "ne_type": {
+        "name": "NCS-55A1-24H",
+        "manufacturer": "Cisco"
+      },
+      "ne_role": "ma",
+      "site": {
+        "id": 152,
+        "name": "MKMIL"
+      },
+      "status": "active",
+      "tenant": 1,
+      "domains": [
+        "metro"
+      ],
+      "atg": 2,
+      "dtg": null,
+      "serial": "FOC457075821",
+      "software_version": "7.9.2",
+      "created": "2024-03-01T09:00:00Z",
+      "last_updated": "2026-12-01T03:12:44Z"
+    },
+    {
+      "id": 20052,
+      "name": "ma2.oxoxf",
+      "hostname": "ma2.oxoxf",
+      "ne_type": {
+        "name": "NCS-55A1-24H",
+        "manufacturer": "Cisco"
+      },
+      "ne_role": "ma",
+      "site": {
+        "id": 153,
+        "name": "OXOXF"
+      },
+      "status": "active",
+      "tenant": 1,
+      "domains": [
+        "metro"
+      ],
+      "atg": 2,
+      "dtg": null,
+      "serial": "FOC790789623",
+      "software_version": "7.11.2",
+      "created": "2024-03-01T09:00:00Z",
+      "last_updated": "2026-12-01T03:12:44Z"
+    },
+    {
+      "id": 20053,
+      "name": "ma3.oxoxf",
+      "hostname": "ma3.oxoxf",
+      "ne_type": {
+        "name": "NCS-57C3-MOD",
+        "manufacturer": "Cisco"
+      },
+      "ne_role": "ma",
+      "site": {
+        "id": 153,
+        "name": "OXOXF"
+      },
+      "status": "active",
+      "tenant": 1,
+      "domains": [
+        "metro"
+      ],
+      "atg": 2,
+      "dtg": null,
+      "serial": "FOC448377123",
+      "software_version": "7.11.2",
+      "created": "2024-03-01T09:00:00Z",
+      "last_updated": "2026-12-01T03:12:44Z"
+    },
+    {
+      "id": 20054,
+      "name": "ma2.cbcam",
+      "hostname": "ma2.cbcam",
+      "ne_type": {
+        "name": "NCS-55A1-24H",
+        "manufacturer": "Cisco"
+      },
+      "ne_role": "ma",
+      "site": {
+        "id": 154,
+        "name": "CBCAM"
+      },
+      "status": "active",
+      "tenant": 1,
+      "domains": [
+        "metro"
+      ],
+      "atg": 2,
+      "dtg": null,
+      "serial": "FOC458692214",
+      "software_version": "7.9.2",
+      "created": "2024-03-01T09:00:00Z",
+      "last_updated": "2026-12-01T03:12:44Z"
+    },
+    {
+      "id": 20055,
+      "name": "ma2.ipips",
+      "hostname": "ma2.ipips",
+      "ne_type": {
+        "name": "NCS-55A1-24H",
+        "manufacturer": "Cisco"
+      },
+      "ne_role": "ma",
+      "site": {
+        "id": 155,
+        "name": "IPIPS"
+      },
+      "status": "active",
+      "tenant": 1,
+      "domains": [
+        "metro"
+      ],
+      "atg": 2,
+      "dtg": null,
+      "serial": "FOC710433469",
+      "software_version": "24.2.11",
+      "created": "2024-03-01T09:00:00Z",
+      "last_updated": "2026-12-01T03:12:44Z"
+    },
+    {
+      "id": 20056,
+      "name": "ma3.ipips",
+      "hostname": "ma3.ipips",
+      "ne_type": {
+        "name": "NCS-57C3-MOD",
+        "manufacturer": "Cisco"
+      },
+      "ne_role": "ma",
+      "site": {
+        "id": 155,
+        "name": "IPIPS"
+      },
+      "status": "active",
+      "tenant": 1,
+      "domains": [
+        "metro"
+      ],
+      "atg": 2,
+      "dtg": null,
+      "serial": "FOC985574004",
+      "software_version": "7.9.2",
+      "created": "2024-03-01T09:00:00Z",
+      "last_updated": "2026-12-01T03:12:44Z"
+    },
+    {
+      "id": 20057,
+      "name": "ma2.nrnor",
+      "hostname": "ma2.nrnor",
+      "ne_type": {
+        "name": "NCS-55A1-24H",
+        "manufacturer": "Cisco"
+      },
+      "ne_role": "ma",
+      "site": {
+        "id": 156,
+        "name": "NRNOR"
+      },
+      "status": "active",
+      "tenant": 1,
+      "domains": [
+        "metro"
+      ],
+      "atg": 2,
+      "dtg": null,
+      "serial": "FOC266309396",
+      "software_version": "7.9.2",
+      "created": "2024-03-01T09:00:00Z",
+      "last_updated": "2026-12-01T03:12:44Z"
+    },
+    {
+      "id": 20058,
+      "name": "ma2.deder",
+      "hostname": "ma2.deder",
+      "ne_type": {
+        "name": "NCS-55A1-24H",
+        "manufacturer": "Cisco"
+      },
+      "ne_role": "ma",
+      "site": {
+        "id": 157,
+        "name": "DEDER"
+      },
+      "status": "active",
+      "tenant": 1,
+      "domains": [
+        "metro"
+      ],
+      "atg": 2,
+      "dtg": null,
+      "serial": "FOC280150406",
+      "software_version": "24.2.11",
+      "created": "2024-03-01T09:00:00Z",
+      "last_updated": "2026-12-01T03:12:44Z"
+    },
+    {
+      "id": 20059,
+      "name": "ma2.nmnot",
+      "hostname": "ma2.nmnot",
+      "ne_type": {
+        "name": "NCS-55A1-24H",
+        "manufacturer": "Cisco"
+      },
+      "ne_role": "ma",
+      "site": {
+        "id": 158,
+        "name": "NMNOT"
+      },
+      "status": "active",
+      "tenant": 1,
+      "domains": [
+        "metro"
+      ],
+      "atg": 2,
+      "dtg": null,
+      "serial": "FOC569626765",
+      "software_version": "7.9.2",
+      "created": "2024-03-01T09:00:00Z",
+      "last_updated": "2026-12-01T03:12:44Z"
+    },
+    {
+      "id": 20060,
+      "name": "ma2.lclei",
+      "hostname": "ma2.lclei",
+      "ne_type": {
+        "name": "NCS-55A1-24H",
+        "manufacturer": "Cisco"
+      },
+      "ne_role": "ma",
+      "site": {
+        "id": 159,
+        "name": "LCLEI"
+      },
+      "status": "active",
+      "tenant": 1,
+      "domains": [
+        "metro"
+      ],
+      "atg": 2,
+      "dtg": null,
+      "serial": "FOC348407077",
+      "software_version": "7.11.2",
+      "created": "2024-03-01T09:00:00Z",
+      "last_updated": "2026-12-01T03:12:44Z"
+    },
+    {
+      "id": 20061,
+      "name": "ma2.sfshe",
+      "hostname": "ma2.sfshe",
+      "ne_type": {
+        "name": "NCS-55A1-24H",
+        "manufacturer": "Cisco"
+      },
+      "ne_role": "ma",
+      "site": {
+        "id": 160,
+        "name": "SFSHE"
+      },
+      "status": "active",
+      "tenant": 1,
+      "domains": [
+        "metro"
+      ],
+      "atg": 2,
+      "dtg": null,
+      "serial": "FOC885807220",
+      "software_version": "7.11.2",
+      "created": "2024-03-01T09:00:00Z",
+      "last_updated": "2026-12-01T03:12:44Z"
+    },
+    {
+      "id": 20062,
+      "name": "ma2.ykyor",
+      "hostname": "ma2.ykyor",
+      "ne_type": {
+        "name": "NCS-55A1-24H",
+        "manufacturer": "Cisco"
+      },
+      "ne_role": "ma",
+      "site": {
+        "id": 161,
+        "name": "YKYOR"
+      },
+      "status": "active",
+      "tenant": 1,
+      "domains": [
+        "metro"
+      ],
+      "atg": 2,
+      "dtg": null,
+      "serial": "FOC474131039",
+      "software_version": "7.9.2",
+      "created": "2024-03-01T09:00:00Z",
+      "last_updated": "2026-12-01T03:12:44Z"
+    },
+    {
+      "id": 20063,
+      "name": "ma2.huhul",
+      "hostname": "ma2.huhul",
+      "ne_type": {
+        "name": "NCS-55A1-24H",
+        "manufacturer": "Cisco"
+      },
+      "ne_role": "ma",
+      "site": {
+        "id": 162,
+        "name": "HUHUL"
+      },
+      "status": "active",
+      "tenant": 1,
+      "domains": [
+        "metro"
+      ],
+      "atg": 2,
+      "dtg": null,
+      "serial": "FOC577526727",
+      "software_version": "24.2.11",
+      "created": "2024-03-01T09:00:00Z",
+      "last_updated": "2026-12-01T03:12:44Z"
+    },
+    {
+      "id": 20064,
+      "name": "ma2.prpre",
+      "hostname": "ma2.prpre",
+      "ne_type": {
+        "name": "NCS-55A1-24H",
+        "manufacturer": "Cisco"
+      },
+      "ne_role": "ma",
+      "site": {
+        "id": 163,
+        "name": "PRPRE"
+      },
+      "status": "active",
+      "tenant": 1,
+      "domains": [
+        "metro"
+      ],
+      "atg": 2,
+      "dtg": null,
+      "serial": "FOC149433965",
+      "software_version": "7.9.2",
+      "created": "2024-03-01T09:00:00Z",
+      "last_updated": "2026-12-01T03:12:44Z"
+    },
+    {
+      "id": 20065,
+      "name": "ma3.prpre",
+      "hostname": "ma3.prpre",
+      "ne_type": {
+        "name": "NCS-57C3-MOD",
+        "manufacturer": "Cisco"
+      },
+      "ne_role": "ma",
+      "site": {
+        "id": 163,
+        "name": "PRPRE"
+      },
+      "status": "active",
+      "tenant": 1,
+      "domains": [
+        "metro"
+      ],
+      "atg": 2,
+      "dtg": null,
+      "serial": "FOC670906714",
+      "software_version": "7.9.2",
+      "created": "2024-03-01T09:00:00Z",
+      "last_updated": "2026-12-01T03:12:44Z"
+    },
+    {
+      "id": 20066,
+      "name": "ma2.bpbla",
+      "hostname": "ma2.bpbla",
+      "ne_type": {
+        "name": "NCS-55A1-24H",
+        "manufacturer": "Cisco"
+      },
+      "ne_role": "ma",
+      "site": {
+        "id": 164,
+        "name": "BPBLA"
+      },
+      "status": "active",
+      "tenant": 1,
+      "domains": [
+        "metro"
+      ],
+      "atg": 2,
+      "dtg": null,
+      "serial": "FOC899879528",
+      "software_version": "7.9.2",
+      "created": "2024-03-01T09:00:00Z",
+      "last_updated": "2026-12-01T03:12:44Z"
+    },
+    {
+      "id": 20067,
+      "name": "ma2.chche",
+      "hostname": "ma2.chche",
+      "ne_type": {
+        "name": "NCS-55A1-24H",
+        "manufacturer": "Cisco"
+      },
+      "ne_role": "ma",
+      "site": {
+        "id": 165,
+        "name": "CHCHE"
+      },
+      "status": "active",
+      "tenant": 1,
+      "domains": [
+        "metro"
+      ],
+      "atg": 2,
+      "dtg": null,
+      "serial": "FOC905876094",
+      "software_version": "7.11.2",
+      "created": "2024-03-01T09:00:00Z",
+      "last_updated": "2026-12-01T03:12:44Z"
+    },
+    {
+      "id": 20068,
+      "name": "ma2.cwcre",
+      "hostname": "ma2.cwcre",
+      "ne_type": {
+        "name": "NCS-55A1-24H",
+        "manufacturer": "Cisco"
+      },
+      "ne_role": "ma",
+      "site": {
+        "id": 166,
+        "name": "CWCRE"
+      },
+      "status": "active",
+      "tenant": 1,
+      "domains": [
+        "metro"
+      ],
+      "atg": 2,
+      "dtg": null,
+      "serial": "FOC378882247",
+      "software_version": "7.9.2",
+      "created": "2024-03-01T09:00:00Z",
+      "last_updated": "2026-12-01T03:12:44Z"
+    },
+    {
+      "id": 20069,
+      "name": "ma2.snswi",
+      "hostname": "ma2.snswi",
+      "ne_type": {
+        "name": "NCS-55A1-24H",
+        "manufacturer": "Cisco"
+      },
+      "ne_role": "ma",
+      "site": {
+        "id": 167,
+        "name": "SNSWI"
+      },
+      "status": "active",
+      "tenant": 1,
+      "domains": [
+        "metro"
+      ],
+      "atg": 2,
+      "dtg": null,
+      "serial": "FOC975235791",
+      "software_version": "7.11.2",
+      "created": "2024-03-01T09:00:00Z",
+      "last_updated": "2026-12-01T03:12:44Z"
+    },
+    {
+      "id": 20070,
+      "name": "ma2.glglo",
+      "hostname": "ma2.glglo",
+      "ne_type": {
+        "name": "NCS-55A1-24H",
+        "manufacturer": "Cisco"
+      },
+      "ne_role": "ma",
+      "site": {
+        "id": 168,
+        "name": "GLGLO"
+      },
+      "status": "active",
+      "tenant": 1,
+      "domains": [
+        "metro"
+      ],
+      "atg": 2,
+      "dtg": null,
+      "serial": "FOC104742899",
+      "software_version": "7.9.2",
+      "created": "2024-03-01T09:00:00Z",
+      "last_updated": "2026-12-01T03:12:44Z"
+    },
+    {
+      "id": 20071,
+      "name": "ta0.thlon",
+      "hostname": "ta0.thlon",
+      "ne_type": {
+        "name": "NCS-5508",
+        "manufacturer": "Cisco"
+      },
+      "ne_role": "ta",
+      "site": {
+        "id": 101,
+        "name": "THLON"
+      },
+      "status": "active",
+      "tenant": 1,
+      "domains": [
+        "pop"
+      ],
+      "atg": 2,
+      "dtg": null,
+      "serial": "FOC632770185",
+      "software_version": "7.11.2",
+      "created": "2024-03-01T09:00:00Z",
+      "last_updated": "2026-12-01T03:12:44Z"
+    },
+    {
+      "id": 20072,
+      "name": "bng0.thlon",
+      "hostname": "bng0.thlon",
+      "ne_type": {
+        "name": "ASR-9906",
+        "manufacturer": "Cisco"
+      },
+      "ne_role": "bng",
+      "site": {
+        "id": 101,
+        "name": "THLON"
+      },
+      "status": "active",
+      "tenant": 1,
+      "domains": [
+        "pop"
+      ],
+      "atg": 2,
+      "dtg": null,
+      "serial": "FOC736504879",
+      "software_version": "7.9.2",
+      "created": "2024-03-01T09:00:00Z",
+      "last_updated": "2026-12-01T03:12:44Z"
+    },
+    {
+      "id": 20073,
+      "name": "pr0.thlon",
+      "hostname": "pr0.thlon",
+      "ne_type": {
+        "name": "8201-32FH",
+        "manufacturer": "Cisco"
+      },
+      "ne_role": "pr",
+      "site": {
+        "id": 101,
+        "name": "THLON"
+      },
+      "status": "active",
+      "tenant": 1,
+      "domains": [
+        "pop"
+      ],
+      "atg": 2,
+      "dtg": null,
+      "serial": "FOC344222835",
+      "software_version": "7.11.2",
+      "created": "2024-03-01T09:00:00Z",
+      "last_updated": "2026-12-01T03:12:44Z"
+    },
+    {
+      "id": 20074,
+      "name": "ta1.thlon",
+      "hostname": "ta1.thlon",
+      "ne_type": {
+        "name": "NCS-5508",
+        "manufacturer": "Cisco"
+      },
+      "ne_role": "ta",
+      "site": {
+        "id": 101,
+        "name": "THLON"
+      },
+      "status": "active",
+      "tenant": 1,
+      "domains": [
+        "pop"
+      ],
+      "atg": 2,
+      "dtg": null,
+      "serial": "FOC841921349",
+      "software_version": "24.2.11",
+      "created": "2024-03-01T09:00:00Z",
+      "last_updated": "2026-12-01T03:12:44Z"
+    },
+    {
+      "id": 20075,
+      "name": "bng1.thlon",
+      "hostname": "bng1.thlon",
+      "ne_type": {
+        "name": "ASR-9906",
+        "manufacturer": "Cisco"
+      },
+      "ne_role": "bng",
+      "site": {
+        "id": 101,
+        "name": "THLON"
+      },
+      "status": "active",
+      "tenant": 1,
+      "domains": [
+        "pop"
+      ],
+      "atg": 2,
+      "dtg": null,
+      "serial": "FOC786391737",
+      "software_version": "24.2.11",
+      "created": "2024-03-01T09:00:00Z",
+      "last_updated": "2026-12-01T03:12:44Z"
+    },
+    {
+      "id": 20076,
+      "name": "pr1.thlon",
+      "hostname": "pr1.thlon",
+      "ne_type": {
+        "name": "8201-32FH",
+        "manufacturer": "Cisco"
+      },
+      "ne_role": "pr",
+      "site": {
+        "id": 101,
+        "name": "THLON"
+      },
+      "status": "active",
+      "tenant": 1,
+      "domains": [
+        "pop"
+      ],
+      "atg": 2,
+      "dtg": null,
+      "serial": "FOC887074850",
+      "software_version": "7.11.2",
+      "created": "2024-03-01T09:00:00Z",
+      "last_updated": "2026-12-01T03:12:44Z"
+    },
+    {
+      "id": 20077,
+      "name": "ar0-ws.thlon",
+      "hostname": "ar0-ws.thlon",
+      "ne_type": {
+        "name": "7750-SR-7s",
+        "manufacturer": "Nokia"
+      },
+      "ne_role": "ar-ws",
+      "site": {
+        "id": 101,
+        "name": "THLON"
+      },
+      "status": "active",
+      "tenant": 1,
+      "domains": [
+        "pop"
+      ],
+      "atg": 2,
+      "dtg": null,
+      "serial": "FOC614653026",
+      "software_version": "24.3.R1",
+      "created": "2024-03-01T09:00:00Z",
+      "last_updated": "2026-12-01T03:12:44Z"
+    },
+    {
+      "id": 20078,
+      "name": "ta0.bllon",
+      "hostname": "ta0.bllon",
+      "ne_type": {
+        "name": "NCS-5508",
+        "manufacturer": "Cisco"
+      },
+      "ne_role": "ta",
+      "site": {
+        "id": 102,
+        "name": "BLLON"
+      },
+      "status": "active",
+      "tenant": 1,
+      "domains": [
+        "pop"
+      ],
+      "atg": 2,
+      "dtg": null,
+      "serial": "FOC329688223",
+      "software_version": "7.11.2",
+      "created": "2024-03-01T09:00:00Z",
+      "last_updated": "2026-12-01T03:12:44Z"
+    },
+    {
+      "id": 20079,
+      "name": "bng0.bllon",
+      "hostname": "bng0.bllon",
+      "ne_type": {
+        "name": "ASR-9906",
+        "manufacturer": "Cisco"
+      },
+      "ne_role": "bng",
+      "site": {
+        "id": 102,
+        "name": "BLLON"
+      },
+      "status": "active",
+      "tenant": 1,
+      "domains": [
+        "pop"
+      ],
+      "atg": 2,
+      "dtg": null,
+      "serial": "FOC990212183",
+      "software_version": "24.2.11",
+      "created": "2024-03-01T09:00:00Z",
+      "last_updated": "2026-12-01T03:12:44Z"
+    },
+    {
+      "id": 20080,
+      "name": "pr0.bllon",
+      "hostname": "pr0.bllon",
+      "ne_type": {
+        "name": "8201-32FH",
+        "manufacturer": "Cisco"
+      },
+      "ne_role": "pr",
+      "site": {
+        "id": 102,
+        "name": "BLLON"
+      },
+      "status": "active",
+      "tenant": 1,
+      "domains": [
+        "pop"
+      ],
+      "atg": 2,
+      "dtg": null,
+      "serial": "FOC546592855",
+      "software_version": "24.2.11",
+      "created": "2024-03-01T09:00:00Z",
+      "last_updated": "2026-12-01T03:12:44Z"
+    },
+    {
+      "id": 20081,
+      "name": "ta1.bllon",
+      "hostname": "ta1.bllon",
+      "ne_type": {
+        "name": "NCS-5508",
+        "manufacturer": "Cisco"
+      },
+      "ne_role": "ta",
+      "site": {
+        "id": 102,
+        "name": "BLLON"
+      },
+      "status": "active",
+      "tenant": 1,
+      "domains": [
+        "pop"
+      ],
+      "atg": 2,
+      "dtg": null,
+      "serial": "FOC976199867",
+      "software_version": "24.2.11",
+      "created": "2024-03-01T09:00:00Z",
+      "last_updated": "2026-12-01T03:12:44Z"
+    },
+    {
+      "id": 20082,
+      "name": "bng1.bllon",
+      "hostname": "bng1.bllon",
+      "ne_type": {
+        "name": "ASR-9906",
+        "manufacturer": "Cisco"
+      },
+      "ne_role": "bng",
+      "site": {
+        "id": 102,
+        "name": "BLLON"
+      },
+      "status": "active",
+      "tenant": 1,
+      "domains": [
+        "pop"
+      ],
+      "atg": 2,
+      "dtg": null,
+      "serial": "FOC943613442",
+      "software_version": "7.11.2",
+      "created": "2024-03-01T09:00:00Z",
+      "last_updated": "2026-12-01T03:12:44Z"
+    },
+    {
+      "id": 20083,
+      "name": "pr1.bllon",
+      "hostname": "pr1.bllon",
+      "ne_type": {
+        "name": "8201-32FH",
+        "manufacturer": "Cisco"
+      },
+      "ne_role": "pr",
+      "site": {
+        "id": 102,
+        "name": "BLLON"
+      },
+      "status": "active",
+      "tenant": 1,
+      "domains": [
+        "pop"
+      ],
+      "atg": 2,
+      "dtg": null,
+      "serial": "FOC829754105",
+      "software_version": "7.9.2",
+      "created": "2024-03-01T09:00:00Z",
+      "last_updated": "2026-12-01T03:12:44Z"
+    },
+    {
+      "id": 20084,
+      "name": "ar0-ws.bllon",
+      "hostname": "ar0-ws.bllon",
+      "ne_type": {
+        "name": "7750-SR-7s",
+        "manufacturer": "Nokia"
+      },
+      "ne_role": "ar-ws",
+      "site": {
+        "id": 102,
+        "name": "BLLON"
+      },
+      "status": "active",
+      "tenant": 1,
+      "domains": [
+        "pop"
+      ],
+      "atg": 2,
+      "dtg": null,
+      "serial": "FOC822895438",
+      "software_version": "24.3.R1",
+      "created": "2024-03-01T09:00:00Z",
+      "last_updated": "2026-12-01T03:12:44Z"
+    },
+    {
+      "id": 20085,
+      "name": "ta0.eqmnc",
+      "hostname": "ta0.eqmnc",
+      "ne_type": {
+        "name": "NCS-5508",
+        "manufacturer": "Cisco"
+      },
+      "ne_role": "ta",
+      "site": {
+        "id": 103,
+        "name": "EQMNC"
+      },
+      "status": "active",
+      "tenant": 1,
+      "domains": [
+        "pop"
+      ],
+      "atg": 2,
+      "dtg": null,
+      "serial": "FOC659233893",
+      "software_version": "7.11.2",
+      "created": "2024-03-01T09:00:00Z",
+      "last_updated": "2026-12-01T03:12:44Z"
+    },
+    {
+      "id": 20086,
+      "name": "bng0.eqmnc",
+      "hostname": "bng0.eqmnc",
+      "ne_type": {
+        "name": "ASR-9906",
+        "manufacturer": "Cisco"
+      },
+      "ne_role": "bng",
+      "site": {
+        "id": 103,
+        "name": "EQMNC"
+      },
+      "status": "active",
+      "tenant": 1,
+      "domains": [
+        "pop"
+      ],
+      "atg": 2,
+      "dtg": null,
+      "serial": "FOC185680063",
+      "software_version": "7.11.2",
+      "created": "2024-03-01T09:00:00Z",
+      "last_updated": "2026-12-01T03:12:44Z"
+    },
+    {
+      "id": 20087,
+      "name": "pr0.eqmnc",
+      "hostname": "pr0.eqmnc",
+      "ne_type": {
+        "name": "8201-32FH",
+        "manufacturer": "Cisco"
+      },
+      "ne_role": "pr",
+      "site": {
+        "id": 103,
+        "name": "EQMNC"
+      },
+      "status": "active",
+      "tenant": 1,
+      "domains": [
+        "pop"
+      ],
+      "atg": 2,
+      "dtg": null,
+      "serial": "FOC335278086",
+      "software_version": "7.9.2",
+      "created": "2024-03-01T09:00:00Z",
+      "last_updated": "2026-12-01T03:12:44Z"
+    },
+    {
+      "id": 20088,
+      "name": "ta1.eqmnc",
+      "hostname": "ta1.eqmnc",
+      "ne_type": {
+        "name": "NCS-5508",
+        "manufacturer": "Cisco"
+      },
+      "ne_role": "ta",
+      "site": {
+        "id": 103,
+        "name": "EQMNC"
+      },
+      "status": "active",
+      "tenant": 1,
+      "domains": [
+        "pop"
+      ],
+      "atg": 2,
+      "dtg": null,
+      "serial": "FOC331523479",
+      "software_version": "24.2.11",
+      "created": "2024-03-01T09:00:00Z",
+      "last_updated": "2026-12-01T03:12:44Z"
+    },
+    {
+      "id": 20089,
+      "name": "bng1.eqmnc",
+      "hostname": "bng1.eqmnc",
+      "ne_type": {
+        "name": "ASR-9906",
+        "manufacturer": "Cisco"
+      },
+      "ne_role": "bng",
+      "site": {
+        "id": 103,
+        "name": "EQMNC"
+      },
+      "status": "active",
+      "tenant": 1,
+      "domains": [
+        "pop"
+      ],
+      "atg": 2,
+      "dtg": null,
+      "serial": "FOC643506450",
+      "software_version": "24.2.11",
+      "created": "2024-03-01T09:00:00Z",
+      "last_updated": "2026-12-01T03:12:44Z"
+    },
+    {
+      "id": 20090,
+      "name": "pr1.eqmnc",
+      "hostname": "pr1.eqmnc",
+      "ne_type": {
+        "name": "8201-32FH",
+        "manufacturer": "Cisco"
+      },
+      "ne_role": "pr",
+      "site": {
+        "id": 103,
+        "name": "EQMNC"
+      },
+      "status": "active",
+      "tenant": 1,
+      "domains": [
+        "pop"
+      ],
+      "atg": 2,
+      "dtg": null,
+      "serial": "FOC153930296",
+      "software_version": "7.11.2",
+      "created": "2024-03-01T09:00:00Z",
+      "last_updated": "2026-12-01T03:12:44Z"
+    },
+    {
+      "id": 20091,
+      "name": "ar0-ws.eqmnc",
+      "hostname": "ar0-ws.eqmnc",
+      "ne_type": {
+        "name": "7750-SR-7s",
+        "manufacturer": "Nokia"
+      },
+      "ne_role": "ar-ws",
+      "site": {
+        "id": 103,
+        "name": "EQMNC"
+      },
+      "status": "active",
+      "tenant": 1,
+      "domains": [
+        "pop"
+      ],
+      "atg": 2,
+      "dtg": null,
+      "serial": "FOC958785421",
+      "software_version": "24.3.R1",
+      "created": "2024-03-01T09:00:00Z",
+      "last_updated": "2026-12-01T03:12:44Z"
+    },
+    {
+      "id": 20092,
+      "name": "ta0.tcbir",
+      "hostname": "ta0.tcbir",
+      "ne_type": {
+        "name": "NCS-5508",
+        "manufacturer": "Cisco"
+      },
+      "ne_role": "ta",
+      "site": {
+        "id": 104,
+        "name": "TCBIR"
+      },
+      "status": "active",
+      "tenant": 1,
+      "domains": [
+        "pop"
+      ],
+      "atg": 2,
+      "dtg": null,
+      "serial": "FOC565495864",
+      "software_version": "7.9.2",
+      "created": "2024-03-01T09:00:00Z",
+      "last_updated": "2026-12-01T03:12:44Z"
+    },
+    {
+      "id": 20093,
+      "name": "bng0.tcbir",
+      "hostname": "bng0.tcbir",
+      "ne_type": {
+        "name": "ASR-9906",
+        "manufacturer": "Cisco"
+      },
+      "ne_role": "bng",
+      "site": {
+        "id": 104,
+        "name": "TCBIR"
+      },
+      "status": "active",
+      "tenant": 1,
+      "domains": [
+        "pop"
+      ],
+      "atg": 2,
+      "dtg": null,
+      "serial": "FOC562828677",
+      "software_version": "7.11.2",
+      "created": "2024-03-01T09:00:00Z",
+      "last_updated": "2026-12-01T03:12:44Z"
+    },
+    {
+      "id": 20094,
+      "name": "pr0.tcbir",
+      "hostname": "pr0.tcbir",
+      "ne_type": {
+        "name": "8201-32FH",
+        "manufacturer": "Cisco"
+      },
+      "ne_role": "pr",
+      "site": {
+        "id": 104,
+        "name": "TCBIR"
+      },
+      "status": "active",
+      "tenant": 1,
+      "domains": [
+        "pop"
+      ],
+      "atg": 2,
+      "dtg": null,
+      "serial": "FOC867852724",
+      "software_version": "24.2.11",
+      "created": "2024-03-01T09:00:00Z",
+      "last_updated": "2026-12-01T03:12:44Z"
+    },
+    {
+      "id": 20095,
+      "name": "ta1.tcbir",
+      "hostname": "ta1.tcbir",
+      "ne_type": {
+        "name": "NCS-5508",
+        "manufacturer": "Cisco"
+      },
+      "ne_role": "ta",
+      "site": {
+        "id": 104,
+        "name": "TCBIR"
+      },
+      "status": "active",
+      "tenant": 1,
+      "domains": [
+        "pop"
+      ],
+      "atg": 2,
+      "dtg": null,
+      "serial": "FOC235397149",
+      "software_version": "24.2.11",
+      "created": "2024-03-01T09:00:00Z",
+      "last_updated": "2026-12-01T03:12:44Z"
+    },
+    {
+      "id": 20096,
+      "name": "bng1.tcbir",
+      "hostname": "bng1.tcbir",
+      "ne_type": {
+        "name": "ASR-9906",
+        "manufacturer": "Cisco"
+      },
+      "ne_role": "bng",
+      "site": {
+        "id": 104,
+        "name": "TCBIR"
+      },
+      "status": "active",
+      "tenant": 1,
+      "domains": [
+        "pop"
+      ],
+      "atg": 2,
+      "dtg": null,
+      "serial": "FOC333435774",
+      "software_version": "7.9.2",
+      "created": "2024-03-01T09:00:00Z",
+      "last_updated": "2026-12-01T03:12:44Z"
+    },
+    {
+      "id": 20097,
+      "name": "pr1.tcbir",
+      "hostname": "pr1.tcbir",
+      "ne_type": {
+        "name": "8201-32FH",
+        "manufacturer": "Cisco"
+      },
+      "ne_role": "pr",
+      "site": {
+        "id": 104,
+        "name": "TCBIR"
+      },
+      "status": "active",
+      "tenant": 1,
+      "domains": [
+        "pop"
+      ],
+      "atg": 2,
+      "dtg": null,
+      "serial": "FOC263196446",
+      "software_version": "7.9.2",
+      "created": "2024-03-01T09:00:00Z",
+      "last_updated": "2026-12-01T03:12:44Z"
+    },
+    {
+      "id": 20098,
+      "name": "ar0-ws.tcbir",
+      "hostname": "ar0-ws.tcbir",
+      "ne_type": {
+        "name": "7750-SR-7s",
+        "manufacturer": "Nokia"
+      },
+      "ne_role": "ar-ws",
+      "site": {
+        "id": 104,
+        "name": "TCBIR"
+      },
+      "status": "active",
+      "tenant": 1,
+      "domains": [
+        "pop"
+      ],
+      "atg": 2,
+      "dtg": null,
+      "serial": "FOC432935393",
+      "software_version": "24.3.R1",
+      "created": "2024-03-01T09:00:00Z",
+      "last_updated": "2026-12-01T03:12:44Z"
+    },
+    {
+      "id": 20099,
+      "name": "ta0.pledi",
+      "hostname": "ta0.pledi",
+      "ne_type": {
+        "name": "NCS-5508",
+        "manufacturer": "Cisco"
+      },
+      "ne_role": "ta",
+      "site": {
+        "id": 105,
+        "name": "PLEDI"
+      },
+      "status": "active",
+      "tenant": 1,
+      "domains": [
+        "pop"
+      ],
+      "atg": 2,
+      "dtg": null,
+      "serial": "FOC676341255",
+      "software_version": "24.2.11",
+      "created": "2024-03-01T09:00:00Z",
+      "last_updated": "2026-12-01T03:12:44Z"
+    },
+    {
+      "id": 20100,
+      "name": "bng0.pledi",
+      "hostname": "bng0.pledi",
+      "ne_type": {
+        "name": "ASR-9906",
+        "manufacturer": "Cisco"
+      },
+      "ne_role": "bng",
+      "site": {
+        "id": 105,
+        "name": "PLEDI"
+      },
+      "status": "active",
+      "tenant": 1,
+      "domains": [
+        "pop"
+      ],
+      "atg": 2,
+      "dtg": null,
+      "serial": "FOC875784448",
+      "software_version": "7.11.2",
+      "created": "2024-03-01T09:00:00Z",
+      "last_updated": "2026-12-01T03:12:44Z"
+    },
+    {
+      "id": 20101,
+      "name": "pr0.pledi",
+      "hostname": "pr0.pledi",
+      "ne_type": {
+        "name": "8201-32FH",
+        "manufacturer": "Cisco"
+      },
+      "ne_role": "pr",
+      "site": {
+        "id": 105,
+        "name": "PLEDI"
+      },
+      "status": "active",
+      "tenant": 1,
+      "domains": [
+        "pop"
+      ],
+      "atg": 2,
+      "dtg": null,
+      "serial": "FOC729418655",
+      "software_version": "7.11.2",
+      "created": "2024-03-01T09:00:00Z",
+      "last_updated": "2026-12-01T03:12:44Z"
+    },
+    {
+      "id": 20102,
+      "name": "ta1.pledi",
+      "hostname": "ta1.pledi",
+      "ne_type": {
+        "name": "NCS-5508",
+        "manufacturer": "Cisco"
+      },
+      "ne_role": "ta",
+      "site": {
+        "id": 105,
+        "name": "PLEDI"
+      },
+      "status": "active",
+      "tenant": 1,
+      "domains": [
+        "pop"
+      ],
+      "atg": 2,
+      "dtg": null,
+      "serial": "FOC522596498",
+      "software_version": "24.2.11",
+      "created": "2024-03-01T09:00:00Z",
+      "last_updated": "2026-12-01T03:12:44Z"
+    },
+    {
+      "id": 20103,
+      "name": "bng1.pledi",
+      "hostname": "bng1.pledi",
+      "ne_type": {
+        "name": "ASR-9906",
+        "manufacturer": "Cisco"
+      },
+      "ne_role": "bng",
+      "site": {
+        "id": 105,
+        "name": "PLEDI"
+      },
+      "status": "active",
+      "tenant": 1,
+      "domains": [
+        "pop"
+      ],
+      "atg": 2,
+      "dtg": null,
+      "serial": "FOC421564582",
+      "software_version": "7.9.2",
+      "created": "2024-03-01T09:00:00Z",
+      "last_updated": "2026-12-01T03:12:44Z"
+    },
+    {
+      "id": 20104,
+      "name": "pr1.pledi",
+      "hostname": "pr1.pledi",
+      "ne_type": {
+        "name": "8201-32FH",
+        "manufacturer": "Cisco"
+      },
+      "ne_role": "pr",
+      "site": {
+        "id": 105,
+        "name": "PLEDI"
+      },
+      "status": "active",
+      "tenant": 1,
+      "domains": [
+        "pop"
+      ],
+      "atg": 2,
+      "dtg": null,
+      "serial": "FOC255775478",
+      "software_version": "7.9.2",
+      "created": "2024-03-01T09:00:00Z",
+      "last_updated": "2026-12-01T03:12:44Z"
+    },
+    {
+      "id": 20105,
+      "name": "ar0-ws.pledi",
+      "hostname": "ar0-ws.pledi",
+      "ne_type": {
+        "name": "7750-SR-7s",
+        "manufacturer": "Nokia"
+      },
+      "ne_role": "ar-ws",
+      "site": {
+        "id": 105,
+        "name": "PLEDI"
+      },
+      "status": "active",
+      "tenant": 1,
+      "domains": [
+        "pop"
+      ],
+      "atg": 2,
+      "dtg": null,
+      "serial": "FOC238745190",
+      "software_version": "24.3.R1",
+      "created": "2024-03-01T09:00:00Z",
+      "last_updated": "2026-12-01T03:12:44Z"
+    },
+    {
+      "id": 20106,
+      "name": "ta0.brbri",
+      "hostname": "ta0.brbri",
+      "ne_type": {
+        "name": "NCS-5508",
+        "manufacturer": "Cisco"
+      },
+      "ne_role": "ta",
+      "site": {
+        "id": 106,
+        "name": "BRBRI"
+      },
+      "status": "active",
+      "tenant": 1,
+      "domains": [
+        "pop"
+      ],
+      "atg": 2,
+      "dtg": null,
+      "serial": "FOC848101751",
+      "software_version": "24.2.11",
+      "created": "2024-03-01T09:00:00Z",
+      "last_updated": "2026-12-01T03:12:44Z"
+    },
+    {
+      "id": 20107,
+      "name": "bng0.brbri",
+      "hostname": "bng0.brbri",
+      "ne_type": {
+        "name": "ASR-9906",
+        "manufacturer": "Cisco"
+      },
+      "ne_role": "bng",
+      "site": {
+        "id": 106,
+        "name": "BRBRI"
+      },
+      "status": "active",
+      "tenant": 1,
+      "domains": [
+        "pop"
+      ],
+      "atg": 2,
+      "dtg": null,
+      "serial": "FOC912730106",
+      "software_version": "7.11.2",
+      "created": "2024-03-01T09:00:00Z",
+      "last_updated": "2026-12-01T03:12:44Z"
+    },
+    {
+      "id": 20108,
+      "name": "pr0.brbri",
+      "hostname": "pr0.brbri",
+      "ne_type": {
+        "name": "8201-32FH",
+        "manufacturer": "Cisco"
+      },
+      "ne_role": "pr",
+      "site": {
+        "id": 106,
+        "name": "BRBRI"
+      },
+      "status": "active",
+      "tenant": 1,
+      "domains": [
+        "pop"
+      ],
+      "atg": 2,
+      "dtg": null,
+      "serial": "FOC258395526",
+      "software_version": "7.9.2",
+      "created": "2024-03-01T09:00:00Z",
+      "last_updated": "2026-12-01T03:12:44Z"
+    },
+    {
+      "id": 20109,
+      "name": "ta1.brbri",
+      "hostname": "ta1.brbri",
+      "ne_type": {
+        "name": "NCS-5508",
+        "manufacturer": "Cisco"
+      },
+      "ne_role": "ta",
+      "site": {
+        "id": 106,
+        "name": "BRBRI"
+      },
+      "status": "active",
+      "tenant": 1,
+      "domains": [
+        "pop"
+      ],
+      "atg": 2,
+      "dtg": null,
+      "serial": "FOC181443423",
+      "software_version": "7.9.2",
+      "created": "2024-03-01T09:00:00Z",
+      "last_updated": "2026-12-01T03:12:44Z"
+    },
+    {
+      "id": 20110,
+      "name": "bng1.brbri",
+      "hostname": "bng1.brbri",
+      "ne_type": {
+        "name": "ASR-9906",
+        "manufacturer": "Cisco"
+      },
+      "ne_role": "bng",
+      "site": {
+        "id": 106,
+        "name": "BRBRI"
+      },
+      "status": "active",
+      "tenant": 1,
+      "domains": [
+        "pop"
+      ],
+      "atg": 2,
+      "dtg": null,
+      "serial": "FOC878114968",
+      "software_version": "7.9.2",
+      "created": "2024-03-01T09:00:00Z",
+      "last_updated": "2026-12-01T03:12:44Z"
+    },
+    {
+      "id": 20111,
+      "name": "pr1.brbri",
+      "hostname": "pr1.brbri",
+      "ne_type": {
+        "name": "8201-32FH",
+        "manufacturer": "Cisco"
+      },
+      "ne_role": "pr",
+      "site": {
+        "id": 106,
+        "name": "BRBRI"
+      },
+      "status": "active",
+      "tenant": 1,
+      "domains": [
+        "pop"
+      ],
+      "atg": 2,
+      "dtg": null,
+      "serial": "FOC958730045",
+      "software_version": "24.2.11",
+      "created": "2024-03-01T09:00:00Z",
+      "last_updated": "2026-12-01T03:12:44Z"
+    },
+    {
+      "id": 20112,
+      "name": "ar0-ws.brbri",
+      "hostname": "ar0-ws.brbri",
+      "ne_type": {
+        "name": "7750-SR-7s",
+        "manufacturer": "Nokia"
+      },
+      "ne_role": "ar-ws",
+      "site": {
+        "id": 106,
+        "name": "BRBRI"
+      },
+      "status": "active",
+      "tenant": 1,
+      "domains": [
+        "pop"
+      ],
+      "atg": 2,
+      "dtg": null,
+      "serial": "FOC358747187",
+      "software_version": "24.3.R1",
+      "created": "2024-03-01T09:00:00Z",
+      "last_updated": "2026-12-01T03:12:44Z"
+    },
+    {
+      "id": 20113,
+      "name": "ta0.ldlee",
+      "hostname": "ta0.ldlee",
+      "ne_type": {
+        "name": "NCS-5508",
+        "manufacturer": "Cisco"
+      },
+      "ne_role": "ta",
+      "site": {
+        "id": 107,
+        "name": "LDLEE"
+      },
+      "status": "active",
+      "tenant": 1,
+      "domains": [
+        "pop"
+      ],
+      "atg": 2,
+      "dtg": null,
+      "serial": "FOC152254828",
+      "software_version": "24.2.11",
+      "created": "2024-03-01T09:00:00Z",
+      "last_updated": "2026-12-01T03:12:44Z"
+    },
+    {
+      "id": 20114,
+      "name": "bng0.ldlee",
+      "hostname": "bng0.ldlee",
+      "ne_type": {
+        "name": "ASR-9906",
+        "manufacturer": "Cisco"
+      },
+      "ne_role": "bng",
+      "site": {
+        "id": 107,
+        "name": "LDLEE"
+      },
+      "status": "active",
+      "tenant": 1,
+      "domains": [
+        "pop"
+      ],
+      "atg": 2,
+      "dtg": null,
+      "serial": "FOC299382468",
+      "software_version": "7.11.2",
+      "created": "2024-03-01T09:00:00Z",
+      "last_updated": "2026-12-01T03:12:44Z"
+    },
+    {
+      "id": 20115,
+      "name": "pr0.ldlee",
+      "hostname": "pr0.ldlee",
+      "ne_type": {
+        "name": "8201-32FH",
+        "manufacturer": "Cisco"
+      },
+      "ne_role": "pr",
+      "site": {
+        "id": 107,
+        "name": "LDLEE"
+      },
+      "status": "active",
+      "tenant": 1,
+      "domains": [
+        "pop"
+      ],
+      "atg": 2,
+      "dtg": null,
+      "serial": "FOC525705995",
+      "software_version": "7.11.2",
+      "created": "2024-03-01T09:00:00Z",
+      "last_updated": "2026-12-01T03:12:44Z"
+    },
+    {
+      "id": 20116,
+      "name": "ta1.ldlee",
+      "hostname": "ta1.ldlee",
+      "ne_type": {
+        "name": "NCS-5508",
+        "manufacturer": "Cisco"
+      },
+      "ne_role": "ta",
+      "site": {
+        "id": 107,
+        "name": "LDLEE"
+      },
+      "status": "active",
+      "tenant": 1,
+      "domains": [
+        "pop"
+      ],
+      "atg": 2,
+      "dtg": null,
+      "serial": "FOC216728929",
+      "software_version": "24.2.11",
+      "created": "2024-03-01T09:00:00Z",
+      "last_updated": "2026-12-01T03:12:44Z"
+    },
+    {
+      "id": 20117,
+      "name": "bng1.ldlee",
+      "hostname": "bng1.ldlee",
+      "ne_type": {
+        "name": "ASR-9906",
+        "manufacturer": "Cisco"
+      },
+      "ne_role": "bng",
+      "site": {
+        "id": 107,
+        "name": "LDLEE"
+      },
+      "status": "active",
+      "tenant": 1,
+      "domains": [
+        "pop"
+      ],
+      "atg": 2,
+      "dtg": null,
+      "serial": "FOC156328737",
+      "software_version": "7.9.2",
+      "created": "2024-03-01T09:00:00Z",
+      "last_updated": "2026-12-01T03:12:44Z"
+    },
+    {
+      "id": 20118,
+      "name": "pr1.ldlee",
+      "hostname": "pr1.ldlee",
+      "ne_type": {
+        "name": "8201-32FH",
+        "manufacturer": "Cisco"
+      },
+      "ne_role": "pr",
+      "site": {
+        "id": 107,
+        "name": "LDLEE"
+      },
+      "status": "active",
+      "tenant": 1,
+      "domains": [
+        "pop"
+      ],
+      "atg": 2,
+      "dtg": null,
+      "serial": "FOC246134660",
+      "software_version": "24.2.11",
+      "created": "2024-03-01T09:00:00Z",
+      "last_updated": "2026-12-01T03:12:44Z"
+    },
+    {
+      "id": 20119,
+      "name": "ar0-ws.ldlee",
+      "hostname": "ar0-ws.ldlee",
+      "ne_type": {
+        "name": "7750-SR-7s",
+        "manufacturer": "Nokia"
+      },
+      "ne_role": "ar-ws",
+      "site": {
+        "id": 107,
+        "name": "LDLEE"
+      },
+      "status": "active",
+      "tenant": 1,
+      "domains": [
+        "pop"
+      ],
+      "atg": 2,
+      "dtg": null,
+      "serial": "FOC508995894",
+      "software_version": "24.3.R1",
+      "created": "2024-03-01T09:00:00Z",
+      "last_updated": "2026-12-01T03:12:44Z"
+    },
+    {
+      "id": 20120,
+      "name": "ta0.gsgla",
+      "hostname": "ta0.gsgla",
+      "ne_type": {
+        "name": "NCS-5508",
+        "manufacturer": "Cisco"
+      },
+      "ne_role": "ta",
+      "site": {
+        "id": 108,
+        "name": "GSGLA"
+      },
+      "status": "active",
+      "tenant": 1,
+      "domains": [
+        "pop"
+      ],
+      "atg": 2,
+      "dtg": null,
+      "serial": "FOC838952742",
+      "software_version": "7.9.2",
+      "created": "2024-03-01T09:00:00Z",
+      "last_updated": "2026-12-01T03:12:44Z"
+    },
+    {
+      "id": 20121,
+      "name": "bng0.gsgla",
+      "hostname": "bng0.gsgla",
+      "ne_type": {
+        "name": "ASR-9906",
+        "manufacturer": "Cisco"
+      },
+      "ne_role": "bng",
+      "site": {
+        "id": 108,
+        "name": "GSGLA"
+      },
+      "status": "active",
+      "tenant": 1,
+      "domains": [
+        "pop"
+      ],
+      "atg": 2,
+      "dtg": null,
+      "serial": "FOC383276026",
+      "software_version": "24.2.11",
+      "created": "2024-03-01T09:00:00Z",
+      "last_updated": "2026-12-01T03:12:44Z"
+    },
+    {
+      "id": 20122,
+      "name": "pr0.gsgla",
+      "hostname": "pr0.gsgla",
+      "ne_type": {
+        "name": "8201-32FH",
+        "manufacturer": "Cisco"
+      },
+      "ne_role": "pr",
+      "site": {
+        "id": 108,
+        "name": "GSGLA"
+      },
+      "status": "active",
+      "tenant": 1,
+      "domains": [
+        "pop"
+      ],
+      "atg": 2,
+      "dtg": null,
+      "serial": "FOC400931730",
+      "software_version": "7.11.2",
+      "created": "2024-03-01T09:00:00Z",
+      "last_updated": "2026-12-01T03:12:44Z"
+    },
+    {
+      "id": 20123,
+      "name": "ta1.gsgla",
+      "hostname": "ta1.gsgla",
+      "ne_type": {
+        "name": "NCS-5508",
+        "manufacturer": "Cisco"
+      },
+      "ne_role": "ta",
+      "site": {
+        "id": 108,
+        "name": "GSGLA"
+      },
+      "status": "active",
+      "tenant": 1,
+      "domains": [
+        "pop"
+      ],
+      "atg": 2,
+      "dtg": null,
+      "serial": "FOC242497447",
+      "software_version": "7.9.2",
+      "created": "2024-03-01T09:00:00Z",
+      "last_updated": "2026-12-01T03:12:44Z"
+    },
+    {
+      "id": 20124,
+      "name": "bng1.gsgla",
+      "hostname": "bng1.gsgla",
+      "ne_type": {
+        "name": "ASR-9906",
+        "manufacturer": "Cisco"
+      },
+      "ne_role": "bng",
+      "site": {
+        "id": 108,
+        "name": "GSGLA"
+      },
+      "status": "active",
+      "tenant": 1,
+      "domains": [
+        "pop"
+      ],
+      "atg": 2,
+      "dtg": null,
+      "serial": "FOC220972496",
+      "software_version": "24.2.11",
+      "created": "2024-03-01T09:00:00Z",
+      "last_updated": "2026-12-01T03:12:44Z"
+    },
+    {
+      "id": 20125,
+      "name": "pr1.gsgla",
+      "hostname": "pr1.gsgla",
+      "ne_type": {
+        "name": "8201-32FH",
+        "manufacturer": "Cisco"
+      },
+      "ne_role": "pr",
+      "site": {
+        "id": 108,
+        "name": "GSGLA"
+      },
+      "status": "active",
+      "tenant": 1,
+      "domains": [
+        "pop"
+      ],
+      "atg": 2,
+      "dtg": null,
+      "serial": "FOC949634599",
+      "software_version": "24.2.11",
+      "created": "2024-03-01T09:00:00Z",
+      "last_updated": "2026-12-01T03:12:44Z"
+    },
+    {
+      "id": 20126,
+      "name": "ar0-ws.gsgla",
+      "hostname": "ar0-ws.gsgla",
+      "ne_type": {
+        "name": "7750-SR-7s",
+        "manufacturer": "Nokia"
+      },
+      "ne_role": "ar-ws",
+      "site": {
+        "id": 108,
+        "name": "GSGLA"
+      },
+      "status": "active",
+      "tenant": 1,
+      "domains": [
+        "pop"
+      ],
+      "atg": 2,
+      "dtg": null,
+      "serial": "FOC533093311",
+      "software_version": "24.3.R1",
+      "created": "2024-03-01T09:00:00Z",
+      "last_updated": "2026-12-01T03:12:44Z"
+    },
+    {
+      "id": 20127,
+      "name": "sc0.thlon",
+      "hostname": "sc0.thlon",
+      "ne_type": {
+        "name": "8812",
+        "manufacturer": "Cisco"
+      },
+      "ne_role": "sc",
+      "site": {
+        "id": 101,
+        "name": "THLON"
+      },
+      "status": "active",
+      "tenant": 1,
+      "domains": [
+        "supercore"
+      ],
+      "atg": 2,
+      "dtg": null,
+      "serial": "FOC264838353",
+      "software_version": "7.11.2",
+      "created": "2024-03-01T09:00:00Z",
+      "last_updated": "2026-12-01T03:12:44Z"
+    },
+    {
+      "id": 20128,
+      "name": "sc1.thlon",
+      "hostname": "sc1.thlon",
+      "ne_type": {
+        "name": "8812",
+        "manufacturer": "Cisco"
+      },
+      "ne_role": "sc",
+      "site": {
+        "id": 101,
+        "name": "THLON"
+      },
+      "status": "active",
+      "tenant": 1,
+      "domains": [
+        "supercore"
+      ],
+      "atg": 2,
+      "dtg": null,
+      "serial": "FOC211728024",
+      "software_version": "7.9.2",
+      "created": "2024-03-01T09:00:00Z",
+      "last_updated": "2026-12-01T03:12:44Z"
+    },
+    {
+      "id": 20129,
+      "name": "sc0.bllon",
+      "hostname": "sc0.bllon",
+      "ne_type": {
+        "name": "8812",
+        "manufacturer": "Cisco"
+      },
+      "ne_role": "sc",
+      "site": {
+        "id": 102,
+        "name": "BLLON"
+      },
+      "status": "active",
+      "tenant": 1,
+      "domains": [
+        "supercore"
+      ],
+      "atg": 2,
+      "dtg": null,
+      "serial": "FOC520455784",
+      "software_version": "24.2.11",
+      "created": "2024-03-01T09:00:00Z",
+      "last_updated": "2026-12-01T03:12:44Z"
+    },
+    {
+      "id": 20130,
+      "name": "sc1.bllon",
+      "hostname": "sc1.bllon",
+      "ne_type": {
+        "name": "8812",
+        "manufacturer": "Cisco"
+      },
+      "ne_role": "sc",
+      "site": {
+        "id": 102,
+        "name": "BLLON"
+      },
+      "status": "active",
+      "tenant": 1,
+      "domains": [
+        "supercore"
+      ],
+      "atg": 2,
+      "dtg": null,
+      "serial": "FOC174682779",
+      "software_version": "7.9.2",
+      "created": "2024-03-01T09:00:00Z",
+      "last_updated": "2026-12-01T03:12:44Z"
+    },
+    {
+      "id": 20131,
+      "name": "sc0.eqmnc",
+      "hostname": "sc0.eqmnc",
+      "ne_type": {
+        "name": "8812",
+        "manufacturer": "Cisco"
+      },
+      "ne_role": "sc",
+      "site": {
+        "id": 103,
+        "name": "EQMNC"
+      },
+      "status": "active",
+      "tenant": 1,
+      "domains": [
+        "supercore"
+      ],
+      "atg": 2,
+      "dtg": null,
+      "serial": "FOC374123266",
+      "software_version": "7.11.2",
+      "created": "2024-03-01T09:00:00Z",
+      "last_updated": "2026-12-01T03:12:44Z"
+    },
+    {
+      "id": 20132,
+      "name": "sc1.eqmnc",
+      "hostname": "sc1.eqmnc",
+      "ne_type": {
+        "name": "8812",
+        "manufacturer": "Cisco"
+      },
+      "ne_role": "sc",
+      "site": {
+        "id": 103,
+        "name": "EQMNC"
+      },
+      "status": "active",
+      "tenant": 1,
+      "domains": [
+        "supercore"
+      ],
+      "atg": 2,
+      "dtg": null,
+      "serial": "FOC114663145",
+      "software_version": "24.2.11",
+      "created": "2024-03-01T09:00:00Z",
+      "last_updated": "2026-12-01T03:12:44Z"
+    },
+    {
+      "id": 20133,
+      "name": "sc0.tcbir",
+      "hostname": "sc0.tcbir",
+      "ne_type": {
+        "name": "8812",
+        "manufacturer": "Cisco"
+      },
+      "ne_role": "sc",
+      "site": {
+        "id": 104,
+        "name": "TCBIR"
+      },
+      "status": "active",
+      "tenant": 1,
+      "domains": [
+        "supercore"
+      ],
+      "atg": 2,
+      "dtg": null,
+      "serial": "FOC668858761",
+      "software_version": "24.2.11",
+      "created": "2024-03-01T09:00:00Z",
+      "last_updated": "2026-12-01T03:12:44Z"
+    },
+    {
+      "id": 20134,
+      "name": "sc1.tcbir",
+      "hostname": "sc1.tcbir",
+      "ne_type": {
+        "name": "8812",
+        "manufacturer": "Cisco"
+      },
+      "ne_role": "sc",
+      "site": {
+        "id": 104,
+        "name": "TCBIR"
+      },
+      "status": "active",
+      "tenant": 1,
+      "domains": [
+        "supercore"
+      ],
+      "atg": 2,
+      "dtg": null,
+      "serial": "FOC743369090",
+      "software_version": "7.11.2",
+      "created": "2024-03-01T09:00:00Z",
+      "last_updated": "2026-12-01T03:12:44Z"
+    },
+    {
+      "id": 20135,
+      "name": "cda0.thlon",
+      "hostname": "cda0.thlon",
+      "ne_type": {
+        "name": "NCS-57B1-6D24",
+        "manufacturer": "Cisco"
+      },
+      "ne_role": "cdn-agg",
+      "site": {
+        "id": 101,
+        "name": "THLON"
+      },
+      "status": "active",
+      "tenant": 1,
+      "domains": [
+        "cdn"
+      ],
+      "atg": 2,
+      "dtg": null,
+      "serial": "FOC813531271",
+      "software_version": "24.2.11",
+      "created": "2024-03-01T09:00:00Z",
+      "last_updated": "2026-12-01T03:12:44Z"
+    },
+    {
+      "id": 20136,
+      "name": "cdn-cache-01.thlon",
+      "hostname": "cdn-cache-01.thlon",
+      "ne_type": {
+        "name": "SkyCDN-Edge-G4",
+        "manufacturer": "SkyCDN"
+      },
+      "ne_role": "cdn-cache",
+      "site": {
+        "id": 101,
+        "name": "THLON"
+      },
+      "status": "active",
+      "tenant": 1,
+      "domains": [
+        "cdn"
+      ],
+      "atg": 2,
+      "dtg": null,
+      "serial": "FOC407602240",
+      "software_version": "24.3.R1",
+      "created": "2024-03-01T09:00:00Z",
+      "last_updated": "2026-12-01T03:12:44Z"
+    },
+    {
+      "id": 20137,
+      "name": "cdn-cache-02.thlon",
+      "hostname": "cdn-cache-02.thlon",
+      "ne_type": {
+        "name": "SkyCDN-Edge-G4",
+        "manufacturer": "SkyCDN"
+      },
+      "ne_role": "cdn-cache",
+      "site": {
+        "id": 101,
+        "name": "THLON"
+      },
+      "status": "active",
+      "tenant": 1,
+      "domains": [
+        "cdn"
+      ],
+      "atg": 2,
+      "dtg": null,
+      "serial": "FOC677955117",
+      "software_version": "24.3.R1",
+      "created": "2024-03-01T09:00:00Z",
+      "last_updated": "2026-12-01T03:12:44Z"
+    },
+    {
+      "id": 20138,
+      "name": "cdn-cache-03.thlon",
+      "hostname": "cdn-cache-03.thlon",
+      "ne_type": {
+        "name": "SkyCDN-Edge-G4",
+        "manufacturer": "SkyCDN"
+      },
+      "ne_role": "cdn-cache",
+      "site": {
+        "id": 101,
+        "name": "THLON"
+      },
+      "status": "active",
+      "tenant": 1,
+      "domains": [
+        "cdn"
+      ],
+      "atg": 2,
+      "dtg": null,
+      "serial": "FOC763074662",
+      "software_version": "24.3.R1",
+      "created": "2024-03-01T09:00:00Z",
+      "last_updated": "2026-12-01T03:12:44Z"
+    },
+    {
+      "id": 20139,
+      "name": "cdn-cache-04.thlon",
+      "hostname": "cdn-cache-04.thlon",
+      "ne_type": {
+        "name": "SkyCDN-Edge-G4",
+        "manufacturer": "SkyCDN"
+      },
+      "ne_role": "cdn-cache",
+      "site": {
+        "id": 101,
+        "name": "THLON"
+      },
+      "status": "active",
+      "tenant": 1,
+      "domains": [
+        "cdn"
+      ],
+      "atg": 2,
+      "dtg": null,
+      "serial": "FOC536902944",
+      "software_version": "24.3.R1",
+      "created": "2024-03-01T09:00:00Z",
+      "last_updated": "2026-12-01T03:12:44Z"
+    },
+    {
+      "id": 20140,
+      "name": "cda0.bllon",
+      "hostname": "cda0.bllon",
+      "ne_type": {
+        "name": "NCS-57B1-6D24",
+        "manufacturer": "Cisco"
+      },
+      "ne_role": "cdn-agg",
+      "site": {
+        "id": 102,
+        "name": "BLLON"
+      },
+      "status": "active",
+      "tenant": 1,
+      "domains": [
+        "cdn"
+      ],
+      "atg": 2,
+      "dtg": null,
+      "serial": "FOC370826110",
+      "software_version": "24.2.11",
+      "created": "2024-03-01T09:00:00Z",
+      "last_updated": "2026-12-01T03:12:44Z"
+    },
+    {
+      "id": 20141,
+      "name": "cdn-cache-01.bllon",
+      "hostname": "cdn-cache-01.bllon",
+      "ne_type": {
+        "name": "SkyCDN-Edge-G4",
+        "manufacturer": "SkyCDN"
+      },
+      "ne_role": "cdn-cache",
+      "site": {
+        "id": 102,
+        "name": "BLLON"
+      },
+      "status": "active",
+      "tenant": 1,
+      "domains": [
+        "cdn"
+      ],
+      "atg": 2,
+      "dtg": null,
+      "serial": "FOC344963284",
+      "software_version": "24.3.R1",
+      "created": "2024-03-01T09:00:00Z",
+      "last_updated": "2026-12-01T03:12:44Z"
+    },
+    {
+      "id": 20142,
+      "name": "cdn-cache-02.bllon",
+      "hostname": "cdn-cache-02.bllon",
+      "ne_type": {
+        "name": "SkyCDN-Edge-G4",
+        "manufacturer": "SkyCDN"
+      },
+      "ne_role": "cdn-cache",
+      "site": {
+        "id": 102,
+        "name": "BLLON"
+      },
+      "status": "active",
+      "tenant": 1,
+      "domains": [
+        "cdn"
+      ],
+      "atg": 2,
+      "dtg": null,
+      "serial": "FOC888616935",
+      "software_version": "24.3.R1",
+      "created": "2024-03-01T09:00:00Z",
+      "last_updated": "2026-12-01T03:12:44Z"
+    },
+    {
+      "id": 20143,
+      "name": "cdn-cache-03.bllon",
+      "hostname": "cdn-cache-03.bllon",
+      "ne_type": {
+        "name": "SkyCDN-Edge-G4",
+        "manufacturer": "SkyCDN"
+      },
+      "ne_role": "cdn-cache",
+      "site": {
+        "id": 102,
+        "name": "BLLON"
+      },
+      "status": "active",
+      "tenant": 1,
+      "domains": [
+        "cdn"
+      ],
+      "atg": 2,
+      "dtg": null,
+      "serial": "FOC763705808",
+      "software_version": "24.3.R1",
+      "created": "2024-03-01T09:00:00Z",
+      "last_updated": "2026-12-01T03:12:44Z"
+    },
+    {
+      "id": 20144,
+      "name": "cdn-cache-04.bllon",
+      "hostname": "cdn-cache-04.bllon",
+      "ne_type": {
+        "name": "SkyCDN-Edge-G4",
+        "manufacturer": "SkyCDN"
+      },
+      "ne_role": "cdn-cache",
+      "site": {
+        "id": 102,
+        "name": "BLLON"
+      },
+      "status": "active",
+      "tenant": 1,
+      "domains": [
+        "cdn"
+      ],
+      "atg": 2,
+      "dtg": null,
+      "serial": "FOC529513519",
+      "software_version": "24.3.R1",
+      "created": "2024-03-01T09:00:00Z",
+      "last_updated": "2026-12-01T03:12:44Z"
+    },
+    {
+      "id": 20145,
+      "name": "cda0.eqmnc",
+      "hostname": "cda0.eqmnc",
+      "ne_type": {
+        "name": "NCS-57B1-6D24",
+        "manufacturer": "Cisco"
+      },
+      "ne_role": "cdn-agg",
+      "site": {
+        "id": 103,
+        "name": "EQMNC"
+      },
+      "status": "active",
+      "tenant": 1,
+      "domains": [
+        "cdn"
+      ],
+      "atg": 2,
+      "dtg": null,
+      "serial": "FOC306543745",
+      "software_version": "7.9.2",
+      "created": "2024-03-01T09:00:00Z",
+      "last_updated": "2026-12-01T03:12:44Z"
+    },
+    {
+      "id": 20146,
+      "name": "cdn-cache-01.eqmnc",
+      "hostname": "cdn-cache-01.eqmnc",
+      "ne_type": {
+        "name": "SkyCDN-Edge-G4",
+        "manufacturer": "SkyCDN"
+      },
+      "ne_role": "cdn-cache",
+      "site": {
+        "id": 103,
+        "name": "EQMNC"
+      },
+      "status": "active",
+      "tenant": 1,
+      "domains": [
+        "cdn"
+      ],
+      "atg": 2,
+      "dtg": null,
+      "serial": "FOC723850638",
+      "software_version": "24.3.R1",
+      "created": "2024-03-01T09:00:00Z",
+      "last_updated": "2026-12-01T03:12:44Z"
+    },
+    {
+      "id": 20147,
+      "name": "cdn-cache-02.eqmnc",
+      "hostname": "cdn-cache-02.eqmnc",
+      "ne_type": {
+        "name": "SkyCDN-Edge-G4",
+        "manufacturer": "SkyCDN"
+      },
+      "ne_role": "cdn-cache",
+      "site": {
+        "id": 103,
+        "name": "EQMNC"
+      },
+      "status": "active",
+      "tenant": 1,
+      "domains": [
+        "cdn"
+      ],
+      "atg": 2,
+      "dtg": null,
+      "serial": "FOC928431662",
+      "software_version": "24.3.R1",
+      "created": "2024-03-01T09:00:00Z",
+      "last_updated": "2026-12-01T03:12:44Z"
+    },
+    {
+      "id": 20148,
+      "name": "cda0.tcbir",
+      "hostname": "cda0.tcbir",
+      "ne_type": {
+        "name": "NCS-57B1-6D24",
+        "manufacturer": "Cisco"
+      },
+      "ne_role": "cdn-agg",
+      "site": {
+        "id": 104,
+        "name": "TCBIR"
+      },
+      "status": "active",
+      "tenant": 1,
+      "domains": [
+        "cdn"
+      ],
+      "atg": 2,
+      "dtg": null,
+      "serial": "FOC306451845",
+      "software_version": "7.9.2",
+      "created": "2024-03-01T09:00:00Z",
+      "last_updated": "2026-12-01T03:12:44Z"
+    },
+    {
+      "id": 20149,
+      "name": "cdn-cache-01.tcbir",
+      "hostname": "cdn-cache-01.tcbir",
+      "ne_type": {
+        "name": "SkyCDN-Edge-G4",
+        "manufacturer": "SkyCDN"
+      },
+      "ne_role": "cdn-cache",
+      "site": {
+        "id": 104,
+        "name": "TCBIR"
+      },
+      "status": "active",
+      "tenant": 1,
+      "domains": [
+        "cdn"
+      ],
+      "atg": 2,
+      "dtg": null,
+      "serial": "FOC596640549",
+      "software_version": "24.3.R1",
+      "created": "2024-03-01T09:00:00Z",
+      "last_updated": "2026-12-01T03:12:44Z"
+    },
+    {
+      "id": 20150,
+      "name": "cdn-cache-02.tcbir",
+      "hostname": "cdn-cache-02.tcbir",
+      "ne_type": {
+        "name": "SkyCDN-Edge-G4",
+        "manufacturer": "SkyCDN"
+      },
+      "ne_role": "cdn-cache",
+      "site": {
+        "id": 104,
+        "name": "TCBIR"
+      },
+      "status": "active",
+      "tenant": 1,
+      "domains": [
+        "cdn"
+      ],
+      "atg": 2,
+      "dtg": null,
+      "serial": "FOC176714137",
+      "software_version": "24.3.R1",
+      "created": "2024-03-01T09:00:00Z",
+      "last_updated": "2026-12-01T03:12:44Z"
+    },
+    {
+      "id": 20151,
+      "name": "cda0.pledi",
+      "hostname": "cda0.pledi",
+      "ne_type": {
+        "name": "NCS-57B1-6D24",
+        "manufacturer": "Cisco"
+      },
+      "ne_role": "cdn-agg",
+      "site": {
+        "id": 105,
+        "name": "PLEDI"
+      },
+      "status": "active",
+      "tenant": 1,
+      "domains": [
+        "cdn"
+      ],
+      "atg": 2,
+      "dtg": null,
+      "serial": "FOC756940719",
+      "software_version": "7.9.2",
+      "created": "2024-03-01T09:00:00Z",
+      "last_updated": "2026-12-01T03:12:44Z"
+    },
+    {
+      "id": 20152,
+      "name": "cdn-cache-01.pledi",
+      "hostname": "cdn-cache-01.pledi",
+      "ne_type": {
+        "name": "SkyCDN-Edge-G4",
+        "manufacturer": "SkyCDN"
+      },
+      "ne_role": "cdn-cache",
+      "site": {
+        "id": 105,
+        "name": "PLEDI"
+      },
+      "status": "active",
+      "tenant": 1,
+      "domains": [
+        "cdn"
+      ],
+      "atg": 2,
+      "dtg": null,
+      "serial": "FOC384839563",
+      "software_version": "24.3.R1",
+      "created": "2024-03-01T09:00:00Z",
+      "last_updated": "2026-12-01T03:12:44Z"
+    },
+    {
+      "id": 20153,
+      "name": "cdn-cache-02.pledi",
+      "hostname": "cdn-cache-02.pledi",
+      "ne_type": {
+        "name": "SkyCDN-Edge-G4",
+        "manufacturer": "SkyCDN"
+      },
+      "ne_role": "cdn-cache",
+      "site": {
+        "id": 105,
+        "name": "PLEDI"
+      },
+      "status": "active",
+      "tenant": 1,
+      "domains": [
+        "cdn"
+      ],
+      "atg": 2,
+      "dtg": null,
+      "serial": "FOC952397219",
+      "software_version": "24.3.R1",
+      "created": "2024-03-01T09:00:00Z",
+      "last_updated": "2026-12-01T03:12:44Z"
+    },
+    {
+      "id": 20154,
+      "name": "cda0.brbri",
+      "hostname": "cda0.brbri",
+      "ne_type": {
+        "name": "NCS-57B1-6D24",
+        "manufacturer": "Cisco"
+      },
+      "ne_role": "cdn-agg",
+      "site": {
+        "id": 106,
+        "name": "BRBRI"
+      },
+      "status": "active",
+      "tenant": 1,
+      "domains": [
+        "cdn"
+      ],
+      "atg": 2,
+      "dtg": null,
+      "serial": "FOC179745581",
+      "software_version": "24.2.11",
+      "created": "2024-03-01T09:00:00Z",
+      "last_updated": "2026-12-01T03:12:44Z"
+    },
+    {
+      "id": 20155,
+      "name": "cdn-cache-01.brbri",
+      "hostname": "cdn-cache-01.brbri",
+      "ne_type": {
+        "name": "SkyCDN-Edge-G4",
+        "manufacturer": "SkyCDN"
+      },
+      "ne_role": "cdn-cache",
+      "site": {
+        "id": 106,
+        "name": "BRBRI"
+      },
+      "status": "active",
+      "tenant": 1,
+      "domains": [
+        "cdn"
+      ],
+      "atg": 2,
+      "dtg": null,
+      "serial": "FOC571633170",
+      "software_version": "24.3.R1",
+      "created": "2024-03-01T09:00:00Z",
+      "last_updated": "2026-12-01T03:12:44Z"
+    },
+    {
+      "id": 20156,
+      "name": "cdn-cache-02.brbri",
+      "hostname": "cdn-cache-02.brbri",
+      "ne_type": {
+        "name": "SkyCDN-Edge-G4",
+        "manufacturer": "SkyCDN"
+      },
+      "ne_role": "cdn-cache",
+      "site": {
+        "id": 106,
+        "name": "BRBRI"
+      },
+      "status": "active",
+      "tenant": 1,
+      "domains": [
+        "cdn"
+      ],
+      "atg": 2,
+      "dtg": null,
+      "serial": "FOC664944614",
+      "software_version": "24.3.R1",
+      "created": "2024-03-01T09:00:00Z",
+      "last_updated": "2026-12-01T03:12:44Z"
+    },
+    {
+      "id": 20157,
+      "name": "pt0.thlon",
+      "hostname": "pt0.thlon",
+      "ne_type": {
+        "name": "8201-32FH",
+        "manufacturer": "Cisco"
+      },
+      "ne_role": "pt",
+      "site": {
+        "id": 101,
+        "name": "THLON"
+      },
+      "status": "active",
+      "tenant": 1,
+      "domains": [
+        "pnt"
+      ],
+      "atg": 2,
+      "dtg": null,
+      "serial": "FOC903382163",
+      "software_version": "7.9.2",
+      "created": "2024-03-01T09:00:00Z",
+      "last_updated": "2026-12-01T03:12:44Z"
+    },
+    {
+      "id": 20158,
+      "name": "pt1.thlon",
+      "hostname": "pt1.thlon",
+      "ne_type": {
+        "name": "8201-32FH",
+        "manufacturer": "Cisco"
+      },
+      "ne_role": "pt",
+      "site": {
+        "id": 101,
+        "name": "THLON"
+      },
+      "status": "active",
+      "tenant": 1,
+      "domains": [
+        "pnt"
+      ],
+      "atg": 2,
+      "dtg": null,
+      "serial": "FOC920465714",
+      "software_version": "7.9.2",
+      "created": "2024-03-01T09:00:00Z",
+      "last_updated": "2026-12-01T03:12:44Z"
+    },
+    {
+      "id": 20159,
+      "name": "pt0.bllon",
+      "hostname": "pt0.bllon",
+      "ne_type": {
+        "name": "8201-32FH",
+        "manufacturer": "Cisco"
+      },
+      "ne_role": "pt",
+      "site": {
+        "id": 102,
+        "name": "BLLON"
+      },
+      "status": "active",
+      "tenant": 1,
+      "domains": [
+        "pnt"
+      ],
+      "atg": 2,
+      "dtg": null,
+      "serial": "FOC998476307",
+      "software_version": "7.11.2",
+      "created": "2024-03-01T09:00:00Z",
+      "last_updated": "2026-12-01T03:12:44Z"
+    },
+    {
+      "id": 20160,
+      "name": "pt1.bllon",
+      "hostname": "pt1.bllon",
+      "ne_type": {
+        "name": "8201-32FH",
+        "manufacturer": "Cisco"
+      },
+      "ne_role": "pt",
+      "site": {
+        "id": 102,
+        "name": "BLLON"
+      },
+      "status": "active",
+      "tenant": 1,
+      "domains": [
+        "pnt"
+      ],
+      "atg": 2,
+      "dtg": null,
+      "serial": "FOC375545124",
+      "software_version": "7.11.2",
+      "created": "2024-03-01T09:00:00Z",
+      "last_updated": "2026-12-01T03:12:44Z"
+    },
+    {
+      "id": 20161,
+      "name": "pt0.eqmnc",
+      "hostname": "pt0.eqmnc",
+      "ne_type": {
+        "name": "8201-32FH",
+        "manufacturer": "Cisco"
+      },
+      "ne_role": "pt",
+      "site": {
+        "id": 103,
+        "name": "EQMNC"
+      },
+      "status": "active",
+      "tenant": 1,
+      "domains": [
+        "pnt"
+      ],
+      "atg": 2,
+      "dtg": null,
+      "serial": "FOC792833100",
+      "software_version": "7.11.2",
+      "created": "2024-03-01T09:00:00Z",
+      "last_updated": "2026-12-01T03:12:44Z"
+    },
+    {
+      "id": 20162,
+      "name": "pt1.eqmnc",
+      "hostname": "pt1.eqmnc",
+      "ne_type": {
+        "name": "8201-32FH",
+        "manufacturer": "Cisco"
+      },
+      "ne_role": "pt",
+      "site": {
+        "id": 103,
+        "name": "EQMNC"
+      },
+      "status": "active",
+      "tenant": 1,
+      "domains": [
+        "pnt"
+      ],
+      "atg": 2,
+      "dtg": null,
+      "serial": "FOC494700046",
+      "software_version": "7.11.2",
+      "created": "2024-03-01T09:00:00Z",
+      "last_updated": "2026-12-01T03:12:44Z"
+    },
+    {
+      "id": 20163,
+      "name": "sc2.thlon",
+      "hostname": "sc2.thlon",
+      "ne_type": {
+        "name": "8818",
+        "manufacturer": "Cisco"
+      },
+      "ne_role": "sc",
+      "site": {
+        "id": 101,
+        "name": "THLON"
+      },
+      "status": "planned",
+      "tenant": 1,
+      "domains": [
+        "supercore"
+      ],
+      "atg": 57,
+      "dtg": null,
+      "serial": null,
+      "software_version": "7.11.2",
+      "created": "2024-03-01T09:00:00Z",
+      "last_updated": "2026-12-01T03:12:44Z"
+    },
+    {
+      "id": 20164,
+      "name": "pr0.mimil",
+      "hostname": "pr0.mimil",
+      "ne_type": {
+        "name": "8201-32FH",
+        "manufacturer": "Cisco"
+      },
+      "ne_role": "pr",
+      "site": {
+        "id": 169,
+        "name": "MIMIL"
+      },
+      "status": "active",
+      "tenant": 2,
+      "domains": [
+        "pop"
+      ],
+      "atg": 2,
+      "dtg": null,
+      "serial": "FOC476428991",
+      "software_version": "7.11.2",
+      "created": "2024-03-01T09:00:00Z",
+      "last_updated": "2026-12-01T03:12:44Z"
+    },
+    {
+      "id": 20165,
+      "name": "pt0.mimil",
+      "hostname": "pt0.mimil",
+      "ne_type": {
+        "name": "8201-32FH",
+        "manufacturer": "Cisco"
+      },
+      "ne_role": "pt",
+      "site": {
+        "id": 169,
+        "name": "MIMIL"
+      },
+      "status": "active",
+      "tenant": 2,
+      "domains": [
+        "pnt"
+      ],
+      "atg": 2,
+      "dtg": null,
+      "serial": "FOC599571183",
+      "software_version": "7.9.2",
+      "created": "2024-03-01T09:00:00Z",
+      "last_updated": "2026-12-01T03:12:44Z"
+    },
+    {
+      "id": 20166,
+      "name": "pt0.dbdub",
+      "hostname": "pt0.dbdub",
+      "ne_type": {
+        "name": "8201-32FH",
+        "manufacturer": "Cisco"
+      },
+      "ne_role": "pt",
+      "site": {
+        "id": 170,
+        "name": "DBDUB"
+      },
+      "status": "active",
+      "tenant": 3,
+      "domains": [
+        "pnt"
+      ],
+      "atg": 2,
+      "dtg": null,
+      "serial": "FOC635899632",
+      "software_version": "7.11.2",
+      "created": "2024-03-01T09:00:00Z",
+      "last_updated": "2026-12-01T03:12:44Z"
+    }
+  ]
+}

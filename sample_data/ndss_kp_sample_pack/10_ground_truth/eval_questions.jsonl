@@ -1,0 +1,14 @@
+{"qid": "Q01", "question": "Which Metro cablelink breaches first in the approved forecast, when, and what action is proposed?", "expected_answer": "GEA-CL-CLBER-003, week 2027-06-14 (80.58%), UPGRADE_10G_TO_20G, required by 2027-03-22.", "storylines": ["S1"]}
+{"qid": "Q02", "question": "What is the Metro GEA upgrade threshold?", "expected_answer": "80% (code + PF-2026-031). The Confluence planning-rules page still says 70% and is stale.", "storylines": ["S1"]}
+{"qid": "Q03", "question": "Why is CLBER growing faster than other exchanges?", "expected_answer": "BA-007 Gigafast+ launch from 2027-03 (+9% subs on CLBER cablelinks) plus ongoing GEA migrations onto CLBER-001/002.", "storylines": ["S1"]}
+{"qid": "Q04", "question": "Is the THLON TA uplift on time?", "expected_answer": "No. UPG-POP-0039 needed in service by 2026-10-01 but TG0461/CHG0331455 is 2027-04-12; flagged LATE.", "storylines": ["S2"]}
+{"qid": "Q05", "question": "What would happen at THLON if ta0 failed?", "expected_answer": "ta1->pr1 would reach ~131% - N-1 rule POP-N1 fails (Concourse build 1873, NDSS-301).", "storylines": ["S2"]}
+{"qid": "Q06", "question": "Which BNG is closest to its session licence limit?", "expected_answer": "bng1.thlon (~86-88%, peaked 98% on 2026-11-22).", "storylines": ["S2"]}
+{"qid": "Q07", "question": "What caused the Telia congestion at BLLON in November 2026?", "expected_answer": "SkyCDN edge 4.18.0 eviction bug at BLLON dropped offload to ~0.6; origin fetch spilled to Telia PP-0003 (96.8%). INC0874412.", "storylines": ["S3"]}
+{"qid": "Q08", "question": "Did the November incident cost money?", "expected_answer": "Yes - p95 billing on Telia PP-0003 exceeded the 50G commit (overage under 95th-percentile billing).", "storylines": ["S3"]}
+{"qid": "Q09", "question": "Which domains were affected by INC0874412?", "expected_answer": "CDN (cause), P&T (congestion), NPA/QoE (London rebuffering); SuperCore carried the spill.", "storylines": ["S3"]}
+{"qid": "Q10", "question": "Is the SuperCore refresh early enough for the THLON-EQMNC link?", "expected_answer": "No. UPG-SUP-0057 needed 2027-02; TG0457 is 2027-12-06. Interim augment needs a new 88-LC1-36EH line card.", "storylines": ["S4"]}
+{"qid": "Q11", "question": "Which forecast run should planning use?", "expected_answer": "_run_id 412 (BP27_BASE_v3); 413 for high sensitivity.", "storylines": ["S5"]}
+{"qid": "Q12", "question": "Are there data quality issues in PlanNet?", "expected_answer": "NE 20018 has no site; interface-link 300264 duplicates 300007.", "storylines": ["S6"]}
+{"qid": "Q13", "question": "Which table answers 'peak Sky VOD traffic'?", "expected_answer": "uk_cdn_api_brand_servicetype_summary_daily - do not sum across splits.", "storylines": []}
+{"qid": "Q14", "question": "If the Netflix PNI is lost, where does traffic go?", "expected_answer": "Telia Carrier, then Lumen (PNT failover matrix).", "storylines": []}

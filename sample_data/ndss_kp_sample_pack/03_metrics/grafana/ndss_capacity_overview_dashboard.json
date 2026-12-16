@@ -1,0 +1,230 @@
+{
+  "dashboard": {
+    "uid": "ndss-kp-synthetic",
+    "title": "NDSS Capacity Overview (SYNTHETIC)",
+    "tags": [
+      "ndss",
+      "capacity",
+      "synthetic"
+    ],
+    "timezone": "utc",
+    "schemaVersion": 39,
+    "panels": [
+      {
+        "id": 1,
+        "type": "timeseries",
+        "title": "THLON TA->PR peak util",
+        "datasource": {
+          "type": "grafana-postgresql-datasource",
+          "uid": "sauron-synthetic"
+        },
+        "targets": [
+          {
+            "refId": "A",
+            "rawSql": "SELECT date, peak_util_pct FROM uk_pop_snmp_link_peak_daily WHERE ne1='pr0.thlon' AND ne2='ta0.thlon'",
+            "format": "time_series"
+          }
+        ],
+        "gridPos": {
+          "h": 8,
+          "w": 12,
+          "x": 0,
+          "y": 0
+        },
+        "fieldConfig": {
+          "defaults": {
+            "thresholds": {
+              "mode": "absolute",
+              "steps": [
+                {
+                  "color": "green",
+                  "value": null
+                },
+                {
+                  "color": "orange",
+                  "value": 70
+                },
+                {
+                  "color": "red",
+                  "value": 85
+                }
+              ]
+            }
+          }
+        }
+      },
+      {
+        "id": 2,
+        "type": "timeseries",
+        "title": "BNG sessions THLON",
+        "datasource": {
+          "type": "grafana-postgresql-datasource",
+          "uid": "sauron-synthetic"
+        },
+        "targets": [
+          {
+            "refId": "A",
+            "rawSql": "SELECT date, session_util_pct, bng FROM uk_pop_bng_sessions_daily WHERE site='THLON'",
+            "format": "time_series"
+          }
+        ],
+        "gridPos": {
+          "h": 8,
+          "w": 12,
+          "x": 12,
+          "y": 0
+        },
+        "fieldConfig": {
+          "defaults": {
+            "thresholds": {
+              "mode": "absolute",
+              "steps": [
+                {
+                  "color": "green",
+                  "value": null
+                },
+                {
+                  "color": "orange",
+                  "value": 70
+                },
+                {
+                  "color": "red",
+                  "value": 85
+                }
+              ]
+            }
+          }
+        }
+      },
+      {
+        "id": 3,
+        "type": "timeseries",
+        "title": "Telia transit BLLON",
+        "datasource": {
+          "type": "grafana-postgresql-datasource",
+          "uid": "sauron-synthetic"
+        },
+        "targets": [
+          {
+            "refId": "A",
+            "rawSql": "SELECT date, peak_util_pct FROM uk_pnt_peer_port_traffic_daily WHERE peer_port_id='PP-0003'",
+            "format": "time_series"
+          }
+        ],
+        "gridPos": {
+          "h": 8,
+          "w": 12,
+          "x": 0,
+          "y": 8
+        },
+        "fieldConfig": {
+          "defaults": {
+            "thresholds": {
+              "mode": "absolute",
+              "steps": [
+                {
+                  "color": "green",
+                  "value": null
+                },
+                {
+                  "color": "orange",
+                  "value": 70
+                },
+                {
+                  "color": "red",
+                  "value": 85
+                }
+              ]
+            }
+          }
+        }
+      },
+      {
+        "id": 4,
+        "type": "timeseries",
+        "title": "CDN cache hit ratio",
+        "datasource": {
+          "type": "grafana-postgresql-datasource",
+          "uid": "sauron-synthetic"
+        },
+        "targets": [
+          {
+            "refId": "A",
+            "rawSql": "SELECT date, cdn_site, cache_hit_ratio FROM uk_cdn_api_summary_daily",
+            "format": "time_series"
+          }
+        ],
+        "gridPos": {
+          "h": 8,
+          "w": 12,
+          "x": 12,
+          "y": 8
+        },
+        "fieldConfig": {
+          "defaults": {
+            "thresholds": {
+              "mode": "absolute",
+              "steps": [
+                {
+                  "color": "green",
+                  "value": null
+                },
+                {
+                  "color": "orange",
+                  "value": 70
+                },
+                {
+                  "color": "red",
+                  "value": 85
+                }
+              ]
+            }
+          }
+        }
+      },
+      {
+        "id": 5,
+        "type": "timeseries",
+        "title": "CLBER cablelink forecast util",
+        "datasource": {
+          "type": "grafana-postgresql-datasource",
+          "uid": "sauron-synthetic"
+        },
+        "targets": [
+          {
+            "refId": "A",
+            "rawSql": "SELECT date_start, cablelink_reference, utilisation FROM uk_metro_forecast_gea_cablelink_utilisation_weekly_v WHERE cablelink_reference LIKE 'GEA-CL-CLBER%' AND _run_id=412",
+            "format": "time_series"
+          }
+        ],
+        "gridPos": {
+          "h": 8,
+          "w": 12,
+          "x": 0,
+          "y": 16
+        },
+        "fieldConfig": {
+          "defaults": {
+            "thresholds": {
+              "mode": "absolute",
+              "steps": [
+                {
+                  "color": "green",
+                  "value": null
+                },
+                {
+                  "color": "orange",
+                  "value": 70
+                },
+                {
+                  "color": "red",
+                  "value": 85
+                }
+              ]
+            }
+          }
+        }
+      }
+    ]
+  }
+}

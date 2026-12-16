@@ -1,0 +1,19 @@
+# Knowledge plane settings. Secrets never go here: they come from the
+# environment (COPILOT_GITHUB_TOKEN, NKP_GITHUB_TOKEN) or GitHub Actions secrets.
+sources_file: sources.yaml
+wiki_path: ../network-knowledge-plane   # local clone of the wiki repo
+wiki_repo: ismailtacine11/network-knowledge-plane
+wiki_base_branch: main
+work_dir: .nkp_work
+reviewers: []            # GitHub logins to request on each knowledge PR
+llm_provider: copilot    # the only approved runtime LLM
+models:
+  heavy: auto            # Extractor, Reconciler, Learner. Set a model id your Copilot plan offers.
+  light: auto            # Classifier, Scribe, Publisher, Evaluator
+  timeout_s: 300
+  max_retries: 3
+memory_backend: gitfile  # or "hindsight" with hindsight_url
+hindsight_url: http://localhost:8888
+max_items_per_run: 200
+exclude: []
+publish: true

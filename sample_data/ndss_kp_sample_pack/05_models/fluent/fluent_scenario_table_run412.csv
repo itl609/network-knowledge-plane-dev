@@ -1,0 +1,4 @@
+scenario_id,run_id,change,object,effective,tg_ref
+SC-412-01,412,add_device,sc2.thlon,2027-12-06,TG0457
+SC-412-02,412,srte_policy,SkyCDN-v6->BT-transit,2026-06-01,
+SC-412-03,412,demand_uplift,mobile+wholesale (BA-011),2027-01-01,

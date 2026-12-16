@@ -1,0 +1,61 @@
+{
+  "table_name": "uk_metro_forecast_gea_cablelink",
+  "_synthetic": true,
+  "description": "Synthetic copy of Sauron table uk_metro_forecast_gea_cablelink.",
+  "domain": "metro",
+  "time_grain": "snapshot",
+  "table_family": "forecast",
+  "columns": [
+    {
+      "name": "id",
+      "dtype": "int64"
+    },
+    {
+      "name": "cablelink_reference",
+      "dtype": "object"
+    },
+    {
+      "name": "exchange_code",
+      "dtype": "object"
+    },
+    {
+      "name": "btswitch_code",
+      "dtype": "object"
+    },
+    {
+      "name": "capacity_mbps",
+      "dtype": "int64"
+    },
+    {
+      "name": "_run_id",
+      "dtype": "int64"
+    }
+  ],
+  "sample_rows": [
+    {
+      "id": 1,
+      "cablelink_reference": "GEA-CL-CLBER-001",
+      "exchange_code": "CLBER",
+      "btswitch_code": "BTSWCLB88",
+      "capacity_mbps": 40000,
+      "_run_id": 412
+    },
+    {
+      "id": 2,
+      "cablelink_reference": "GEA-CL-CLBER-002",
+      "exchange_code": "CLBER",
+      "btswitch_code": "BTSWCLB53",
+      "capacity_mbps": 20000,
+      "_run_id": 412
+    },
+    {
+      "id": 3,
+      "cablelink_reference": "GEA-CL-CLBER-003",
+      "exchange_code": "CLBER",
+      "btswitch_code": "BTSWCLB28",
+      "capacity_mbps": 10000,
+      "_run_id": 412
+    }
+  ],
+  "usage_guidance": "Use latest version_id / approved _run_id (see group_run_id_mapping)."
+}

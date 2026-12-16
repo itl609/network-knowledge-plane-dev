@@ -1,0 +1,61 @@
+{
+  "table_name": "group_run_id_mapping",
+  "_synthetic": true,
+  "description": "Synthetic copy of Sauron table group_run_id_mapping.",
+  "domain": "platform",
+  "time_grain": "snapshot",
+  "table_family": "reference",
+  "columns": [
+    {
+      "name": "id",
+      "dtype": "int64"
+    },
+    {
+      "name": "run_name",
+      "dtype": "object"
+    },
+    {
+      "name": "scenario",
+      "dtype": "object"
+    },
+    {
+      "name": "created_on",
+      "dtype": "object"
+    },
+    {
+      "name": "status",
+      "dtype": "object"
+    },
+    {
+      "name": "owner",
+      "dtype": "object"
+    }
+  ],
+  "sample_rows": [
+    {
+      "id": 401,
+      "run_name": "BP27_BASE_v1",
+      "scenario": "base",
+      "created_on": "2026-09-08",
+      "status": "superseded",
+      "owner": "ndss-forecast"
+    },
+    {
+      "id": 409,
+      "run_name": "BP27_BASE_v2",
+      "scenario": "base",
+      "created_on": "2026-10-20",
+      "status": "superseded",
+      "owner": "ndss-forecast"
+    },
+    {
+      "id": 410,
+      "run_name": "BP27_HIGH_v2",
+      "scenario": "high",
+      "created_on": "2026-10-20",
+      "status": "superseded",
+      "owner": "ndss-forecast"
+    }
+  ],
+  "usage_guidance": "Use latest version_id / approved _run_id (see group_run_id_mapping)."
+}

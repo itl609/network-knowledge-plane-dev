@@ -1,0 +1,131 @@
+{
+  "table_name": "uk_broadband_gea_customer_migrations",
+  "_synthetic": true,
+  "description": "Synthetic copy of Sauron table uk_broadband_gea_customer_migrations.",
+  "domain": "broadband",
+  "time_grain": "snapshot",
+  "table_family": "reference",
+  "columns": [
+    {
+      "name": "id",
+      "dtype": "int64"
+    },
+    {
+      "name": "customer_id",
+      "dtype": "object"
+    },
+    {
+      "name": "bt_service_id",
+      "dtype": "object"
+    },
+    {
+      "name": "from_gea_cablelink",
+      "dtype": "object"
+    },
+    {
+      "name": "to_gea_cablelink",
+      "dtype": "object"
+    },
+    {
+      "name": "btswitch_code",
+      "dtype": "object"
+    },
+    {
+      "name": "sky_switch_name",
+      "dtype": "object"
+    },
+    {
+      "name": "in_usage",
+      "dtype": "float64"
+    },
+    {
+      "name": "out_usage",
+      "dtype": "float64"
+    },
+    {
+      "name": "total_usage",
+      "dtype": "float64"
+    },
+    {
+      "name": "contribution_to_util",
+      "dtype": "float64"
+    },
+    {
+      "name": "requested_date",
+      "dtype": "object"
+    },
+    {
+      "name": "status",
+      "dtype": "object"
+    },
+    {
+      "name": "completion_date",
+      "dtype": "object"
+    },
+    {
+      "name": "batch_reference",
+      "dtype": "object"
+    },
+    {
+      "name": "exchange",
+      "dtype": "object"
+    }
+  ],
+  "sample_rows": [
+    {
+      "id": 1,
+      "customer_id": "CUST664968038",
+      "bt_service_id": "BBEU17123865",
+      "from_gea_cablelink": "GEA-CL-STSTR-004",
+      "to_gea_cablelink": "GEA-CL-STSTR-003",
+      "btswitch_code": "BTSWSTS69",
+      "sky_switch_name": "ma2.ststr",
+      "in_usage": 95.15,
+      "out_usage": 22.45,
+      "total_usage": 117.6,
+      "contribution_to_util": 0.00072,
+      "requested_date": "2026-12-09",
+      "status": "in_progress",
+      "completion_date": null,
+      "batch_reference": "MIG-B54",
+      "exchange": "STSTR"
+    },
+    {
+      "id": 3,
+      "customer_id": "CUST376085474",
+      "bt_service_id": "BBEU58146470",
+      "from_gea_cablelink": "GEA-CL-HMHAM-002",
+      "to_gea_cablelink": "GEA-CL-HMHAM-001",
+      "btswitch_code": "BTSWHMH71",
+      "sky_switch_name": "ma2.hmham",
+      "in_usage": 186.48,
+      "out_usage": 17.82,
+      "total_usage": 204.3,
+      "contribution_to_util": 0.00016,
+      "requested_date": "2027-01-28",
+      "status": "in_progress",
+      "completion_date": null,
+      "batch_reference": "MIG-B57",
+      "exchange": "HMHAM"
+    },
+    {
+      "id": 5,
+      "customer_id": "CUST167676375",
+      "bt_service_id": "BBEU86141004",
+      "from_gea_cablelink": "GEA-CL-CLBER-006",
+      "to_gea_cablelink": "GEA-CL-CLBER-001",
+      "btswitch_code": "BTSWCLB88",
+      "sky_switch_name": "ma2.clber",
+      "in_usage": 76.7,
+      "out_usage": 17.56,
+      "total_usage": 94.26,
+      "contribution_to_util": 0.00055,
+      "requested_date": "2026-11-10",
+      "status": "completed",
+      "completion_date": "2026-11-15",
+      "batch_reference": "MIG-B52",
+      "exchange": "CLBER"
+    }
+  ],
+  "usage_guidance": "Use latest version_id / approved _run_id (see group_run_id_mapping)."
+}

@@ -1,0 +1,96 @@
+{
+  "table_name": "group_sem_exch_classification",
+  "_synthetic": true,
+  "description": "Synthetic copy of Sauron table group_sem_exch_classification.",
+  "domain": "metro",
+  "time_grain": "snapshot",
+  "table_family": "reference",
+  "columns": [
+    {
+      "name": "id",
+      "dtype": "int64"
+    },
+    {
+      "name": "site",
+      "dtype": "object"
+    },
+    {
+      "name": "site_fullname",
+      "dtype": "object"
+    },
+    {
+      "name": "postcode",
+      "dtype": "object"
+    },
+    {
+      "name": "code_1141",
+      "dtype": "int64"
+    },
+    {
+      "name": "class",
+      "dtype": "object"
+    },
+    {
+      "name": "blacklist_reason",
+      "dtype": "object"
+    },
+    {
+      "name": "latitude",
+      "dtype": "float64"
+    },
+    {
+      "name": "longitude",
+      "dtype": "float64"
+    },
+    {
+      "name": "version_id",
+      "dtype": "int64"
+    },
+    {
+      "name": "_territory_id",
+      "dtype": "int64"
+    }
+  ],
+  "sample_rows": [
+    {
+      "id": 1,
+      "site": "CLBER",
+      "site_fullname": "BERMONDSEY",
+      "postcode": "B3 1ER",
+      "code_1141": 818651,
+      "class": "hot",
+      "blacklist_reason": null,
+      "latitude": 51.2233,
+      "longitude": 0.1706,
+      "version_id": 30,
+      "_territory_id": 1
+    },
+    {
+      "id": 2,
+      "site": "MRMER",
+      "site_fullname": "MERTON",
+      "postcode": "LS1 2BZ",
+      "code_1141": 746144,
+      "class": "hot",
+      "blacklist_reason": null,
+      "latitude": 54.5614,
+      "longitude": -1.1972,
+      "version_id": 30,
+      "_territory_id": 1
+    },
+    {
+      "id": 3,
+      "site": "EMEME",
+      "site_fullname": "EMERSONS GREEN",
+      "postcode": "N25 2DQ",
+      "code_1141": 296060,
+      "class": "hot",
+      "blacklist_reason": null,
+      "latitude": 50.9591,
+      "longitude": -0.0051,
+      "version_id": 30,
+      "_territory_id": 1
+    }
+  ],
+  "usage_guidance": "Use latest version_id / approved _run_id (see group_run_id_mapping)."
+}

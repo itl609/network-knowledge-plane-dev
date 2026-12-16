@@ -1,0 +1,6 @@
+commit 9c1e2a7  2026-11-28  core-modelling   pop: add N-1 resilience test for THLON (currently failing)
+commit 51b0d3f  2026-11-24  cds-modelling    cdn: exclude offload anomalies < 0.65 from trend (INC0874412)
+commit e77a019  2026-10-30  platform         composer: migrate DAGs to Composer 2
+commit 3fd8c11  2026-09-15  metro-modelling  metro: raise GEA cablelink threshold 0.70 -> 0.80 (MR !214, approved by planning forum 2026-09-10)
+commit a02b9e4  2026-07-02  core-modelling   supercore: SR-TE colouring v2 in Fluent adapter
+commit 6d4410c  2026-05-19  cds-modelling    pnt: failover matrix adds Vodafone Transit

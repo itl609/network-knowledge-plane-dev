@@ -1,0 +1,54 @@
+{
+  "table_name": "uk_cdn_log_provider_domain_isp_split_ratio_monthly",
+  "_synthetic": true,
+  "description": "Synthetic copy of Sauron table uk_cdn_log_provider_domain_isp_split_ratio_monthly.",
+  "domain": "cdn",
+  "time_grain": "monthly",
+  "table_family": "reference",
+  "columns": [
+    {
+      "name": "month_start",
+      "dtype": "object"
+    },
+    {
+      "name": "provider",
+      "dtype": "object"
+    },
+    {
+      "name": "domain",
+      "dtype": "object"
+    },
+    {
+      "name": "isp",
+      "dtype": "object"
+    },
+    {
+      "name": "split_ratio",
+      "dtype": "float64"
+    }
+  ],
+  "sample_rows": [
+    {
+      "month_start": "2026-01-01",
+      "provider": "SkyCDN",
+      "domain": "skycdn.vod.example",
+      "isp": "Sky Broadband",
+      "split_ratio": 0.1992
+    },
+    {
+      "month_start": "2026-01-01",
+      "provider": "SkyCDN",
+      "domain": "skycdn.vod.example",
+      "isp": "BT",
+      "split_ratio": 0.9249
+    },
+    {
+      "month_start": "2026-01-01",
+      "provider": "SkyCDN",
+      "domain": "skycdn.vod.example",
+      "isp": "Virgin Media",
+      "split_ratio": 0.2536
+    }
+  ],
+  "usage_guidance": "Do not sum peaks across brand/service splits; use the table matching the question's split."
+}

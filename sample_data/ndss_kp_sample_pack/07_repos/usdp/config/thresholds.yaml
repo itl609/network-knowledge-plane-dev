@@ -1,0 +1,22 @@
+# Synthetic. Source of truth for planning thresholds (v2.3, changed 2026-09-15: metro 0.70 -> 0.80, see MR !214)
+metro:
+  gea_cablelink_util: 0.80
+  ma_uplink_util: 0.75
+  lead_time_weeks: 12
+pop:
+  link_util: 0.75
+  bng_session_util: 0.85
+  resilience: n_minus_1
+  lead_time_weeks: 16
+supercore:
+  link_util: 0.70
+  resilience: srlg_n_minus_1
+  lead_time_weeks: 26
+cdn:
+  offload_target: 0.88
+  agg_util: 0.75
+  anomaly_offload_floor: 0.65
+pnt:
+  peer_port_util: 0.70
+  spill_max_util: 0.90
+  lead_time_weeks: 8

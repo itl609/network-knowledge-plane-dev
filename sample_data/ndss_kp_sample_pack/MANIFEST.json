@@ -1,0 +1,988 @@
+{
+  "pack": "ndss_kp_sample_pack",
+  "version": "1.0",
+  "generated": "2026-12-14",
+  "seed": 20261214,
+  "synthetic": true,
+  "wiki_pages": [
+    "Metro",
+    "PoP",
+    "SuperCore",
+    "CDN",
+    "P&T",
+    "Demand Forecast",
+    "NPA",
+    "Payload Automation (no data in v1)"
+  ],
+  "join_keys": {
+    "device": "PlanNet nes.name == Sauron site/site1/site2 == SNMP ne1/ne2 == syslog host == ITSM cmdb_ci",
+    "link": "PlanNet interface-links.id == metrics interface_link_id; link name LAG~ne1:if~ne2:if == uSDP object",
+    "cablelink": "cablelink_reference / _cablelink_id across Sauron metro tables",
+    "peer_port": "peer_port_id == PlanNet circuits.cct_no == netflow peer_port_id",
+    "forecast": "_run_id / run_id -> group_run_id_mapping",
+    "change": "tg_ref (PlanNet TG) <-> upgrade plan <-> ITSM changes",
+    "incident": "INC number across alerts, ITSM, Confluence PIR, Jira"
+  },
+  "files": [
+    {
+      "path": "01_plannet/circuits_circuits.json",
+      "source_system": "PlanNet (inventory of record, REST JSON)",
+      "data_class": "inventory",
+      "domains": "ALL",
+      "bytes": 27365,
+      "rows": null
+    },
+    {
+      "path": "01_plannet/dcim_interface_links.json",
+      "source_system": "PlanNet (inventory of record, REST JSON)",
+      "data_class": "inventory",
+      "domains": "ALL",
+      "bytes": 119910,
+      "rows": null
+    },
+    {
+      "path": "01_plannet/dcim_interfaces.json",
+      "source_system": "PlanNet (inventory of record, REST JSON)",
+      "data_class": "inventory",
+      "domains": "ALL",
+      "bytes": 778921,
+      "rows": null
+    },
+    {
+      "path": "01_plannet/dcim_nes.json",
+      "source_system": "PlanNet (inventory of record, REST JSON)",
+      "data_class": "inventory",
+      "domains": "ALL",
+      "bytes": 91891,
+      "rows": null
+    },
+    {
+      "path": "01_plannet/dcim_regions.json",
+      "source_system": "PlanNet (inventory of record, REST JSON)",
+      "data_class": "inventory",
+      "domains": "ALL",
+      "bytes": 357,
+      "rows": null
+    },
+    {
+      "path": "01_plannet/dcim_sites.json",
+      "source_system": "PlanNet (inventory of record, REST JSON)",
+      "data_class": "inventory",
+      "domains": "ALL",
+      "bytes": 48844,
+      "rows": null
+    },
+    {
+      "path": "01_plannet/dcim_tgs.json",
+      "source_system": "PlanNet (inventory of record, REST JSON)",
+      "data_class": "inventory",
+      "domains": "ALL",
+      "bytes": 988,
+      "rows": null
+    },
+    {
+      "path": "02_sauron/_metadata_catalogue/group_metro_topology_edge.json",
+      "source_system": "Sauron table metadata JSON (agent catalogue)",
+      "data_class": "metadata",
+      "domains": "ALL",
+      "bytes": 1430,
+      "rows": null
+    },
+    {
+      "path": "02_sauron/_metadata_catalogue/group_metro_topology_vertex.json",
+      "source_system": "Sauron table metadata JSON (agent catalogue)",
+      "data_class": "metadata",
+      "domains": "ALL",
+      "bytes": 1778,
+      "rows": null
+    },
+    {
+      "path": "02_sauron/_metadata_catalogue/group_run_id_mapping.json",
+      "source_system": "Sauron table metadata JSON (agent catalogue)",
+      "data_class": "metadata",
+      "domains": "ALL",
+      "bytes": 1277,
+      "rows": null
+    },
+    {
+      "path": "02_sauron/_metadata_catalogue/group_sem_exch_classification.json",
+      "source_system": "Sauron table metadata JSON (agent catalogue)",
+      "data_class": "metadata",
+      "domains": "ALL",
+      "bytes": 1973,
+      "rows": null
+    },
+    {
+      "path": "02_sauron/_metadata_catalogue/uk_broadband_gea_customer_migrations.json",
+      "source_system": "Sauron table metadata JSON (agent catalogue)",
+      "data_class": "metadata",
+      "domains": "ALL",
+      "bytes": 3129,
+      "rows": null
+    },
+    {
+      "path": "02_sauron/_metadata_catalogue/uk_cdn_api_brand_servicetype_summary_daily.json",
+      "source_system": "Sauron table metadata JSON (agent catalogue)",
+      "data_class": "metadata",
+      "domains": "ALL",
+      "bytes": 1345,
+      "rows": null
+    },
+    {
+      "path": "02_sauron/_metadata_catalogue/uk_cdn_api_summary_daily.json",
+      "source_system": "Sauron table metadata JSON (agent catalogue)",
+      "data_class": "metadata",
+      "domains": "ALL",
+      "bytes": 1734,
+      "rows": null
+    },
+    {
+      "path": "02_sauron/_metadata_catalogue/uk_cdn_log_provider_domain_isp_split_ratio_monthly.json",
+      "source_system": "Sauron table metadata JSON (agent catalogue)",
+      "data_class": "metadata",
+      "domains": "ALL",
+      "bytes": 1249,
+      "rows": null
+    },
+    {
+      "path": "02_sauron/_metadata_catalogue/uk_metro_forecast_gea_cablelink.json",
+      "source_system": "Sauron table metadata JSON (agent catalogue)",
+      "data_class": "metadata",
+      "domains": "ALL",
+      "bytes": 1354,
+      "rows": null
+    },
+    {
+      "path": "02_sauron/_metadata_catalogue/uk_metro_forecast_gea_cablelink_pa_weekly.json",
+      "source_system": "Sauron table metadata JSON (agent catalogue)",
+      "data_class": "metadata",
+      "domains": "ALL",
+      "bytes": 1260,
+      "rows": null
+    },
+    {
+      "path": "02_sauron/_metadata_catalogue/uk_metro_forecast_gea_cablelink_subscriber_weekly.json",
+      "source_system": "Sauron table metadata JSON (agent catalogue)",
+      "data_class": "metadata",
+      "domains": "ALL",
+      "bytes": 1276,
+      "rows": null
+    },
+    {
+      "path": "02_sauron/_metadata_catalogue/uk_metro_forecast_gea_cablelink_traffic_weekly_v.json",
+      "source_system": "Sauron table metadata JSON (agent catalogue)",
+      "data_class": "metadata",
+      "domains": "ALL",
+      "bytes": 1196,
+      "rows": null
+    },
+    {
+      "path": "02_sauron/_metadata_catalogue/uk_metro_forecast_gea_cablelink_upgrade.json",
+      "source_system": "Sauron table metadata JSON (agent catalogue)",
+      "data_class": "metadata",
+      "domains": "ALL",
+      "bytes": 2204,
+      "rows": null
+    },
+    {
+      "path": "02_sauron/_metadata_catalogue/uk_metro_forecast_gea_cablelink_utilisation_weekly_v.json",
+      "source_system": "Sauron table metadata JSON (agent catalogue)",
+      "data_class": "metadata",
+      "domains": "ALL",
+      "bytes": 1560,
+      "rows": null
+    },
+    {
+      "path": "02_sauron/_metadata_catalogue/uk_metro_gea_btswitch_inventory_metadata.json",
+      "source_system": "Sauron table metadata JSON (agent catalogue)",
+      "data_class": "metadata",
+      "domains": "ALL",
+      "bytes": 1505,
+      "rows": null
+    },
+    {
+      "path": "02_sauron/_metadata_catalogue/uk_metro_radius_fibre_subs_weekly_actuals.json",
+      "source_system": "Sauron table metadata JSON (agent catalogue)",
+      "data_class": "metadata",
+      "domains": "ALL",
+      "bytes": 1372,
+      "rows": null
+    },
+    {
+      "path": "02_sauron/_metadata_catalogue/uk_metro_snmp_fibre_traffic_weekly_actuals.json",
+      "source_system": "Sauron table metadata JSON (agent catalogue)",
+      "data_class": "metadata",
+      "domains": "ALL",
+      "bytes": 1397,
+      "rows": null
+    },
+    {
+      "path": "02_sauron/group_metro_topology_edge.csv",
+      "source_system": "Sauron (planning data store, tables as CSV)",
+      "data_class": "topology / actuals / forecasts",
+      "domains": "METRO, CDN, DEMAND_FORECAST",
+      "bytes": 2324,
+      "rows": 60
+    },
+    {
+      "path": "02_sauron/group_metro_topology_vertex.csv",
+      "source_system": "Sauron (planning data store, tables as CSV)",
+      "data_class": "topology / actuals / forecasts",
+      "domains": "METRO, CDN, DEMAND_FORECAST",
+      "bytes": 3166,
+      "rows": 68
+    },
+    {
+      "path": "02_sauron/group_run_id_mapping.csv",
+      "source_system": "Sauron (planning data store, tables as CSV)",
+      "data_class": "topology / actuals / forecasts",
+      "domains": "METRO, CDN, DEMAND_FORECAST",
+      "bytes": 331,
+      "rows": 5
+    },
+    {
+      "path": "02_sauron/group_sem_exch_classification.csv",
+      "source_system": "Sauron (planning data store, tables as CSV)",
+      "data_class": "topology / actuals / forecasts",
+      "domains": "METRO, CDN, DEMAND_FORECAST",
+      "bytes": 3778,
+      "rows": 60
+    },
+    {
+      "path": "02_sauron/uk_broadband_gea_customer_migrations.csv",
+      "source_system": "Sauron (planning data store, tables as CSV)",
+      "data_class": "topology / actuals / forecasts",
+      "domains": "METRO, CDN, DEMAND_FORECAST",
+      "bytes": 51921,
+      "rows": 338
+    },
+    {
+      "path": "02_sauron/uk_cdn_api_brand_servicetype_summary_daily.csv",
+      "source_system": "Sauron (planning data store, tables as CSV)",
+      "data_class": "topology / actuals / forecasts",
+      "domains": "METRO, CDN, DEMAND_FORECAST",
+      "bytes": 68174,
+      "rows": 1638
+    },
+    {
+      "path": "02_sauron/uk_cdn_api_summary_daily.csv",
+      "source_system": "Sauron (planning data store, tables as CSV)",
+      "data_class": "topology / actuals / forecasts",
+      "domains": "METRO, CDN, DEMAND_FORECAST",
+      "bytes": 60811,
+      "rows": 1092
+    },
+    {
+      "path": "02_sauron/uk_cdn_log_provider_domain_isp_split_ratio_monthly.csv",
+      "source_system": "Sauron (planning data store, tables as CSV)",
+      "data_class": "topology / actuals / forecasts",
+      "domains": "METRO, CDN, DEMAND_FORECAST",
+      "bytes": 15854,
+      "rows": 288
+    },
+    {
+      "path": "02_sauron/uk_metro_forecast_gea_cablelink.csv",
+      "source_system": "Sauron (planning data store, tables as CSV)",
+      "data_class": "topology / actuals / forecasts",
+      "domains": "METRO, CDN, DEMAND_FORECAST",
+      "bytes": 14911,
+      "rows": 318
+    },
+    {
+      "path": "02_sauron/uk_metro_forecast_gea_cablelink_pa_weekly.csv",
+      "source_system": "Sauron (planning data store, tables as CSV)",
+      "data_class": "topology / actuals / forecasts",
+      "domains": "METRO, CDN, DEMAND_FORECAST",
+      "bytes": 2050100,
+      "rows": 49608
+    },
+    {
+      "path": "02_sauron/uk_metro_forecast_gea_cablelink_subscriber_weekly.csv",
+      "source_system": "Sauron (planning data store, tables as CSV)",
+      "data_class": "topology / actuals / forecasts",
+      "domains": "METRO, CDN, DEMAND_FORECAST",
+      "bytes": 1931215,
+      "rows": 49608
+    },
+    {
+      "path": "02_sauron/uk_metro_forecast_gea_cablelink_traffic_weekly_v.csv",
+      "source_system": "Sauron (planning data store, tables as CSV)",
+      "data_class": "topology / actuals / forecasts",
+      "domains": "METRO, CDN, DEMAND_FORECAST",
+      "bytes": 1816754,
+      "rows": 49608
+    },
+    {
+      "path": "02_sauron/uk_metro_forecast_gea_cablelink_upgrade.csv",
+      "source_system": "Sauron (planning data store, tables as CSV)",
+      "data_class": "topology / actuals / forecasts",
+      "domains": "METRO, CDN, DEMAND_FORECAST",
+      "bytes": 7658,
+      "rows": 71
+    },
+    {
+      "path": "02_sauron/uk_metro_forecast_gea_cablelink_utilisation_weekly_v.csv",
+      "source_system": "Sauron (planning data store, tables as CSV)",
+      "data_class": "topology / actuals / forecasts",
+      "domains": "METRO, CDN, DEMAND_FORECAST",
+      "bytes": 2803545,
+      "rows": 49608
+    },
+    {
+      "path": "02_sauron/uk_metro_gea_btswitch_inventory_metadata.csv",
+      "source_system": "Sauron (planning data store, tables as CSV)",
+      "data_class": "topology / actuals / forecasts",
+      "domains": "METRO, CDN, DEMAND_FORECAST",
+      "bytes": 13005,
+      "rows": 318
+    },
+    {
+      "path": "02_sauron/uk_metro_radius_fibre_subs_weekly_actuals.csv",
+      "source_system": "Sauron (planning data store, tables as CSV)",
+      "data_class": "topology / actuals / forecasts",
+      "domains": "METRO, CDN, DEMAND_FORECAST",
+      "bytes": 887946,
+      "rows": 16536
+    },
+    {
+      "path": "02_sauron/uk_metro_snmp_fibre_traffic_weekly_actuals.csv",
+      "source_system": "Sauron (planning data store, tables as CSV)",
+      "data_class": "topology / actuals / forecasts",
+      "domains": "METRO, CDN, DEMAND_FORECAST",
+      "bytes": 945647,
+      "rows": 16536
+    },
+    {
+      "path": "03_metrics/bng/uk_pop_bng_sessions_daily.csv",
+      "source_system": "BNG sessions",
+      "data_class": "metrics",
+      "domains": "POP",
+      "bytes": 154154,
+      "rows": 2912
+    },
+    {
+      "path": "03_metrics/grafana/ndss_capacity_overview_dashboard.json",
+      "source_system": "Grafana dashboard JSON",
+      "data_class": "dashboards",
+      "domains": "ALL",
+      "bytes": 5633,
+      "rows": null
+    },
+    {
+      "path": "03_metrics/netflow/uk_pnt_peer_port_traffic_daily.csv",
+      "source_system": "Peer-port traffic & p95 billing",
+      "data_class": "metrics",
+      "domains": "PNT",
+      "bytes": 848167,
+      "rows": 10738
+    },
+    {
+      "path": "03_metrics/npa/uk_npa_kamara_video_qoe_daily.csv",
+      "source_system": "Kamara-style video QoE",
+      "data_class": "metrics",
+      "domains": "NPA",
+      "bytes": 82203,
+      "rows": 1092
+    },
+    {
+      "path": "03_metrics/snmp/bllon_incident_window_5min_20261120_20261124.csv",
+      "source_system": "SNMP link peak daily + 5-min incident window",
+      "data_class": "metrics",
+      "domains": "METRO, POP, SUPERCORE, CDN, PNT",
+      "bytes": 965215,
+      "rows": 11520
+    },
+    {
+      "path": "03_metrics/snmp/uk_cdn_snmp_link_peak_daily.csv",
+      "source_system": "SNMP link peak daily + 5-min incident window",
+      "data_class": "metrics",
+      "domains": "METRO, POP, SUPERCORE, CDN, PNT",
+      "bytes": 830701,
+      "rows": 5096
+    },
+    {
+      "path": "03_metrics/snmp/uk_metro_snmp_link_peak_daily.csv",
+      "source_system": "SNMP link peak daily + 5-min incident window",
+      "data_class": "metrics",
+      "domains": "METRO, POP, SUPERCORE, CDN, PNT",
+      "bytes": 3852615,
+      "rows": 25480
+    },
+    {
+      "path": "03_metrics/snmp/uk_pnt_snmp_link_peak_daily.csv",
+      "source_system": "SNMP link peak daily + 5-min incident window",
+      "data_class": "metrics",
+      "domains": "METRO, POP, SUPERCORE, CDN, PNT",
+      "bytes": 165149,
+      "rows": 1092
+    },
+    {
+      "path": "03_metrics/snmp/uk_pop_snmp_link_peak_daily.csv",
+      "source_system": "SNMP link peak daily + 5-min incident window",
+      "data_class": "metrics",
+      "domains": "METRO, POP, SUPERCORE, CDN, PNT",
+      "bytes": 1547002,
+      "rows": 10192
+    },
+    {
+      "path": "03_metrics/snmp/uk_supercore_snmp_link_peak_daily.csv",
+      "source_system": "SNMP link peak daily + 5-min incident window",
+      "data_class": "metrics",
+      "domains": "METRO, POP, SUPERCORE, CDN, PNT",
+      "bytes": 923162,
+      "rows": 5824
+    },
+    {
+      "path": "04_logs/alerts/nights_watch_kamara_alerts.jsonl",
+      "source_system": "Night's Watch / Kamara alerts JSONL",
+      "data_class": "events",
+      "domains": "ALL",
+      "bytes": 15318,
+      "rows": null
+    },
+    {
+      "path": "04_logs/ci/concourse_usdp-ci_build_1873.log",
+      "source_system": "Concourse CI build log",
+      "data_class": "logs",
+      "domains": "PLATFORM",
+      "bytes": 1006,
+      "rows": null
+    },
+    {
+      "path": "04_logs/composer_usdp/usdp_uk_weekly__cdn_planning__2026-11-30.log",
+      "source_system": "Cloud Composer / Airflow task logs",
+      "data_class": "logs",
+      "domains": "ALL",
+      "bytes": 388,
+      "rows": null
+    },
+    {
+      "path": "04_logs/composer_usdp/usdp_uk_weekly__dorset_port_allocation__2026-11-30.log",
+      "source_system": "Cloud Composer / Airflow task logs",
+      "data_class": "logs",
+      "domains": "ALL",
+      "bytes": 591,
+      "rows": null
+    },
+    {
+      "path": "04_logs/composer_usdp/usdp_uk_weekly__extract_plannet__2026-11-30.log",
+      "source_system": "Cloud Composer / Airflow task logs",
+      "data_class": "logs",
+      "domains": "ALL",
+      "bytes": 647,
+      "rows": null
+    },
+    {
+      "path": "04_logs/composer_usdp/usdp_uk_weekly__metro_gea_planning__2026-11-30.log",
+      "source_system": "Cloud Composer / Airflow task logs",
+      "data_class": "logs",
+      "domains": "ALL",
+      "bytes": 563,
+      "rows": null
+    },
+    {
+      "path": "04_logs/composer_usdp/usdp_uk_weekly__pnt_planning__2026-11-30.log",
+      "source_system": "Cloud Composer / Airflow task logs",
+      "data_class": "logs",
+      "domains": "ALL",
+      "bytes": 511,
+      "rows": null
+    },
+    {
+      "path": "04_logs/composer_usdp/usdp_uk_weekly__pop_planning__2026-11-30.log",
+      "source_system": "Cloud Composer / Airflow task logs",
+      "data_class": "logs",
+      "domains": "ALL",
+      "bytes": 675,
+      "rows": null
+    },
+    {
+      "path": "04_logs/composer_usdp/usdp_uk_weekly__supercore_planning__2026-11-30.log",
+      "source_system": "Cloud Composer / Airflow task logs",
+      "data_class": "logs",
+      "domains": "ALL",
+      "bytes": 559,
+      "rows": null
+    },
+    {
+      "path": "04_logs/composer_usdp/usdp_uk_weekly__uchronia_forecast__2026-11-30.log",
+      "source_system": "Cloud Composer / Airflow task logs",
+      "data_class": "logs",
+      "domains": "ALL",
+      "bytes": 686,
+      "rows": null
+    },
+    {
+      "path": "04_logs/itsm/spark_changes_export.csv",
+      "source_system": "Spark/SIMDH incidents & changes",
+      "data_class": "events",
+      "domains": "ALL",
+      "bytes": 621,
+      "rows": 4
+    },
+    {
+      "path": "04_logs/itsm/spark_incidents_export.csv",
+      "source_system": "Spark/SIMDH incidents & changes",
+      "data_class": "events",
+      "domains": "ALL",
+      "bytes": 15181,
+      "rows": 141
+    },
+    {
+      "path": "04_logs/syslog/network_syslog_20261120_20261124.log",
+      "source_system": "Device syslog (IOS-XR style)",
+      "data_class": "logs",
+      "domains": "ALL",
+      "bytes": 856430,
+      "rows": null
+    },
+    {
+      "path": "05_models/dorset/dorset_input_run412.csv",
+      "source_system": "Dorset port allocation input/output",
+      "data_class": "models",
+      "domains": "SUPERCORE, POP",
+      "bytes": 293,
+      "rows": 4
+    },
+    {
+      "path": "05_models/dorset/dorset_output_run412.csv",
+      "source_system": "Dorset port allocation input/output",
+      "data_class": "models",
+      "domains": "SUPERCORE, POP",
+      "bytes": 427,
+      "rows": 5
+    },
+    {
+      "path": "05_models/fluent/fluent_scenario_table_run412.csv",
+      "source_system": "Fluent scenario table",
+      "data_class": "models",
+      "domains": "SUPERCORE",
+      "bytes": 229,
+      "rows": 3
+    },
+    {
+      "path": "05_models/uchronia/uchronia_territory_forecast_monthly.csv",
+      "source_system": "uChronia territory forecast",
+      "data_class": "models",
+      "domains": "DEMAND_FORECAST",
+      "bytes": 7037,
+      "rows": 108
+    },
+    {
+      "path": "05_models/usdp/usdp_cdn_capacity_requirements_run412.csv",
+      "source_system": "uSDP capacity requirements & upgrade plan",
+      "data_class": "models",
+      "domains": "POP, SUPERCORE, CDN, PNT",
+      "bytes": 125895,
+      "rows": 1008
+    },
+    {
+      "path": "05_models/usdp/usdp_pnt_capacity_requirements_run412.csv",
+      "source_system": "uSDP capacity requirements & upgrade plan",
+      "data_class": "models",
+      "domains": "POP, SUPERCORE, CDN, PNT",
+      "bytes": 224000,
+      "rows": 2340
+    },
+    {
+      "path": "05_models/usdp/usdp_pop_capacity_requirements_run412.csv",
+      "source_system": "uSDP capacity requirements & upgrade plan",
+      "data_class": "models",
+      "domains": "POP, SUPERCORE, CDN, PNT",
+      "bytes": 283573,
+      "rows": 2592
+    },
+    {
+      "path": "05_models/usdp/usdp_supercore_capacity_requirements_run412.csv",
+      "source_system": "uSDP capacity requirements & upgrade plan",
+      "data_class": "models",
+      "domains": "POP, SUPERCORE, CDN, PNT",
+      "bytes": 144562,
+      "rows": 1152
+    },
+    {
+      "path": "05_models/usdp/usdp_upgrade_plan_run412.csv",
+      "source_system": "uSDP capacity requirements & upgrade plan",
+      "data_class": "models",
+      "domains": "POP, SUPERCORE, CDN, PNT",
+      "bytes": 15295,
+      "rows": 102
+    },
+    {
+      "path": "06_confluence/GNDSAS-BB-DOC Glossary-141226-101500.pdf",
+      "source_system": "Confluence page exports (PDF) + space index",
+      "data_class": "knowledge",
+      "domains": "ALL",
+      "bytes": 3429,
+      "rows": null
+    },
+    {
+      "path": "06_confluence/GNDSAS-BB-DOC NDSS Domains and Wiki Structure-141226-101500.pdf",
+      "source_system": "Confluence page exports (PDF) + space index",
+      "data_class": "knowledge",
+      "domains": "ALL",
+      "bytes": 3233,
+      "rows": null
+    },
+    {
+      "path": "06_confluence/GNDSAS-BB-DOC-CDN CDN Domain Overview-141226-101500.pdf",
+      "source_system": "Confluence page exports (PDF) + space index",
+      "data_class": "knowledge",
+      "domains": "ALL",
+      "bytes": 3485,
+      "rows": null
+    },
+    {
+      "path": "06_confluence/GNDSAS-BB-DOC-CDN Cache Sizing Method-141226-101500.pdf",
+      "source_system": "Confluence page exports (PDF) + space index",
+      "data_class": "knowledge",
+      "domains": "ALL",
+      "bytes": 3084,
+      "rows": null
+    },
+    {
+      "path": "06_confluence/GNDSAS-BB-DOC-CDN-DATA Sauron CDN Tables - Which Table to Query-141226-101500.pdf",
+      "source_system": "Confluence page exports (PDF) + space index",
+      "data_class": "knowledge",
+      "domains": "ALL",
+      "bytes": 3298,
+      "rows": null
+    },
+    {
+      "path": "06_confluence/GNDSAS-BB-DOC-FC uChronia Demand Forecast Methodology-141226-101500.pdf",
+      "source_system": "Confluence page exports (PDF) + space index",
+      "data_class": "knowledge",
+      "domains": "ALL",
+      "bytes": 3625,
+      "rows": null
+    },
+    {
+      "path": "06_confluence/GNDSAS-BB-DOC-GOV Planning Forum Decisions Log-141226-101500.pdf",
+      "source_system": "Confluence page exports (PDF) + space index",
+      "data_class": "knowledge",
+      "domains": "ALL",
+      "bytes": 3293,
+      "rows": null
+    },
+    {
+      "path": "06_confluence/GNDSAS-BB-DOC-MET Metro Domain Overview-141226-101500.pdf",
+      "source_system": "Confluence page exports (PDF) + space index",
+      "data_class": "knowledge",
+      "domains": "ALL",
+      "bytes": 3941,
+      "rows": null
+    },
+    {
+      "path": "06_confluence/GNDSAS-BB-DOC-MET Planning Rules - GEA Cablelink Upgrades-141226-101500.pdf",
+      "source_system": "Confluence page exports (PDF) + space index",
+      "data_class": "knowledge",
+      "domains": "ALL",
+      "bytes": 3580,
+      "rows": null
+    },
+    {
+      "path": "06_confluence/GNDSAS-BB-DOC-MET-ETL Storing GEA Actuals in Sauron-141226-101500.pdf",
+      "source_system": "Confluence page exports (PDF) + space index",
+      "data_class": "knowledge",
+      "domains": "ALL",
+      "bytes": 3064,
+      "rows": null
+    },
+    {
+      "path": "06_confluence/GNDSAS-BB-DOC-MTG Meeting notes 2026-12-02 uSDP Technical Discussion-141226-101500.pdf",
+      "source_system": "Confluence page exports (PDF) + space index",
+      "data_class": "knowledge",
+      "domains": "ALL",
+      "bytes": 3006,
+      "rows": null
+    },
+    {
+      "path": "06_confluence/GNDSAS-BB-DOC-NPA Night's Watch and Kamara Alerting-141226-101500.pdf",
+      "source_system": "Confluence page exports (PDF) + space index",
+      "data_class": "knowledge",
+      "domains": "ALL",
+      "bytes": 3088,
+      "rows": null
+    },
+    {
+      "path": "06_confluence/GNDSAS-BB-DOC-OPS uSDP Weekly Run Runbook-141226-101500.pdf",
+      "source_system": "Confluence page exports (PDF) + space index",
+      "data_class": "knowledge",
+      "domains": "ALL",
+      "bytes": 3413,
+      "rows": null
+    },
+    {
+      "path": "06_confluence/GNDSAS-BB-DOC-PIR PIR INC0874412 BLLON CDN Offload Drop and Telia Congestion-141226-101500.pdf",
+      "source_system": "Confluence page exports (PDF) + space index",
+      "data_class": "knowledge",
+      "domains": "ALL",
+      "bytes": 3549,
+      "rows": null
+    },
+    {
+      "path": "06_confluence/GNDSAS-BB-DOC-PNT Peering and Transit Domain Overview-141226-101500.pdf",
+      "source_system": "Confluence page exports (PDF) + space index",
+      "data_class": "knowledge",
+      "domains": "ALL",
+      "bytes": 3413,
+      "rows": null
+    },
+    {
+      "path": "06_confluence/GNDSAS-BB-DOC-PNT Peering and Transit Planning Policy-141226-101500.pdf",
+      "source_system": "Confluence page exports (PDF) + space index",
+      "data_class": "knowledge",
+      "domains": "ALL",
+      "bytes": 3380,
+      "rows": null
+    },
+    {
+      "path": "06_confluence/GNDSAS-BB-DOC-POP Planning and Resilience Rules-141226-101500.pdf",
+      "source_system": "Confluence page exports (PDF) + space index",
+      "data_class": "knowledge",
+      "domains": "ALL",
+      "bytes": 3395,
+      "rows": null
+    },
+    {
+      "path": "06_confluence/GNDSAS-BB-DOC-POP PoP Domain Overview-141226-101500.pdf",
+      "source_system": "Confluence page exports (PDF) + space index",
+      "data_class": "knowledge",
+      "domains": "ALL",
+      "bytes": 3560,
+      "rows": null
+    },
+    {
+      "path": "06_confluence/GNDSAS-BB-DOC-SC How-to Dorset Virtual Stock for Migrations-141226-101500.pdf",
+      "source_system": "Confluence page exports (PDF) + space index",
+      "data_class": "knowledge",
+      "domains": "ALL",
+      "bytes": 3267,
+      "rows": null
+    },
+    {
+      "path": "06_confluence/GNDSAS-BB-DOC-SC Planning Rules and SR-TE Colouring-141226-101500.pdf",
+      "source_system": "Confluence page exports (PDF) + space index",
+      "data_class": "knowledge",
+      "domains": "ALL",
+      "bytes": 3100,
+      "rows": null
+    },
+    {
+      "path": "06_confluence/GNDSAS-BB-DOC-SC SuperCore Domain Overview-141226-101500.pdf",
+      "source_system": "Confluence page exports (PDF) + space index",
+      "data_class": "knowledge",
+      "domains": "ALL",
+      "bytes": 3260,
+      "rows": null
+    },
+    {
+      "path": "06_confluence/_space_index.json",
+      "source_system": "Confluence page exports (PDF) + space index",
+      "data_class": "knowledge",
+      "domains": "ALL",
+      "bytes": 13682,
+      "rows": null
+    },
+    {
+      "path": "07_repos/dorset/README.md",
+      "source_system": "Dorset templates.json (device rules)",
+      "data_class": "code",
+      "domains": "SUPERCORE, POP, PNT",
+      "bytes": 168,
+      "rows": null
+    },
+    {
+      "path": "07_repos/dorset/templates.json",
+      "source_system": "Dorset templates.json (device rules)",
+      "data_class": "code",
+      "domains": "SUPERCORE, POP, PNT",
+      "bytes": 4303,
+      "rows": null
+    },
+    {
+      "path": "07_repos/usdp/CODEOWNERS",
+      "source_system": "Network logic - planning code, thresholds, DAG, CI, git log",
+      "data_class": "code",
+      "domains": "ALL",
+      "bytes": 177,
+      "rows": null
+    },
+    {
+      "path": "07_repos/usdp/GIT_LOG.txt",
+      "source_system": "Network logic - planning code, thresholds, DAG, CI, git log",
+      "data_class": "code",
+      "domains": "ALL",
+      "bytes": 618,
+      "rows": null
+    },
+    {
+      "path": "07_repos/usdp/README.md",
+      "source_system": "Network logic - planning code, thresholds, DAG, CI, git log",
+      "data_class": "code",
+      "domains": "ALL",
+      "bytes": 1044,
+      "rows": null
+    },
+    {
+      "path": "07_repos/usdp/ci/pipeline.yml",
+      "source_system": "Network logic - planning code, thresholds, DAG, CI, git log",
+      "data_class": "code",
+      "domains": "ALL",
+      "bytes": 370,
+      "rows": null
+    },
+    {
+      "path": "07_repos/usdp/config/thresholds.yaml",
+      "source_system": "Network logic - planning code, thresholds, DAG, CI, git log",
+      "data_class": "code",
+      "domains": "ALL",
+      "bytes": 513,
+      "rows": null
+    },
+    {
+      "path": "07_repos/usdp/dags/usdp_uk_weekly.py",
+      "source_system": "Network logic - planning code, thresholds, DAG, CI, git log",
+      "data_class": "code",
+      "domains": "ALL",
+      "bytes": 897,
+      "rows": null
+    },
+    {
+      "path": "07_repos/usdp/usdp/common/config.py",
+      "source_system": "Network logic - planning code, thresholds, DAG, CI, git log",
+      "data_class": "code",
+      "domains": "ALL",
+      "bytes": 182,
+      "rows": null
+    },
+    {
+      "path": "07_repos/usdp/usdp/common/sauron_client.py",
+      "source_system": "Network logic - planning code, thresholds, DAG, CI, git log",
+      "data_class": "code",
+      "domains": "ALL",
+      "bytes": 387,
+      "rows": null
+    },
+    {
+      "path": "07_repos/usdp/usdp/domains/cdn/cache_sizing.py",
+      "source_system": "Network logic - planning code, thresholds, DAG, CI, git log",
+      "data_class": "code",
+      "domains": "ALL",
+      "bytes": 699,
+      "rows": null
+    },
+    {
+      "path": "07_repos/usdp/usdp/domains/metro/upgrade_rules.py",
+      "source_system": "Network logic - planning code, thresholds, DAG, CI, git log",
+      "data_class": "code",
+      "domains": "ALL",
+      "bytes": 2282,
+      "rows": null
+    },
+    {
+      "path": "07_repos/usdp/usdp/domains/pnt/failover_matrix.py",
+      "source_system": "Network logic - planning code, thresholds, DAG, CI, git log",
+      "data_class": "code",
+      "domains": "ALL",
+      "bytes": 698,
+      "rows": null
+    },
+    {
+      "path": "07_repos/usdp/usdp/domains/pop/planning.py",
+      "source_system": "Network logic - planning code, thresholds, DAG, CI, git log",
+      "data_class": "code",
+      "domains": "ALL",
+      "bytes": 1062,
+      "rows": null
+    },
+    {
+      "path": "07_repos/usdp/usdp/domains/supercore/fluent_adapter.py",
+      "source_system": "Network logic - planning code, thresholds, DAG, CI, git log",
+      "data_class": "code",
+      "domains": "ALL",
+      "bytes": 531,
+      "rows": null
+    },
+    {
+      "path": "08_business_logic/commercial/pnt_contract_register.csv",
+      "source_system": "P&T contract register",
+      "data_class": "business",
+      "domains": "PNT",
+      "bytes": 928,
+      "rows": 12
+    },
+    {
+      "path": "08_business_logic/finance/FIN_SUBS_BP27_v3.xlsx",
+      "source_system": "Finance subscriber forecast, unit costs, capex budget (xlsx)",
+      "data_class": "business",
+      "domains": "ALL",
+      "bytes": 28072,
+      "rows": null
+    },
+    {
+      "path": "08_business_logic/finance/capex_unit_costs_and_budget_FY27.xlsx",
+      "source_system": "Finance subscriber forecast, unit costs, capex budget (xlsx)",
+      "data_class": "business",
+      "domains": "ALL",
+      "bytes": 8713,
+      "rows": null
+    },
+    {
+      "path": "08_business_logic/strategy/business_assumptions_register_rev14.xlsx",
+      "source_system": "Business assumptions register, planning policy",
+      "data_class": "business",
+      "domains": "ALL",
+      "bytes": 5932,
+      "rows": null
+    },
+    {
+      "path": "08_business_logic/strategy/planning_policy_2026.json",
+      "source_system": "Business assumptions register, planning policy",
+      "data_class": "business",
+      "domains": "ALL",
+      "bytes": 663,
+      "rows": null
+    },
+    {
+      "path": "09_work_tracking/jira_ndss_issues_export.csv",
+      "source_system": "Jira export",
+      "data_class": "work",
+      "domains": "ALL",
+      "bytes": 12636,
+      "rows": 124
+    },
+    {
+      "path": "10_ground_truth/eval_questions.jsonl",
+      "source_system": "Storylines + eval questions (do NOT ingest)",
+      "data_class": "evaluation",
+      "domains": "-",
+      "bytes": 2909,
+      "rows": null
+    },
+    {
+      "path": "10_ground_truth/storylines.json",
+      "source_system": "Storylines + eval questions (do NOT ingest)",
+      "data_class": "evaluation",
+      "domains": "-",
+      "bytes": 5195,
+      "rows": null
+    },
+    {
+      "path": "MANIFEST.json",
+      "source_system": "pack docs",
+      "data_class": "docs",
+      "domains": "-",
+      "bytes": 31816,
+      "rows": null
+    },
+    {
+      "path": "README.md",
+      "source_system": "pack docs",
+      "data_class": "docs",
+      "domains": "-",
+      "bytes": 2914,
+      "rows": null
+    }
+  ]
+}

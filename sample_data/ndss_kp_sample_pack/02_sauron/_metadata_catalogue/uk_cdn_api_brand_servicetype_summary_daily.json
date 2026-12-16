@@ -1,0 +1,61 @@
+{
+  "table_name": "uk_cdn_api_brand_servicetype_summary_daily",
+  "_synthetic": true,
+  "description": "Synthetic copy of Sauron table uk_cdn_api_brand_servicetype_summary_daily.",
+  "domain": "cdn",
+  "time_grain": "daily",
+  "table_family": "actuals",
+  "columns": [
+    {
+      "name": "date",
+      "dtype": "object"
+    },
+    {
+      "name": "brand",
+      "dtype": "object"
+    },
+    {
+      "name": "service_type",
+      "dtype": "object"
+    },
+    {
+      "name": "cdn_provider",
+      "dtype": "object"
+    },
+    {
+      "name": "peak_gbps",
+      "dtype": "float64"
+    },
+    {
+      "name": "peak_time_utc",
+      "dtype": "object"
+    }
+  ],
+  "sample_rows": [
+    {
+      "date": "2026-06-15",
+      "brand": "Sky",
+      "service_type": "VOD",
+      "cdn_provider": "SkyCDN",
+      "peak_gbps": 44.6,
+      "peak_time_utc": "21:30"
+    },
+    {
+      "date": "2026-06-15",
+      "brand": "Sky",
+      "service_type": "LINEAR",
+      "cdn_provider": "Fastly",
+      "peak_gbps": 396.7,
+      "peak_time_utc": "19:45"
+    },
+    {
+      "date": "2026-06-15",
+      "brand": "Sky",
+      "service_type": "DOWNLOAD",
+      "cdn_provider": "Fastly",
+      "peak_gbps": 72.9,
+      "peak_time_utc": "19:45"
+    }
+  ],
+  "usage_guidance": "Do not sum peaks across brand/service splits; use the table matching the question's split."
+}

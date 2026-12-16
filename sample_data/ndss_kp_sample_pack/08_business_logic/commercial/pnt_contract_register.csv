@@ -1,0 +1,13 @@
+contract_id,counterparty,asn,type,commit_gbps_total,price_per_mbps_gbp,billing,term_end,notice_months
+CT-1299,Telia Carrier,1299,IP Transit,200,0.078,95th percentile monthly,2028-03-31,6
+CT-3356,Lumen,3356,IP Transit,200,0.046,95th percentile monthly,2028-03-31,6
+CT-1273,Vodafone Transit,1273,IP Transit,100,0.083,95th percentile monthly,2028-03-31,6
+PA-15169,Google,15169,Settlement-free PNI,0,0.0,none,evergreen,3
+PA-2906,Netflix,2906,Settlement-free PNI,0,0.0,none,evergreen,3
+PA-32934,Meta,32934,Settlement-free PNI,0,0.0,none,evergreen,3
+PA-16509,Amazon,16509,Settlement-free PNI,0,0.0,none,evergreen,3
+PA-20940,Akamai,20940,Settlement-free PNI,0,0.0,none,evergreen,3
+PA-8075,Microsoft,8075,Settlement-free PNI,0,0.0,none,evergreen,3
+PA-714,Apple,714,Settlement-free PNI,0,0.0,none,evergreen,3
+PA-2856,BT,2856,Settlement-free PNI,0,0.0,none,evergreen,3
+PA-13335,Cloudflare,13335,Settlement-free PNI,0,0.0,none,evergreen,3

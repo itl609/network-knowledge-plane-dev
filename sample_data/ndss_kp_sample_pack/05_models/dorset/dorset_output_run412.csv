@@ -1,0 +1,6 @@
+request_id,ne,slot,ports,optic,new_hw,from_virtual_stock,status
+DR-0001,sc0.thlon,0/5,"0/5/0/0,0/5/0/1",QDD-400G-ZR-S,88-LC1-36EH,False,NEEDS_LINE_CARD
+DR-0001,sc0.eqmnc,0/2,"0/2/0/14,0/2/0/15",QDD-400G-ZR-S,,False,OK
+DR-0002,ta0.thlon,0/6,0/6/0/30,QDD-400G-ZR-S,,False,OK
+DR-0003,sc0.thlon,0/1,0/1/0/0-11,QDD-400G-ZR-S,,,RETURNED_TO_VIRTUAL_STOCK x12
+DR-0004,sc2.thlon,0/0,0/0/0/0-11,QDD-400G-ZR-S,,True,OK (12 optics reused)

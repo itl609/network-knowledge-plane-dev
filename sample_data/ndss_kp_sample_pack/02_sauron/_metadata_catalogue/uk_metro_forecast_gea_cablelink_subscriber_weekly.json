@@ -1,0 +1,61 @@
+{
+  "table_name": "uk_metro_forecast_gea_cablelink_subscriber_weekly",
+  "_synthetic": true,
+  "description": "Synthetic copy of Sauron table uk_metro_forecast_gea_cablelink_subscriber_weekly.",
+  "domain": "metro",
+  "time_grain": "weekly",
+  "table_family": "forecast",
+  "columns": [
+    {
+      "name": "id",
+      "dtype": "int64"
+    },
+    {
+      "name": "_run_id",
+      "dtype": "int64"
+    },
+    {
+      "name": "btswitch_code",
+      "dtype": "object"
+    },
+    {
+      "name": "_cablelink_id",
+      "dtype": "int64"
+    },
+    {
+      "name": "subs",
+      "dtype": "int64"
+    },
+    {
+      "name": "date_start",
+      "dtype": "object"
+    }
+  ],
+  "sample_rows": [
+    {
+      "id": 1,
+      "_run_id": 412,
+      "btswitch_code": "BTSWCLB88",
+      "_cablelink_id": 1,
+      "subs": 1493,
+      "date_start": "2027-01-04"
+    },
+    {
+      "id": 2,
+      "_run_id": 412,
+      "btswitch_code": "BTSWCLB88",
+      "_cablelink_id": 1,
+      "subs": 1500,
+      "date_start": "2027-01-11"
+    },
+    {
+      "id": 3,
+      "_run_id": 412,
+      "btswitch_code": "BTSWCLB88",
+      "_cablelink_id": 1,
+      "subs": 1506,
+      "date_start": "2027-01-18"
+    }
+  ],
+  "usage_guidance": "Use latest version_id / approved _run_id (see group_run_id_mapping)."
+}

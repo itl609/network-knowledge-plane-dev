@@ -1,0 +1,378 @@
+{
+  "space": "GNDSAS",
+  "_synthetic": true,
+  "pages": [
+    {
+      "page_id": 163000000,
+      "title": "BB-DOC-MET Metro Domain Overview",
+      "file": "GNDSAS-BB-DOC-MET Metro Domain Overview-141226-101500.pdf",
+      "space": "GNDSAS",
+      "path": "Domains / Metro",
+      "owner": "Metro Modelling Lead (fictional)",
+      "created": "2025-02-03 09:12 UTC",
+      "last_modified": "2026-11-18 14:02 UTC",
+      "version": 41,
+      "labels": [
+        "metro",
+        "domain-overview",
+        "gea",
+        "access",
+        "backhaul"
+      ],
+      "source_url": "https://sky-group.atlassian.net.example-test/wiki/spaces/GNDSAS/pages/163000000/BB-DOC-MET+Metro+Domain+Overview"
+    },
+    {
+      "page_id": 163007919,
+      "title": "BB-DOC-POP PoP Domain Overview",
+      "file": "GNDSAS-BB-DOC-POP PoP Domain Overview-141226-101500.pdf",
+      "space": "GNDSAS",
+      "path": "Domains / PoP",
+      "owner": "Core Modelling Lead (fictional)",
+      "created": "2025-03-11 10:00 UTC",
+      "last_modified": "2026-11-29 16:40 UTC",
+      "version": 27,
+      "labels": [
+        "pop",
+        "domain-overview",
+        "ta",
+        "bng",
+        "resilience"
+      ],
+      "source_url": "https://sky-group.atlassian.net.example-test/wiki/spaces/GNDSAS/pages/163007919/BB-DOC-POP+PoP+Domain+Overview"
+    },
+    {
+      "page_id": 163015838,
+      "title": "BB-DOC-SC SuperCore Domain Overview",
+      "file": "GNDSAS-BB-DOC-SC SuperCore Domain Overview-141226-101500.pdf",
+      "space": "GNDSAS",
+      "path": "Domains / SuperCore",
+      "owner": "Core Modelling Lead (fictional)",
+      "created": "2025-03-11 10:05 UTC",
+      "last_modified": "2026-10-02 08:15 UTC",
+      "version": 19,
+      "labels": [
+        "supercore",
+        "domain-overview",
+        "fluent",
+        "srte"
+      ],
+      "source_url": "https://sky-group.atlassian.net.example-test/wiki/spaces/GNDSAS/pages/163015838/BB-DOC-SC+SuperCore+Domain+Overview"
+    },
+    {
+      "page_id": 163023757,
+      "title": "BB-DOC-CDN CDN Domain Overview",
+      "file": "GNDSAS-BB-DOC-CDN CDN Domain Overview-141226-101500.pdf",
+      "space": "GNDSAS",
+      "path": "Domains / CDN",
+      "owner": "CDS Modelling Lead (fictional)",
+      "created": "2025-04-01 12:00 UTC",
+      "last_modified": "2026-11-25 11:20 UTC",
+      "version": 33,
+      "labels": [
+        "cdn",
+        "domain-overview",
+        "skycdn",
+        "offload"
+      ],
+      "source_url": "https://sky-group.atlassian.net.example-test/wiki/spaces/GNDSAS/pages/163023757/BB-DOC-CDN+CDN+Domain+Overview"
+    },
+    {
+      "page_id": 163031676,
+      "title": "BB-DOC-PNT Peering and Transit Domain Overview",
+      "file": "GNDSAS-BB-DOC-PNT Peering and Transit Domain Overview-141226-101500.pdf",
+      "space": "GNDSAS",
+      "path": "Domains / P&T",
+      "owner": "CDS Modelling Lead (fictional)",
+      "created": "2025-04-01 12:30 UTC",
+      "last_modified": "2026-11-26 09:00 UTC",
+      "version": 22,
+      "labels": [
+        "pnt",
+        "peering",
+        "transit",
+        "domain-overview"
+      ],
+      "source_url": "https://sky-group.atlassian.net.example-test/wiki/spaces/GNDSAS/pages/163031676/BB-DOC-PNT+Peering+and+Transit+Domain+Overview"
+    },
+    {
+      "page_id": 163039595,
+      "title": "BB-DOC-MET Planning Rules - GEA Cablelink Upgrades",
+      "file": "GNDSAS-BB-DOC-MET Planning Rules - GEA Cablelink Upgrades-141226-101500.pdf",
+      "space": "GNDSAS",
+      "path": "Domains / Metro / Planning",
+      "owner": "Metro Modelling Lead (fictional)",
+      "created": "2024-06-20 09:00 UTC",
+      "last_modified": "2026-03-04 10:31 UTC",
+      "version": 12,
+      "labels": [
+        "metro",
+        "planning-rules",
+        "threshold"
+      ],
+      "source_url": "https://sky-group.atlassian.net.example-test/wiki/spaces/GNDSAS/pages/163039595/BB-DOC-MET+Planning+Rules+-+GEA+Cablelink+Upgrades"
+    },
+    {
+      "page_id": 163047514,
+      "title": "BB-DOC-POP Planning and Resilience Rules",
+      "file": "GNDSAS-BB-DOC-POP Planning and Resilience Rules-141226-101500.pdf",
+      "space": "GNDSAS",
+      "path": "Domains / PoP / Planning",
+      "owner": "Core Modelling Lead (fictional)",
+      "created": "2025-05-02 09:00 UTC",
+      "last_modified": "2026-11-28 17:05 UTC",
+      "version": 15,
+      "labels": [
+        "pop",
+        "planning-rules",
+        "resilience",
+        "n-1"
+      ],
+      "source_url": "https://sky-group.atlassian.net.example-test/wiki/spaces/GNDSAS/pages/163047514/BB-DOC-POP+Planning+and+Resilience+Rules"
+    },
+    {
+      "page_id": 163055433,
+      "title": "BB-DOC-SC Planning Rules and SR-TE Colouring",
+      "file": "GNDSAS-BB-DOC-SC Planning Rules and SR-TE Colouring-141226-101500.pdf",
+      "space": "GNDSAS",
+      "path": "Domains / SuperCore / Planning",
+      "owner": "Core Modelling Lead (fictional)",
+      "created": "2025-05-10 09:00 UTC",
+      "last_modified": "2026-07-03 15:00 UTC",
+      "version": 9,
+      "labels": [
+        "supercore",
+        "planning-rules",
+        "srte",
+        "fluent"
+      ],
+      "source_url": "https://sky-group.atlassian.net.example-test/wiki/spaces/GNDSAS/pages/163055433/BB-DOC-SC+Planning+Rules+and+SR-TE+Colouring"
+    },
+    {
+      "page_id": 163063352,
+      "title": "BB-DOC-CDN Cache Sizing Method",
+      "file": "GNDSAS-BB-DOC-CDN Cache Sizing Method-141226-101500.pdf",
+      "space": "GNDSAS",
+      "path": "Domains / CDN / Planning",
+      "owner": "CDS Modelling Lead (fictional)",
+      "created": "2025-06-01 09:00 UTC",
+      "last_modified": "2026-11-24 13:00 UTC",
+      "version": 14,
+      "labels": [
+        "cdn",
+        "planning-rules",
+        "offload"
+      ],
+      "source_url": "https://sky-group.atlassian.net.example-test/wiki/spaces/GNDSAS/pages/163063352/BB-DOC-CDN+Cache+Sizing+Method"
+    },
+    {
+      "page_id": 163071271,
+      "title": "BB-DOC-PNT Peering and Transit Planning Policy",
+      "file": "GNDSAS-BB-DOC-PNT Peering and Transit Planning Policy-141226-101500.pdf",
+      "space": "GNDSAS",
+      "path": "Domains / P&T / Planning",
+      "owner": "CDS Modelling Lead (fictional)",
+      "created": "2025-06-01 10:00 UTC",
+      "last_modified": "2026-11-26 09:10 UTC",
+      "version": 11,
+      "labels": [
+        "pnt",
+        "planning-rules",
+        "failover"
+      ],
+      "source_url": "https://sky-group.atlassian.net.example-test/wiki/spaces/GNDSAS/pages/163071271/BB-DOC-PNT+Peering+and+Transit+Planning+Policy"
+    },
+    {
+      "page_id": 163079190,
+      "title": "BB-DOC-MET-ETL Storing GEA Actuals in Sauron",
+      "file": "GNDSAS-BB-DOC-MET-ETL Storing GEA Actuals in Sauron-141226-101500.pdf",
+      "space": "GNDSAS",
+      "path": "Domains / Metro / Data",
+      "owner": "Metro Data Engineer (fictional)",
+      "created": "2025-01-15 09:00 UTC",
+      "last_modified": "2026-06-11 11:00 UTC",
+      "version": 8,
+      "labels": [
+        "metro",
+        "sauron",
+        "data-model",
+        "etl"
+      ],
+      "source_url": "https://sky-group.atlassian.net.example-test/wiki/spaces/GNDSAS/pages/163079190/BB-DOC-MET-ETL+Storing+GEA+Actuals+in+Sauron"
+    },
+    {
+      "page_id": 163087109,
+      "title": "BB-DOC-CDN-DATA Sauron CDN Tables - Which Table to Query",
+      "file": "GNDSAS-BB-DOC-CDN-DATA Sauron CDN Tables - Which Table to Query-141226-101500.pdf",
+      "space": "GNDSAS",
+      "path": "Domains / CDN / Data",
+      "owner": "CDS Data Scientist (fictional)",
+      "created": "2026-05-02 09:00 UTC",
+      "last_modified": "2026-11-20 15:35 UTC",
+      "version": 6,
+      "labels": [
+        "cdn",
+        "sauron",
+        "metadata",
+        "agent"
+      ],
+      "source_url": "https://sky-group.atlassian.net.example-test/wiki/spaces/GNDSAS/pages/163087109/BB-DOC-CDN-DATA+Sauron+CDN+Tables+-+Which+Table+to+Query"
+    },
+    {
+      "page_id": 163095028,
+      "title": "BB-DOC-FC uChronia Demand Forecast Methodology",
+      "file": "GNDSAS-BB-DOC-FC uChronia Demand Forecast Methodology-141226-101500.pdf",
+      "space": "GNDSAS",
+      "path": "Cross-domain / Demand Forecast",
+      "owner": "Forecast Lead (fictional)",
+      "created": "2025-02-01 09:00 UTC",
+      "last_modified": "2026-11-30 18:00 UTC",
+      "version": 23,
+      "labels": [
+        "forecast",
+        "uchronia",
+        "cross-domain"
+      ],
+      "source_url": "https://sky-group.atlassian.net.example-test/wiki/spaces/GNDSAS/pages/163095028/BB-DOC-FC+uChronia+Demand+Forecast+Methodology"
+    },
+    {
+      "page_id": 163102947,
+      "title": "BB-DOC-OPS uSDP Weekly Run Runbook",
+      "file": "GNDSAS-BB-DOC-OPS uSDP Weekly Run Runbook-141226-101500.pdf",
+      "space": "GNDSAS",
+      "path": "Platform / Runbooks",
+      "owner": "NDSS Platform Engineer (fictional)",
+      "created": "2025-08-01 09:00 UTC",
+      "last_modified": "2026-10-31 10:00 UTC",
+      "version": 18,
+      "labels": [
+        "runbook",
+        "usdp",
+        "composer",
+        "airflow"
+      ],
+      "source_url": "https://sky-group.atlassian.net.example-test/wiki/spaces/GNDSAS/pages/163102947/BB-DOC-OPS+uSDP+Weekly+Run+Runbook"
+    },
+    {
+      "page_id": 163110866,
+      "title": "BB-DOC-SC How-to Dorset Virtual Stock for Migrations",
+      "file": "GNDSAS-BB-DOC-SC How-to Dorset Virtual Stock for Migrations-141226-101500.pdf",
+      "space": "GNDSAS",
+      "path": "Domains / SuperCore / How-to",
+      "owner": "Strategic Network Modelling (fictional)",
+      "created": "2026-12-02 12:00 UTC",
+      "last_modified": "2026-12-03 09:00 UTC",
+      "version": 2,
+      "labels": [
+        "dorset",
+        "virtual-stock",
+        "migration",
+        "how-to"
+      ],
+      "source_url": "https://sky-group.atlassian.net.example-test/wiki/spaces/GNDSAS/pages/163110866/BB-DOC-SC+How-to+Dorset+Virtual+Stock+for+Migrations"
+    },
+    {
+      "page_id": 163118785,
+      "title": "BB-DOC-NPA Night's Watch and Kamara Alerting",
+      "file": "GNDSAS-BB-DOC-NPA Night's Watch and Kamara Alerting-141226-101500.pdf",
+      "space": "GNDSAS",
+      "path": "Cross-domain / NPA",
+      "owner": "NPA Lead (fictional)",
+      "created": "2025-09-01 09:00 UTC",
+      "last_modified": "2026-11-23 16:00 UTC",
+      "version": 10,
+      "labels": [
+        "npa",
+        "alerting",
+        "nights-watch",
+        "kamara"
+      ],
+      "source_url": "https://sky-group.atlassian.net.example-test/wiki/spaces/GNDSAS/pages/163118785/BB-DOC-NPA+Night's+Watch+and+Kamara+Alerting"
+    },
+    {
+      "page_id": 163126704,
+      "title": "BB-DOC Glossary",
+      "file": "GNDSAS-BB-DOC Glossary-141226-101500.pdf",
+      "space": "GNDSAS",
+      "path": "Cross-domain / Reference",
+      "owner": "NDSS (fictional)",
+      "created": "2025-01-10 09:00 UTC",
+      "last_modified": "2026-12-01 09:00 UTC",
+      "version": 30,
+      "labels": [
+        "glossary",
+        "reference"
+      ],
+      "source_url": "https://sky-group.atlassian.net.example-test/wiki/spaces/GNDSAS/pages/163126704/BB-DOC+Glossary"
+    },
+    {
+      "page_id": 163134623,
+      "title": "BB-DOC-GOV Planning Forum Decisions Log",
+      "file": "GNDSAS-BB-DOC-GOV Planning Forum Decisions Log-141226-101500.pdf",
+      "space": "GNDSAS",
+      "path": "Governance",
+      "owner": "Head of NDSS (fictional)",
+      "created": "2025-01-20 09:00 UTC",
+      "last_modified": "2026-12-08 17:00 UTC",
+      "version": 52,
+      "labels": [
+        "governance",
+        "decisions",
+        "planning-forum"
+      ],
+      "source_url": "https://sky-group.atlassian.net.example-test/wiki/spaces/GNDSAS/pages/163134623/BB-DOC-GOV+Planning+Forum+Decisions+Log"
+    },
+    {
+      "page_id": 163142542,
+      "title": "BB-DOC-PIR PIR INC0874412 BLLON CDN Offload Drop and Telia Congestion",
+      "file": "GNDSAS-BB-DOC-PIR PIR INC0874412 BLLON CDN Offload Drop and Telia Congestion-141226-101500.pdf",
+      "space": "GNDSAS",
+      "path": "Incidents / 2026",
+      "owner": "NPA Lead (fictional)",
+      "created": "2026-11-24 09:00 UTC",
+      "last_modified": "2026-11-27 12:00 UTC",
+      "version": 4,
+      "labels": [
+        "pir",
+        "incident",
+        "cdn",
+        "pnt",
+        "npa"
+      ],
+      "source_url": "https://sky-group.atlassian.net.example-test/wiki/spaces/GNDSAS/pages/163142542/BB-DOC-PIR+PIR+INC0874412+BLLON+CDN+Offload+Drop+and+Telia+Congestion"
+    },
+    {
+      "page_id": 163150461,
+      "title": "BB-DOC-MTG Meeting notes 2026-12-02 uSDP Technical Discussion",
+      "file": "GNDSAS-BB-DOC-MTG Meeting notes 2026-12-02 uSDP Technical Discussion-141226-101500.pdf",
+      "space": "GNDSAS",
+      "path": "Meetings",
+      "owner": "Strategic Network Modelling (fictional)",
+      "created": "2026-12-02 11:30 UTC",
+      "last_modified": "2026-12-02 11:30 UTC",
+      "version": 1,
+      "labels": [
+        "meeting-notes",
+        "usdp",
+        "dorset"
+      ],
+      "source_url": "https://sky-group.atlassian.net.example-test/wiki/spaces/GNDSAS/pages/163150461/BB-DOC-MTG+Meeting+notes+2026-12-02+uSDP+Technical+Discussion"
+    },
+    {
+      "page_id": 163158380,
+      "title": "BB-DOC NDSS Domains and Wiki Structure",
+      "file": "GNDSAS-BB-DOC NDSS Domains and Wiki Structure-141226-101500.pdf",
+      "space": "GNDSAS",
+      "path": "Home",
+      "owner": "NDSS (fictional)",
+      "created": "2025-01-10 09:00 UTC",
+      "last_modified": "2026-12-14 09:00 UTC",
+      "version": 8,
+      "labels": [
+        "home",
+        "domains",
+        "structure"
+      ],
+      "source_url": "https://sky-group.atlassian.net.example-test/wiki/spaces/GNDSAS/pages/163158380/BB-DOC+NDSS+Domains+and+Wiki+Structure"
+    }
+  ]
+}

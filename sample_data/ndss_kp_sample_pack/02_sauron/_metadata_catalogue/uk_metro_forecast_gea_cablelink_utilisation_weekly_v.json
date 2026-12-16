@@ -1,0 +1,68 @@
+{
+  "table_name": "uk_metro_forecast_gea_cablelink_utilisation_weekly_v",
+  "_synthetic": true,
+  "description": "Synthetic copy of Sauron table uk_metro_forecast_gea_cablelink_utilisation_weekly_v.",
+  "domain": "metro",
+  "time_grain": "weekly",
+  "table_family": "forecast",
+  "columns": [
+    {
+      "name": "_run_id",
+      "dtype": "int64"
+    },
+    {
+      "name": "_cablelink_id",
+      "dtype": "int64"
+    },
+    {
+      "name": "cablelink_reference",
+      "dtype": "object"
+    },
+    {
+      "name": "date_start",
+      "dtype": "object"
+    },
+    {
+      "name": "traffic",
+      "dtype": "float64"
+    },
+    {
+      "name": "capacity_mbps",
+      "dtype": "int64"
+    },
+    {
+      "name": "utilisation",
+      "dtype": "float64"
+    }
+  ],
+  "sample_rows": [
+    {
+      "_run_id": 412,
+      "_cablelink_id": 1,
+      "cablelink_reference": "GEA-CL-CLBER-001",
+      "date_start": "2027-01-04",
+      "traffic": 5582.82,
+      "capacity_mbps": 40000,
+      "utilisation": 0.1396
+    },
+    {
+      "_run_id": 412,
+      "_cablelink_id": 1,
+      "cablelink_reference": "GEA-CL-CLBER-001",
+      "date_start": "2027-01-11",
+      "traffic": 5630.31,
+      "capacity_mbps": 40000,
+      "utilisation": 0.1408
+    },
+    {
+      "_run_id": 412,
+      "_cablelink_id": 1,
+      "cablelink_reference": "GEA-CL-CLBER-001",
+      "date_start": "2027-01-18",
+      "traffic": 5674.32,
+      "capacity_mbps": 40000,
+      "utilisation": 0.1419
+    }
+  ],
+  "usage_guidance": "Use latest version_id / approved _run_id (see group_run_id_mapping)."
+}
