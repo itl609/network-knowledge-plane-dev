@@ -28,6 +28,9 @@ permissions:
   contents: read
   copilot-requests: write   # lets the built-in token call Copilot where the account allows it
 
+env:
+  WIKI_REPO: ${{ github.repository_owner }}/network-knowledge-plane
+
 jobs:
   run:
     runs-on: ubuntu-latest
@@ -39,7 +42,7 @@ jobs:
       - name: Check out the wiki repo
         uses: actions/checkout@v4
         with:
-          repository: ismailtacine11/network-knowledge-plane
+          repository: ${{ env.WIKI_REPO }}
           path: wiki
           token: ${{ secrets.NKP_WIKI_TOKEN }}
           fetch-depth: 0
@@ -54,9 +57,10 @@ jobs:
 
       - name: Run the knowledge loop
         env:
-          # Prefer a dedicated token from the Copilot-licensed account; fall back to the built-in token.
+          # Token from the Copilot-licensed account (itl609); falls back to the built-in token.
           COPILOT_GITHUB_TOKEN: ${{ secrets.COPILOT_GITHUB_TOKEN || github.token }}
           NKP_GITHUB_TOKEN: ${{ secrets.NKP_WIKI_TOKEN }}
+          NKP_WIKI_REPO: ${{ env.WIKI_REPO }}
           NKP_EXCLUDE: ${{ github.event.inputs.exclude }}
           NKP_MODEL_HEAVY: ${{ vars.NKP_MODEL_HEAVY }}
           NKP_MODEL_LIGHT: ${{ vars.NKP_MODEL_LIGHT }}
