@@ -2,7 +2,7 @@
 # environment (COPILOT_GITHUB_TOKEN, NKP_GITHUB_TOKEN) or GitHub Actions secrets.
 sources_file: sources.yaml
 wiki_path: ../network-knowledge-plane   # local clone of the wiki repo
-wiki_repo: ismailtacine11/network-knowledge-plane
+wiki_repo: itl609/network-knowledge-plane
 wiki_base_branch: main
 work_dir: .nkp_work
 reviewers: []            # GitHub logins to request on each knowledge PR
