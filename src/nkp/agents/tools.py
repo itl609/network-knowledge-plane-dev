@@ -17,12 +17,12 @@ from nkp.llm.base import ToolSpec
 
 class QueryTableParams(BaseModel):
     sql: str = Field(description="Read-only DuckDB SQL (SELECT/WITH/DESCRIBE/SUMMARIZE). Quote table names.")
-    limit: int = Field(default=30, ge=1, le=200)
+    limit: int = Field(default=30, description="Rows to return, 1 to 200")
 
 
 class SearchParams(BaseModel):
     query: str = Field(description="Keywords or identifiers to look for")
-    k: int = Field(default=5, ge=1, le=10)
+    k: int = Field(default=5, description="Results to return, 1 to 10")
 
 
 class EntryParams(BaseModel):
@@ -31,7 +31,7 @@ class EntryParams(BaseModel):
 
 def query_table_tool(ctx: RunContext) -> ToolSpec:
     def run(p: QueryTableParams) -> str:
-        return json.dumps(ctx.catalog.query(p.sql, p.limit), default=str)[:12000]
+        return json.dumps(ctx.catalog.query(p.sql, min(200, max(1, p.limit))), default=str)[:12000]
 
     tables = ", ".join(sorted(ctx.catalog.tables()))[:3000]
     return ToolSpec(
@@ -44,7 +44,7 @@ def query_table_tool(ctx: RunContext) -> ToolSpec:
 
 def search_sources_tool(ctx: RunContext) -> ToolSpec:
     def run(p: SearchParams) -> str:
-        return json.dumps(ctx.docindex.search(p.query, p.k))[:8000]
+        return json.dumps(ctx.docindex.search(p.query, min(10, max(1, p.k))))[:8000]
 
     return ToolSpec(
         name="search_sources",
