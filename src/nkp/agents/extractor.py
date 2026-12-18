@@ -84,6 +84,8 @@ async def run(ctx: RunContext, state: dict) -> dict:
             failed.append(item.id)
             continue
         for e in res.entries:
+            if not e.statement.strip() or not e.title.strip():
+                continue  # an entry without a statement cannot be reviewed or reused
             data = e.model_dump()
             data["keys"] = list(dict.fromkeys([*e.keys, *ctx.extract_keys(e.statement, e.evidence_quote)]))[:25]
             candidates.append({

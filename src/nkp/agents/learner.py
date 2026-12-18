@@ -45,6 +45,63 @@ def _context_for(ctx: RunContext, comment: dict) -> str:
     return "\n".join(lines)
 
 
+COMMAND = re.compile(r"^\s*(?:approve|reject|ruling:|Q-[A-Z]+-\d{4}\b)", re.I)
+
+
+def answers_in(body: str) -> dict[str, str]:
+    """Reviewer answers written as ``Q-XXX-0001: text`` lines; text runs until the next command line."""
+    out: dict[str, str] = {}
+    current: str | None = None
+    for line in body.splitlines():
+        m = Q_ID.match(line.strip())
+        if m:
+            current = m.group(0)
+            out[current] = line.strip()[len(current):].lstrip(" :-")
+        elif current and line.strip() and not COMMAND.match(line):
+            out[current] = f"{out[current]} {line.strip()}".strip()
+        else:
+            current = None
+    return {q: a for q, a in out.items() if a}
+
+
+def _complete(interp: ReviewInterpretation, comment: dict) -> ReviewInterpretation:
+    """Fill gaps the LLM left: empty answers, and questions or commands it skipped.
+
+    A long comment answering many questions is where a model most often drops or
+    truncates actions, and an answer without its text teaches the agents nothing.
+    """
+    written = answers_in(comment["body"])
+    actions = list(interp.actions)
+    for a in actions:
+        if a.kind == "answer" and not (a.answer or "").strip() and a.question_id in written:
+            a.answer = written[a.question_id]
+    answered = {a.question_id for a in actions if a.kind == "answer"}
+    covered = {(a.kind, i) for a in actions for i in a.entry_ids}
+    rulings = {a.ruling for a in actions if a.kind == "ruling"}
+    for f in _fallback(comment).actions:
+        if f.kind == "answer" and f.question_id not in answered:
+            actions.append(f)
+        elif f.kind in ("approve", "reject") and any((f.kind, i) not in covered for i in f.entry_ids):
+            actions.append(f)
+        elif f.kind == "ruling" and not rulings:
+            actions.append(f)
+    return ReviewInterpretation(actions=actions)
+
+
+def repair_empty_answers(ctx: RunContext, comments: list[dict], pr_number: int) -> list[str]:
+    """Questions marked answered with no answer text (an earlier learner bug): recover the text."""
+    fixed = []
+    for c in comments:
+        for qid, text in answers_in(c["body"]).items():
+            q = ctx.store.questions.get(qid)
+            if q and q.status == "answered" and not q.answer:
+                q.answer = text
+                _add_ruling(ctx, f"{q.question} Answer: {text}", q.domain, f"@{c['author']} (PR #{pr_number})",
+                            q.id, q.entry_ids)
+                fixed.append(qid)
+    return fixed
+
+
 def _fallback(comment: dict) -> ReviewInterpretation:
     """Deterministic parsing of the documented command forms, used if the LLM fails."""
     actions: list[ReviewAction] = []
@@ -54,11 +111,13 @@ def _fallback(comment: dict) -> ReviewInterpretation:
         if low.startswith("approve"):
             actions.append(ReviewAction(kind="approve", entry_ids=E_ID.findall(s)))
         elif low.startswith("reject"):
-            actions.append(ReviewAction(kind="reject", entry_ids=E_ID.findall(s), answer=s))
+            # "reject X: duplicate of Y" rejects X only; ids after the colon are the reason
+            target = s.split(":", 1)[0]
+            actions.append(ReviewAction(kind="reject", entry_ids=E_ID.findall(target), answer=s))
         elif low.startswith("ruling:"):
             actions.append(ReviewAction(kind="ruling", ruling=s.split(":", 1)[1].strip(), ruling_scope="SHARED"))
-        elif (m := Q_ID.match(s)):
-            actions.append(ReviewAction(kind="answer", question_id=m.group(0), answer=s[len(m.group(0)):].lstrip(" :-")))
+    written = answers_in(comment["body"])
+    actions += [ReviewAction(kind="answer", question_id=q, answer=a) for q, a in written.items()]
     return ReviewInterpretation(actions=actions)
 
 
@@ -174,10 +233,14 @@ async def run(ctx: RunContext, state: dict) -> dict:
     recent = [p for p in prs if p["state"] == "open" or p.get("merged_at")][:10]
     for pr in recent:
         try:
-            comments = [c for c in gh.feedback(pr["number"]) if c["id"] not in seen]
+            all_comments = gh.feedback(pr["number"])
         except Exception as exc:
             ctx.report.errors.append(f"learner: PR #{pr['number']} comments: {exc}")
             continue
+        repaired = repair_empty_answers(ctx, [c for c in all_comments if c["id"] in seen], pr["number"])
+        if repaired:
+            ctx.report.rulings_applied.append(f"recovered answer text for {', '.join(repaired)}")
+        comments = [c for c in all_comments if c["id"] not in seen]
         for c in comments:
             prompt = f"## Comment by @{c['author']}\n{c['body']}\n\n{_context_for(ctx, c)}"
             try:
@@ -186,6 +249,7 @@ async def run(ctx: RunContext, state: dict) -> dict:
             except Exception as exc:
                 ctx.report.errors.append(f"learner: comment {c['id']}: {exc}; using command parsing")
                 interp = _fallback(c)
+            interp = _complete(interp, c)
             if not ctx.settings.dry_run_learning:
                 for a in interp.actions:
                     msg = apply_action(ctx, a, c, pr["number"])

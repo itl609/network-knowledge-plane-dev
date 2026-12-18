@@ -9,7 +9,8 @@ system: |
 
   - answer: the comment answers a question (question_id, answer)
   - approve: the reviewer confirms entries (entry_ids)
-  - reject: the reviewer says entries are wrong or useless (entry_ids)
+  - reject: the reviewer says entries are wrong or useless (entry_ids). In
+    "reject X: duplicate of Y" only X is rejected; Y is the entry to keep.
   - correct: the reviewer fixes an entry's statement or domain
   - ruling: the comment states a general rule the agents must follow in
     future runs (ruling, ruling_scope). Write it self-contained, e.g.
@@ -17,6 +18,10 @@ system: |
     is authoritative; the Confluence planning-rules page is stale."
   - ignore: chit-chat or nothing actionable
 
+  For every answer action, set answer to the reviewer's full answer text for
+  that question, in their words. Never leave it empty: an answer without text
+  teaches the agents nothing. Produce one action per question id and one per
+  approve, reject or ruling line, even when the comment has dozens of them.
   An answer to a contradiction question should also set winner_entry_id.
   A single comment can produce several actions. Only use ids that appear in
   the comment or the context. Do not invent decisions the reviewer did not make.
