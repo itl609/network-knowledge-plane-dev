@@ -90,7 +90,8 @@ async def run(ctx: RunContext, state: dict) -> dict:
         ctx.log.info("publisher: wiki path is not a git repo; files written locally only")
         return {"published": False}
     committed = wiki.commit_all(f"knowledge: {report.run_id} (+{len(report.added)} ~{len(report.updated)} "
-                                f"!{len(report.contradictions)} ?{len(report.questions)})")
+                                f"!{len(report.contradictions)} ?{len(report.questions)} "
+                                f"reviewer:{len(report.rulings_applied)} approved:{len(report.approved_on_merge)})")
     if not committed:
         ctx.log.info("publisher: nothing to commit")
         return {"published": False}

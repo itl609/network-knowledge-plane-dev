@@ -88,18 +88,35 @@ def _complete(interp: ReviewInterpretation, comment: dict) -> ReviewInterpretati
     return ReviewInterpretation(actions=actions)
 
 
-def repair_empty_answers(ctx: RunContext, comments: list[dict], pr_number: int) -> list[str]:
-    """Questions marked answered with no answer text (an earlier learner bug): recover the text."""
-    fixed = []
+def replay_missed(ctx: RunContext, comments: list[dict], pr_number: int) -> list[str]:
+    """Apply what already-processed comments asked for but an earlier run missed.
+
+    Covers questions left open or answered without text, approve/reject lines whose
+    entries are still under review, and ruling lines that were never stored. Safe to
+    run every time: anything already applied is skipped.
+    """
+    store = ctx.store
+    known_rulings = {r.text.strip().lower() for r in store.rulings.values()}
+    done: list[str] = []
     for c in comments:
-        for qid, text in answers_in(c["body"]).items():
-            q = ctx.store.questions.get(qid)
-            if q and q.status == "answered" and not q.answer:
-                q.answer = text
-                _add_ruling(ctx, f"{q.question} Answer: {text}", q.domain, f"@{c['author']} (PR #{pr_number})",
-                            q.id, q.entry_ids)
-                fixed.append(qid)
-    return fixed
+        for a in _fallback(c).actions:
+            if a.kind == "answer":
+                q = store.questions.get(a.question_id or "")
+                if not q or (q.status == "answered" and q.answer) or q.status == "withdrawn":
+                    continue
+            elif a.kind in ("approve", "reject"):
+                pending = (EntryStatus.PROPOSED, EntryStatus.DISPUTED)
+                a.entry_ids = [i for i in a.entry_ids if i in store.entries and store.entries[i].status in pending]
+                if not a.entry_ids:
+                    continue
+            elif a.kind == "ruling":
+                if not a.ruling or a.ruling.strip().lower() in known_rulings:
+                    continue
+                known_rulings.add(a.ruling.strip().lower())
+            msg = apply_action(ctx, a, c, pr_number)
+            if msg:
+                done.append(f"recovered: {msg}")
+    return done
 
 
 def _fallback(comment: dict) -> ReviewInterpretation:
@@ -237,9 +254,8 @@ async def run(ctx: RunContext, state: dict) -> dict:
         except Exception as exc:
             ctx.report.errors.append(f"learner: PR #{pr['number']} comments: {exc}")
             continue
-        repaired = repair_empty_answers(ctx, [c for c in all_comments if c["id"] in seen], pr["number"])
-        if repaired:
-            ctx.report.rulings_applied.append(f"recovered answer text for {', '.join(repaired)}")
+        if not ctx.settings.dry_run_learning:
+            ctx.report.rulings_applied += replay_missed(ctx, [c for c in all_comments if c["id"] in seen], pr["number"])
         comments = [c for c in all_comments if c["id"] not in seen]
         for c in comments:
             prompt = f"## Comment by @{c['author']}\n{c['body']}\n\n{_context_for(ctx, c)}"

@@ -56,18 +56,29 @@ def test_llm_answer_without_text_still_records_answer_and_ruling(mini_env, fake_
     assert any(r.question_id == q.id for r in store.rulings.values())
 
 
-def test_earlier_empty_answers_are_repaired_from_seen_comments(mini_env, fake_llm):
+def test_seen_comments_are_replayed_for_missed_actions(mini_env, fake_llm):
     q = _setup(mini_env, fake_llm)
     store = KnowledgeStore.load(mini_env.wiki_path)
     store.questions[q.id].status = "answered"  # what the buggy learner left behind
     store.questions[q.id].answer = None
+    other = next(x for x in store.open_questions() if x.id != q.id)  # skipped entirely by the LLM
+    proposed = next(e for e in store.entries.values() if e.status.value == "proposed")
     store.state["seen_comments"] = ["ic-9"]
     store.save()
     comment = {"id": "ic-9", "author": "ismail", "at": "2026-12-18T15:00:00Z",
-               "body": f"{q.id}: 80% is correct; the Confluence page is stale."}
+               "body": f"{q.id}: 80% is correct; the Confluence page is stale.\n"
+                       f"{other.id}: Yes, it was updated.\n"
+                       f"reject {proposed.id}: duplicate of {q.entry_ids[0]}\n"
+                       "ruling: Metro uses 80%."}
     r = asyncio.run(run_once(mini_env, llm=fake_llm, github=FakeGitHub("main", [comment]), run_id="run-3"))
     store = KnowledgeStore.load(mini_env.wiki_path)
     assert store.questions[q.id].answer == "80% is correct; the Confluence page is stale."
     assert any(q.id in x for x in r.rulings_applied)
     memory = (mini_env.wiki_path / ".nkp" / "memory" / "reviewer-rulings.jsonl").read_text()
     assert "Confluence page is stale" in memory
+    assert store.questions[other.id].status == "answered"
+    assert store.entries[proposed.id].status.value == "rejected"
+    assert any(x.text == "Metro uses 80%." for x in store.rulings.values())
+    # a second run changes nothing more
+    r4 = asyncio.run(run_once(mini_env, llm=fake_llm, github=FakeGitHub("main", [comment]), run_id="run-4"))
+    assert not r4.rulings_applied
