@@ -2,13 +2,17 @@
 
 Kept deliberately flat (no unions, closed objects) so the SDK's JSON-schema
 enforcement works across Copilot models.
+
+Do not use numeric bounds (``ge``/``le``/``gt``/``lt``) or length limits on
+these models: some Copilot models reject ``minimum``/``maximum`` in structured
+output schemas. Describe the range in ``description`` and clamp in code.
 """
 
 from __future__ import annotations
 
 from typing import Literal
 
-from pydantic import BaseModel, ConfigDict, Field
+from pydantic import BaseModel, ConfigDict, Field, field_validator
 
 
 class _Closed(BaseModel):
@@ -23,7 +27,12 @@ class ExtractedEntry(_Closed):
     domain_hint: str = Field(description="METRO, CDN, SC, POP, PNT, MOBILE or SHARED")
     also_relevant_to: list[str] = Field(default_factory=list)
     nature: Literal["explicit", "implicit"]
-    confidence: float = Field(ge=0, le=1)
+    confidence: float = Field(description="Between 0 and 1")
+
+    @field_validator("confidence")
+    @classmethod
+    def _clamp(cls, v: float) -> float:
+        return min(1.0, max(0.0, float(v)))
     evidence_quote: str = Field(description="Verbatim quote, or the query and result that shows it")
     keys: list[str] = Field(default_factory=list, description="Identifiers mentioned: devices, links, TG, CHG, INC, PF, rule ids")
     tags: list[str] = Field(default_factory=list)
