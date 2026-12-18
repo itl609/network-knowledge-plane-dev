@@ -40,21 +40,30 @@ def setup_logging(work_dir: Path, run_id: str, level: int = logging.INFO) -> Pat
     return path
 
 
-def prepare_wiki(settings: Settings, wiki: WikiRepo, gh: GitHubClient | None, run_id: str) -> tuple[str, dict | None]:
-    """Pick the branch this run writes to: the open knowledge PR, or a new branch from main."""
+def prepare_wiki(settings: Settings, wiki: WikiRepo, gh: GitHubClient | None,
+                 run_id: str) -> tuple[str, dict | None, bool]:
+    """Pick the branch this run writes to: the open knowledge PR's branch, a pushed branch that
+    never got its PR, or a new branch from main. The flag says the branch still needs a PR."""
     if not wiki.is_repo:
         settings.wiki_path.mkdir(parents=True, exist_ok=True)
-        return "local", None
+        return "local", None, False
     if gh is None:
-        return wiki.current_branch(), None
+        return wiki.current_branch(), None, False
     open_pr = gh.open_pr()
     if open_pr:
         branch = open_pr["head"]["ref"]
         wiki.checkout_pr_branch(branch)
-        return branch, open_pr
+        return branch, open_pr, False
+    # A branch pushed by a run that failed before its PR was opened: continue on it, so its
+    # knowledge is not extracted again, and open the PR at the end of this run.
+    stale = gh.unpublished_branch() if hasattr(gh, "unpublished_branch") else None
+    if stale:
+        log.info("continuing on %s, which was pushed but has no PR yet", stale)
+        wiki.checkout_pr_branch(stale)
+        return stale, None, True
     branch = f"nkp/update-{run_id.removeprefix('run-')}"
     wiki.new_branch(branch, settings.wiki_base_branch)
-    return branch, None
+    return branch, None, False
 
 
 async def run_once(settings: Settings, llm: LLM | None = None, github: GitHubClient | None = None,
@@ -73,7 +82,7 @@ async def run_once(settings: Settings, llm: LLM | None = None, github: GitHubCli
     token = settings.github_token
     gh = github if github is not None else (
         GitHubClient(settings.wiki_repo, token) if settings.publish and token and wiki.is_repo else None)
-    branch, open_pr = prepare_wiki(settings, wiki, gh, run_id)
+    branch, open_pr, needs_pr = prepare_wiki(settings, wiki, gh, run_id)
     log.info("run %s on branch %s (open PR: %s)", run_id, branch, open_pr["number"] if open_pr else "none")
 
     connectors, extra = build_connectors(settings.sources_file)
@@ -99,12 +108,12 @@ async def run_once(settings: Settings, llm: LLM | None = None, github: GitHubCli
             async with AsyncSqliteSaver.from_conn_string(str(checkpoint_path(ctx))) as saver:
                 graph = build_graph(ctx, checkpointer=saver)
                 final = await graph.ainvoke(
-                    {"run_id": run_id, "branch": branch, "open_pr": open_pr, "trace": []},
+                    {"run_id": run_id, "branch": branch, "open_pr": open_pr, "needs_pr": needs_pr, "trace": []},
                     config={"configurable": {"thread_id": run_id}, "recursion_limit": 40},
                 )
         except ImportError:  # pragma: no cover
             graph = build_graph(ctx)
-            final = await graph.ainvoke({"run_id": run_id, "branch": branch, "open_pr": open_pr, "trace": []})
+            final = await graph.ainvoke({"run_id": run_id, "branch": branch, "open_pr": open_pr, "needs_pr": needs_pr, "trace": []})
         ctx.report.notes.append("agents: " + " -> ".join(final.get("trace", [])))
     finally:
         ctx.catalog.close()

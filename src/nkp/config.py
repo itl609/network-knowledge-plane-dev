@@ -40,6 +40,8 @@ class Settings(BaseModel):
     hindsight_url: str = "http://localhost:8888"
     max_items_per_run: int = 200
     max_chars_per_item: int = 24000
+    max_questions_per_item: int = 2  # extractor questions kept per source item
+    max_new_questions_per_run: int = 40  # contradiction questions are always added on top
     exclude: list[str] = Field(default_factory=list)  # glob patterns of item ids to skip
     publish: bool = True  # False = write the wiki locally, no push or PR
     dry_run_learning: bool = False

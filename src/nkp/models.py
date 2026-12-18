@@ -172,6 +172,7 @@ class RunReport(BaseModel):
     contradictions: list[str] = Field(default_factory=list)
     superseded: list[str] = Field(default_factory=list)
     questions: list[str] = Field(default_factory=list)
+    questions_dropped: int = 0  # questions skipped because the per-run budget was spent
     rulings_applied: list[str] = Field(default_factory=list)
     approved_on_merge: list[str] = Field(default_factory=list)
     domains_touched: list[str] = Field(default_factory=list)

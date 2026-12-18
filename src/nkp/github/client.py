@@ -2,11 +2,34 @@
 
 from __future__ import annotations
 
+import json
 from typing import Any
 
 import httpx
 
 BOT_MARKER = "<!-- nkp-bot -->"
+
+
+class GitHubAPIError(RuntimeError):
+    """A GitHub API call failed. Carries GitHub's own error text, which says why."""
+
+    def __init__(self, method: str, url: str, status: int, detail: str):
+        self.status = status
+        self.detail = detail
+        super().__init__(f"GitHub {method} {url} -> {status}: {detail}")
+
+
+def _check(r: httpx.Response) -> httpx.Response:
+    if r.is_success:
+        return r
+    try:
+        data = r.json()
+        msg = data.get("message", "")
+        errs = "; ".join(e.get("message") or json.dumps(e) for e in data.get("errors", []) if isinstance(e, dict))
+        detail = f"{msg} ({errs})" if errs else msg
+    except Exception:
+        detail = r.text[:500]
+    raise GitHubAPIError(r.request.method, str(r.request.url), r.status_code, detail or r.reason_phrase)
 
 
 class GitHubClient:
@@ -30,7 +53,7 @@ class GitHubClient:
         page = 1
         while True:
             r = self.http.get(self._r(path), params={**params, "per_page": 100, "page": page})
-            r.raise_for_status()
+            _check(r)
             batch = r.json()
             out.extend(batch)
             if len(batch) < 100:
@@ -47,15 +70,32 @@ class GitHubClient:
         prs = self.list_prs("open", head_prefix)
         return prs[0] if prs else None
 
+    def pr_for_branch(self, branch: str, state: str = "open") -> dict | None:
+        r = _check(self.http.get(self._r("/pulls"), params={"head": f"{self.owner}:{branch}", "state": state}))
+        prs = r.json()
+        return prs[0] if prs else None
+
+    def unpublished_branch(self, prefix: str = "nkp/") -> str | None:
+        """Newest pushed knowledge branch that never got a PR (e.g. a run failed while opening it)."""
+        r = self.http.get(self._r(f"/git/matching-refs/heads/{prefix}"))
+        if not r.is_success:
+            return None
+        names = sorted((ref["ref"].removeprefix("refs/heads/") for ref in r.json()), reverse=True)
+        for name in names:  # nkp/update-<timestamp>: newest first
+            if self.pr_for_branch(name, state="all") is None:
+                return name
+        return None
+
     def create_pr(self, head: str, base: str, title: str, body: str) -> dict:
         r = self.http.post(self._r("/pulls"), json={"head": head, "base": base, "title": title, "body": body})
-        r.raise_for_status()
-        return r.json()
+        if r.status_code == 422 and "already exists" in r.text:
+            existing = self.pr_for_branch(head)
+            if existing:
+                return self.update_pr(existing["number"], title, body)
+        return _check(r).json()
 
     def update_pr(self, number: int, title: str, body: str) -> dict:
-        r = self.http.patch(self._r(f"/pulls/{number}"), json={"title": title, "body": body})
-        r.raise_for_status()
-        return r.json()
+        return _check(self.http.patch(self._r(f"/pulls/{number}"), json={"title": title, "body": body})).json()
 
     def add_labels(self, number: int, labels: list[str]) -> None:
         self.http.post(self._r(f"/issues/{number}/labels"), json={"labels": labels})
@@ -66,7 +106,7 @@ class GitHubClient:
 
     def comment(self, number: int, body: str) -> None:
         r = self.http.post(self._r(f"/issues/{number}/comments"), json={"body": f"{body}\n\n{BOT_MARKER}"})
-        r.raise_for_status()
+        _check(r)
 
     # ---------------------------------------------------------------- feedback
     def feedback(self, number: int) -> list[dict]:

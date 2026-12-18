@@ -27,12 +27,16 @@ def _branch_reports(ctx: RunContext, run_ids: list[str]) -> list[RunReport]:
     return out
 
 
-async def _summary(ctx: RunContext, branch_ids: list[str]) -> PRSummary:
+async def _summary(ctx: RunContext, branch_ids: list[str], reports: list[RunReport]) -> PRSummary:
     r = ctx.report
+    reports = reports or [r]
+    added = len({i for x in reports for i in x.added})
+    updated = len({i for x in reports for i in x.updated})
+    contradictions = [c for x in reports for c in x.contradictions]
     fallback = PRSummary(
-        headline=f"Knowledge update: {len(r.added)} new, {len(r.updated)} updated, "
-                 f"{len(r.contradictions)} contradictions, {len(r.questions)} questions",
-        highlights=[*(f"Contradiction: {c}" for c in r.contradictions[:3]),
+        headline=f"Knowledge update: {added} new, {updated} updated, "
+                 f"{len(contradictions)} contradictions, {len(ctx.store.open_questions())} questions",
+        highlights=[*(f"Contradiction: {c}" for c in contradictions[:3]),
                     *(f"Domains touched: {', '.join(r.domains_touched)}" for _ in [0] if r.domains_touched)],
     )
     if not branch_ids:
@@ -95,11 +99,13 @@ async def run(ctx: RunContext, state: dict) -> dict:
         return {"published": False}
 
     wiki.push(branch)
-    summary = await _summary(ctx, be[branch])
-    body = build_pr_body(store, be[branch], _branch_reports(ctx, br[branch]), summary.headline, summary.highlights)
+    reports = _branch_reports(ctx, br[branch])
+    summary = await _summary(ctx, be[branch], reports)
+    body = build_pr_body(store, be[branch], reports, summary.headline, summary.highlights,
+                         wiki_url=f"https://github.com/{settings.wiki_repo}/blob/{branch}")
     title = f"Knowledge update: {summary.headline}"[:120] if not summary.headline.lower().startswith("knowledge") \
         else summary.headline[:120]
-    pr = state.get("open_pr")
+    pr = state.get("open_pr") or ctx.github.pr_for_branch(branch)
     if pr:
         pr = ctx.github.update_pr(pr["number"], title, body)
     else:

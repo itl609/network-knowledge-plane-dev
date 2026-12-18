@@ -94,7 +94,7 @@ async def run(ctx: RunContext, state: dict) -> dict:
                 "location": item.location,
                 "entry": data,
             })
-        for q in res.questions:
+        for q in res.questions[: ctx.settings.max_questions_per_item]:
             questions.append({"source_id": item.id, "source_title": item.title, "question": q,
                               "domain_hint": res.entries[0].domain_hint if res.entries else "SHARED"})
     if ids and len(failed) == len(ids):

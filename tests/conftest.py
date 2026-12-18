@@ -85,9 +85,10 @@ def _reconciler(prompt: str, schema, tools):
         idx = int(block.split(" ", 1)[0])
         neighbours = re.findall(r"^- ((?:METRO)-[A-Z]+-\d{4}) \[", block, re.M)
         stmt = re.search(r"Statement: (.*)", block).group(1)
-        if "70%" in stmt and neighbours:
+        if neighbours and "NUMBERS DIFFER" in block and "upgraded when" in stmt:
             decisions.append({"candidate_index": idx, "action": "contradiction", "target_id": neighbours[0],
-                              "winner": "existing", "authority_note": "Code and PF-2026-031 outrank an older Confluence page.",
+                              "winner": "existing" if "70%" in stmt else "candidate",
+                              "authority_note": "Code and PF-2026-031 outrank an older Confluence page.",
                               "question": "Is the 70% threshold on the Confluence page stale?"})
         elif neighbours and "upgraded when" in stmt:
             decisions.append({"candidate_index": idx, "action": "duplicate", "target_id": neighbours[0]})

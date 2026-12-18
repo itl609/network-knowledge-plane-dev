@@ -1,4 +1,11 @@
-"""Pull-request description for a knowledge update."""
+"""Pull-request description for a knowledge update.
+
+GitHub rejects a PR body over 65,536 characters with a 422, and a first run over a whole
+source pack easily produces hundreds of entries and questions. The body is therefore a
+review guide, not a full listing: summary, contradictions, the most useful questions and a
+short entry list per domain, with links to the domain pages that hold everything. Every
+section is capped and the whole body is kept under ``MAX_BODY``.
+"""
 
 from __future__ import annotations
 
@@ -8,9 +15,24 @@ from nkp.github.client import BOT_MARKER
 from nkp.models import RunReport
 from nkp.store.kb import KnowledgeStore
 
+MAX_BODY = 60_000  # GitHub's hard limit is 65,536; keep a margin
+MAX_QUESTIONS = 40
+MAX_ENTRIES_PER_DOMAIN = 25
+MAX_CONTRADICTIONS = 30
+
+
+def _fit(sections: list[list[str]], limit: int) -> str:
+    """Join sections, dropping trailing lines of the last ones until the body fits."""
+    text = "\n".join(line for sec in sections for line in sec)
+    if len(text) <= limit:
+        return text
+    note = "\n\n_The rest of this description was cut to fit GitHub's size limit. See the domain pages in the diff._"
+    return text[: limit - len(note)].rsplit("\n", 1)[0] + note
+
 
 def build_pr_body(store: KnowledgeStore, branch_ids: list[str], reports: list[RunReport],
-                  headline: str, highlights: list[str]) -> str:
+                  headline: str, highlights: list[str], wiki_url: str = "",
+                  max_body: int = MAX_BODY) -> str:
     entries = [store.entries[i] for i in dict.fromkeys(branch_ids) if i in store.entries]
     by_domain: dict[str, list] = defaultdict(list)
     for e in entries:
@@ -18,50 +40,71 @@ def build_pr_body(store: KnowledgeStore, branch_ids: list[str], reports: list[Ru
     disputed = [e for e in entries if e.status.value == "disputed"]
     questions = sorted(store.open_questions(), key=lambda q: q.id)
 
-    lines = [BOT_MARKER, f"## {headline}", ""]
-    lines += [f"- {h}" for h in highlights]
-    lines += ["", "### Changes by domain", "", "| Domain | Entries in this PR | Disputed | Open questions |",
-              "| --- | --- | --- | --- |"]
-    for d in sorted(by_domain):
-        lines.append(f"| {d} | {len(by_domain[d])} | {sum(e.status.value == 'disputed' for e in by_domain[d])} | "
-                     f"{sum(q.domain == d for q in questions)} |")
+    def page(d: str) -> str:
+        return f"[{d}]({wiki_url}/domains/{d}.md)" if wiki_url else d
 
-    lines += ["", "### Contradictions to settle first", ""]
-    if disputed:
-        seen: set[frozenset] = set()
-        for e in disputed:
-            for other in e.contradicts:
-                pair = frozenset((e.id, other))
-                if pair in seen or other not in store.entries:
-                    continue
+    head = [BOT_MARKER, f"## {headline}", "", *[f"- {h}" for h in highlights]]
+    head += ["", "### Changes by domain", "", "| Domain | Entries in this PR | Disputed | Open questions |",
+             "| --- | --- | --- | --- |"]
+    for d in sorted(by_domain):
+        head.append(f"| {page(d)} | {len(by_domain[d])} | {sum(e.status.value == 'disputed' for e in by_domain[d])} | "
+                    f"{sum(q.domain == d for q in questions)} |")
+
+    conflicts = ["", "### Contradictions to settle first", ""]
+    pairs: list[tuple] = []
+    seen: set[frozenset] = set()
+    for e in disputed:
+        for other in e.contradicts:
+            pair = frozenset((e.id, other))
+            if pair not in seen and other in store.entries:
                 seen.add(pair)
-                o = store.entries[other]
-                lines += [f"- **{e.id}** “{e.statement}”", f"  vs **{o.id}** “{o.statement}”",
-                          f"  Agent view: {e.authority_note or o.authority_note or 'unclear'}"]
-    else:
-        lines.append("None.")
+                pairs.append((e, store.entries[other]))
+    for e, o in pairs[:MAX_CONTRADICTIONS]:
+        conflicts += [f"- **{e.id}** “{e.statement}”", f"  vs **{o.id}** “{o.statement}”",
+                      f"  Agent view: {e.authority_note or o.authority_note or 'unclear'}"]
+    if len(pairs) > MAX_CONTRADICTIONS:
+        conflicts.append(f"- …and {len(pairs) - MAX_CONTRADICTIONS} more, marked disputed on the domain pages.")
+    if not pairs:
+        conflicts.append("None.")
 
-    lines += ["", "### Questions for reviewers", "",
-              "Answer in a PR comment that starts with the question id, e.g. `Q-METRO-0001: <answer>`. "
-              "You can also write `approve <entry id>`, `reject <entry id>: <why>`, or `ruling: <rule to follow>`.", ""]
-    lines += [f"- [ ] **{q.id}** ({q.domain}): {q.question}" + (f" _(entries: {', '.join(q.entry_ids)})_" if q.entry_ids else "")
-              for q in questions] or ["None."]
+    # questions tied to contradictions first, then the rest in id order
+    contested = {i for pair in seen for i in pair}
+    ranked = sorted(questions, key=lambda q: (not (set(q.entry_ids) & contested), q.id))
+    ask = ["", f"### Questions for reviewers ({len(questions)} open)", "",
+           "Answer in a PR comment that starts with the question id, e.g. `Q-METRO-0001: <answer>`. "
+           "You can also write `approve <entry id>`, `reject <entry id>: <why>`, or `ruling: <rule to follow>`.", ""]
+    ask += [f"- [ ] **{q.id}** ({q.domain}): {q.question}"
+            + (f" _(entries: {', '.join(q.entry_ids[:5])})_" if q.entry_ids else "")
+            for q in ranked[:MAX_QUESTIONS]] or ["None."]
+    if len(questions) > MAX_QUESTIONS:
+        ask.append(f"- …and {len(questions) - MAX_QUESTIONS} more under “Open questions for reviewers” "
+                   "on each domain page.")
 
-    lines += ["", "### Entries", ""]
-    for d in sorted(by_domain):
-        lines += [f"<details><summary>{d}: {len(by_domain[d])} entries</summary>", ""]
-        for e in sorted(by_domain[d], key=lambda x: x.id):
-            src = ", ".join(sorted({ev.source_system for ev in e.evidence}))
-            lines.append(f"- `{e.id}` [{e.type}, {e.status.value}, conf {e.confidence:.2f}] **{e.title}**: {e.statement} _(sources: {src})_")
-        lines += ["", "</details>", ""]
-
-    lines += ["### Runs in this PR", "", "| Run | Changed items | Added | Updated | Merged | Contradictions | Questions | Reviewer actions | Errors |",
-              "| --- | --- | --- | --- | --- | --- | --- | --- | --- |"]
-    for r in reports:
-        lines.append(f"| `{r.run_id}` | {r.items_changed} | {len(r.added)} | {len(r.updated)} | {len(r.merged)} | "
-                     f"{len(r.contradictions)} | {len(r.questions)} | {len(r.rulings_applied)} | {len(r.errors)} |")
+    runs = ["", "### Runs in this PR", "",
+            "| Run | Changed items | Added | Updated | Merged | Contradictions | Questions | Reviewer actions | Errors |",
+            "| --- | --- | --- | --- | --- | --- | --- | --- | --- |"]
+    for r in reports[-20:]:
+        runs.append(f"| `{r.run_id}` | {r.items_changed} | {len(r.added)} | {len(r.updated)} | {len(r.merged)} | "
+                    f"{len(r.contradictions)} | {len(r.questions)} | {len(r.rulings_applied)} | {len(r.errors)} |")
     errs = [e for r in reports for e in r.errors]
     if errs:
-        lines += ["", "<details><summary>Errors</summary>", "", *[f"- {e}" for e in errs[:40]], "", "</details>"]
-    lines += ["", "_Generated by the NDSS Network Knowledge Plane agents. Merging marks these entries approved on the next run._"]
-    return "\n".join(lines)
+        runs += ["", f"<details><summary>Errors ({len(errs)})</summary>", "",
+                 *[f"- {e[:300]}" for e in errs[:20]], "", "</details>"]
+    runs += ["", "_Generated by the NDSS Network Knowledge Plane agents. Merging marks these entries approved on the next run._"]
+
+    listing = ["", "### Entries", "",
+               f"Showing up to {MAX_ENTRIES_PER_DOMAIN} per domain, lowest confidence first. "
+               "The domain pages in this PR hold every entry.", ""]
+    for d in sorted(by_domain):
+        items = sorted(by_domain[d], key=lambda x: (x.status.value != "disputed", x.confidence, x.id))
+        listing += [f"<details><summary>{d}: {len(items)} entries</summary>", ""]
+        for e in items[:MAX_ENTRIES_PER_DOMAIN]:
+            src = ", ".join(sorted({ev.source_system for ev in e.evidence}))
+            stmt = e.statement if len(e.statement) <= 300 else e.statement[:297] + "…"
+            listing.append(f"- `{e.id}` [{e.type}, {e.status.value}, conf {e.confidence:.2f}] **{e.title}**: {stmt} _(sources: {src})_")
+        if len(items) > MAX_ENTRIES_PER_DOMAIN:
+            listing.append(f"- …and {len(items) - MAX_ENTRIES_PER_DOMAIN} more on {page(d)}.")
+        listing += ["", "</details>", ""]
+
+    # the entry listing is the least important part, so it goes last and is cut first
+    return _fit([head, conflicts, ask, runs, listing], max_body)

@@ -3,6 +3,7 @@
     learner -> scout -> (changes?) -> profiler -> extractor -> classifier
             -> reconciler -> scribe -> publisher
                      \\-> (only reviewer feedback) -> scribe -> publisher
+                     \\-> (nothing new, branch still needs its PR) -> publisher
                      \\-> (nothing new) -> END
 
 Each node is one agent with one job. Nodes share serialisable state (ids,
@@ -25,6 +26,7 @@ class LoopState(TypedDict, total=False):
     run_id: str
     branch: str
     open_pr: dict | None
+    needs_pr: bool
     changed_item_ids: list[str]
     new_hashes: dict[str, str]
     systems: dict[str, int]
@@ -68,6 +70,8 @@ def _after_scout(ctx: RunContext):
         r = ctx.report
         if r.rulings_applied or r.approved_on_merge:
             return "scribe"
+        if state.get("needs_pr"):  # branch has unpublished knowledge from a failed run
+            return "publisher"
         return END
 
     return route
@@ -79,7 +83,7 @@ def build_graph(ctx: RunContext, checkpointer: Any = None):
         g.add_node(name, _node(ctx, name))
     g.add_edge(START, "learner")
     g.add_edge("learner", "scout")
-    g.add_conditional_edges("scout", _after_scout(ctx), ["profiler", "scribe", END])
+    g.add_conditional_edges("scout", _after_scout(ctx), ["profiler", "scribe", "publisher", END])
     g.add_edge("profiler", "extractor")
     g.add_edge("extractor", "classifier")
     g.add_edge("classifier", "reconciler")

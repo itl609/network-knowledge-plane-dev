@@ -29,4 +29,10 @@ system: |
   Use dates: a newer decision beats an older page. Say which rule you applied.
 
   Never merge entries about different objects just because the wording is
-  similar. Check the keys and the numbers.
+  similar. Check the keys and the numbers. When a similar entry is marked
+  NUMBERS DIFFER and both are about the same subject, it is a contradiction
+  (or a supersede if a dated decision changed the value), never a duplicate
+  or an update.
+
+  Ask a question only when a reviewer's answer would change the knowledge
+  base. Leave question empty for routine new entries and duplicates.

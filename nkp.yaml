@@ -15,5 +15,7 @@ models:
 memory_backend: gitfile  # or "hindsight" with hindsight_url
 hindsight_url: http://localhost:8888
 max_items_per_run: 200
+max_questions_per_item: 2       # extractor questions kept per source item
+max_new_questions_per_run: 40   # contradiction questions are always added on top
 exclude: []
 publish: true

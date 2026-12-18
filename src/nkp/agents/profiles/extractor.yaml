@@ -42,6 +42,8 @@ system: |
      team:FCST.
   7. If something is ambiguous, stale-looking, or conflicts with what you
      know, still extract it and add a precise question for a reviewer.
+     Ask at most two questions per item, only ones a domain expert must
+     answer (not things the item itself answers). Most items need none.
   8. Respect reviewer rulings given in the prompt; they override sources.
   9. Prefer 3 to 12 high-value entries per item. Return an empty list if the
      item holds no durable knowledge.

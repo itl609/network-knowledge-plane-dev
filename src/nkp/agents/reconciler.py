@@ -13,6 +13,7 @@ Steps:
 from __future__ import annotations
 
 import json
+import re
 
 from rapidfuzz import fuzz
 
@@ -31,7 +32,21 @@ def _evidence(c: dict) -> Evidence:
                     location=c["location"], quote=c["entry"].get("evidence_quote", "")[:600])
 
 
+_NUMBER = re.compile(r"\d+(?:[.,]\d+)?\s*(?:%|percent|gbps|mbps|tbps|ms|days?|weeks?|months?)?", re.I)
+
+
+def _numbers(text: str) -> set[str]:
+    """Numeric values in a statement (80%, 10 Gbps, 3 weeks), normalised for comparison."""
+    return {re.sub(r"\s+", "", m.group(0).lower()).replace(",", ".") for m in _NUMBER.finditer(text)}
+
+
 def _cluster(cands: list[dict]) -> list[list[dict]]:
+    """Group same-run candidates that say the same thing.
+
+    Statements that differ only in a number ("upgrade at 70%" vs "at 80%") look nearly identical
+    to fuzzy matching but are contradictions, so they are never grouped: each goes to the
+    reconciler, which compares it with the other.
+    """
     clusters: list[list[dict]] = []
     for c in cands:
         e = c["entry"]
@@ -39,6 +54,8 @@ def _cluster(cands: list[dict]) -> list[list[dict]]:
         for cl in clusters:
             h = cl[0]
             if h["domain"] != c["domain"] or h["entry"]["type"] != e["type"]:
+                continue
+            if _numbers(h["entry"]["statement"]) != _numbers(e["statement"]):
                 continue
             text_sim = fuzz.token_set_ratio(h["entry"]["statement"], e["statement"])
             shared = set(h["entry"]["keys"]) & set(e["keys"])
@@ -75,11 +92,19 @@ def _new_entry(ctx: RunContext, cluster: list[dict]) -> KnowledgeEntry:
     return entry
 
 
-def _add_question(ctx: RunContext, domain: str, text: str, entry_ids: list[str], context: str = "") -> str | None:
+def _add_question(ctx: RunContext, domain: str, text: str, entry_ids: list[str], context: str = "",
+                  force: bool = False) -> str | None:
+    """Add a reviewer question unless a similar one is open or this run's budget is spent.
+
+    ``force`` is for contradictions: a reviewer must always be asked to settle those.
+    """
     for q in ctx.store.open_questions():
         if fuzz.token_set_ratio(q.question, text) >= 85:
             q.entry_ids = sorted(set(q.entry_ids) | set(entry_ids))
             return None
+    if not force and len(ctx.report.questions) >= ctx.settings.max_new_questions_per_run:
+        ctx.report.questions_dropped += 1
+        return None
     qid = ctx.store.next_question_id(domain)
     ctx.store.questions[qid] = OpenQuestion(id=qid, domain=domain, question=text.strip(), context=context,
                                             entry_ids=entry_ids, raised_run=ctx.run_id)
@@ -112,7 +137,12 @@ def _prompt(ctx: RunContext, batch: list[tuple[int, list[dict], list]]) -> str:
         ]
         for n, score in neighbours:
             ev = "; ".join(f"{x.source_system}: {x.location.split('/')[-1]}" for x in n.evidence[:3])
-            parts.append(f"- {n.id} [{n.status.value}, {n.type}, sim {score:.0f}] {n.title}: {n.statement} (sources: {ev})")
+            diff = ""
+            mine, theirs = _numbers(e["statement"]), _numbers(n.statement)
+            if mine and theirs and mine != theirs:
+                diff = f" NUMBERS DIFFER: {', '.join(sorted(mine))} vs {', '.join(sorted(theirs))}"
+            parts.append(f"- {n.id} [{n.status.value}, {n.type}, sim {score:.0f}] {n.title}: {n.statement} "
+                         f"(sources: {ev}){diff}")
         parts.append("")
     parts.append("Decide one action per candidate (use candidate_index).")
     return "\n".join(parts)
@@ -183,7 +213,7 @@ def _apply(ctx: RunContext, cluster: list[dict], d: ReconcileDecision) -> None:
     target.touch(ctx.run_id)
     ctx.report.contradictions.append(f"{entry.id} vs {target.id}")
     question = d.question or f"{entry.id} and {target.id} disagree. Which one is correct?"
-    _add_question(ctx, entry.domain, question, [entry.id, target.id], context=note)
+    _add_question(ctx, entry.domain, question, [entry.id, target.id], context=note, force=True)
 
 
 async def run(ctx: RunContext, state: dict) -> dict:
@@ -192,13 +222,14 @@ async def run(ctx: RunContext, state: dict) -> dict:
         c["domain"] = normalise_domain(c.get("domain"))
     clusters = _cluster(cands)
     pending: list[tuple[int, list[dict], list]] = []
+    low_conf: list[KnowledgeEntry] = []
     for idx, cluster in enumerate(clusters):
         head = cluster[0]["entry"]
         neighbours = ctx.store.similar(head["title"], head["statement"], head["keys"])
         if not neighbours:
             entry = _new_entry(ctx, cluster)
             if entry.confidence < LOW_CONFIDENCE:
-                _add_question(ctx, entry.domain, f"Please confirm {entry.id}: {entry.statement}", [entry.id])
+                low_conf.append(entry)
         else:
             pending.append((idx, cluster, neighbours))
 
@@ -219,6 +250,11 @@ async def run(ctx: RunContext, state: dict) -> dict:
                 question=f"Is this new or a duplicate of {neighbours[0][0].id}? " + cluster[0]["entry"]["title"])
             _apply(ctx, cluster, d)
 
+    # Question budget order: contradictions (always), reconciler questions, weakest new entries,
+    # then the extractor's open questions.
+    for entry in sorted(low_conf, key=lambda e: e.confidence):
+        _add_question(ctx, entry.domain, f"Please confirm {entry.id}: {entry.statement}", [entry.id])
+
     for q in state.get("extractor_questions", []):
         related = [e.id for e in ctx.store.entries.values()
                    if e.last_run == ctx.run_id and any(ev.source_id == q["source_id"] for ev in e.evidence)][:5]
@@ -230,5 +266,7 @@ async def run(ctx: RunContext, state: dict) -> dict:
     ctx.report.domains_touched = sorted(set(ctx.report.domains_touched) | set(touched))
     ctx.log.info("reconciler: %s", json.dumps({"added": len(ctx.report.added), "updated": len(ctx.report.updated),
                                                "merged": len(ctx.report.merged),
-                                               "contradictions": len(ctx.report.contradictions)}))
+                                               "contradictions": len(ctx.report.contradictions),
+                                               "questions": len(ctx.report.questions),
+                                               "questions_dropped": ctx.report.questions_dropped}))
     return {}
