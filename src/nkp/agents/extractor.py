@@ -97,6 +97,10 @@ async def run(ctx: RunContext, state: dict) -> dict:
         for q in res.questions:
             questions.append({"source_id": item.id, "source_title": item.title, "question": q,
                               "domain_hint": res.entries[0].domain_hint if res.entries else "SHARED"})
+    if ids and len(failed) == len(ids):
+        # Nothing was extracted: do not publish an empty PR, fail the run loudly instead.
+        first = next((e for e in ctx.report.errors if e.startswith("extractor:")), "unknown error")
+        raise RuntimeError(f"All {len(ids)} extractions failed; nothing published. First error: {first}")
     ctx.report.candidates = len(candidates)
     ctx.log.info("extractor: %d candidates, %d questions from %d items", len(candidates), len(questions), len(ids))
     return {"candidates": candidates, "extractor_questions": questions, "failed_item_ids": failed}
