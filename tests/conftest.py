@@ -107,6 +107,21 @@ def _learner(prompt: str, schema, tools):
                          "ruling_scope": "METRO"}]}
 
 
+def _distiller(prompt: str, schema, tools):
+    items = []
+    for block in prompt.split("### ")[1:]:
+        qid = block.split(" ", 1)[0]
+        answer = re.search(r"Answer by [^:]*: (.*)", block).group(1)
+        if answer.lower().startswith("confirmed"):
+            items.append({"question_id": qid, "action": "confirm"})
+        elif answer.lower().startswith("duplicate"):
+            items.append({"question_id": qid, "action": "none"})
+        else:
+            items.append({"question_id": qid, "action": "add", "type": "rule", "title": "Reviewer answer",
+                          "statement": answer})
+    return {"items": items}
+
+
 @pytest.fixture()
 def fake_llm() -> FakeLLM:
     return FakeLLM({
@@ -116,4 +131,5 @@ def fake_llm() -> FakeLLM:
         "scribe": lambda p, s, t: {"summary": "Metro planning upgrades GEA cablelinks at 80% utilisation."},
         "publisher": lambda p, s, t: {"headline": "Metro thresholds", "highlights": ["One contradiction"]},
         "learner": _learner,
+        "distiller": _distiller,
     })

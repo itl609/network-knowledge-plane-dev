@@ -68,7 +68,7 @@ def _after_scout(ctx: RunContext):
         if state.get("changed_item_ids"):
             return "profiler"
         r = ctx.report
-        if r.rulings_applied or r.approved_on_merge:
+        if r.rulings_applied or r.approved_on_merge or r.added:  # reviewer feedback changed the wiki
             return "scribe"
         if state.get("needs_pr"):  # branch has unpublished knowledge from a failed run
             return "publisher"

@@ -12,10 +12,10 @@ from __future__ import annotations
 
 import re
 
-from nkp.agents.schemas import ReviewAction, ReviewInterpretation
+from nkp.agents.schemas import DistillResult, ReviewAction, ReviewInterpretation
 from nkp.context import RunContext, profile
 from nkp.domains import normalise_domain
-from nkp.models import EntryStatus, Ruling
+from nkp.models import EntryStatus, Evidence, KnowledgeEntry, Ruling, utcnow
 
 Q_ID = re.compile(r"\bQ-[A-Z]+-\d{4}\b")
 E_ID = re.compile(r"\b(?:METRO|CDN|SC|POP|PNT|MOBILE|SHARED)-(?:FACT|REL|RULE|PRAC|DEC|DEF|LES|ISS)-\d{4}\b")
@@ -161,6 +161,7 @@ def apply_action(ctx: RunContext, a: ReviewAction, comment: dict, pr_number: int
         for i in ids:
             e = store.entries[i]
             e.status = EntryStatus.REJECTED
+            e.verified_by = list(dict.fromkeys([*e.verified_by, f"rejected by {who}"]))
             e.touch(ctx.run_id)
             ctx.memory.retain("extractor", f"Reviewer rejected '{e.title}': {e.statement}. Reason: {a.answer or 'not given'}",
                               context=who, tags=[e.domain])
@@ -219,6 +220,71 @@ def apply_action(ctx: RunContext, a: ReviewAction, comment: dict, pr_number: int
     return None
 
 
+DISTILL_BATCH = 10
+
+
+async def distill_answers(ctx: RunContext) -> list[str]:
+    """Write answered questions into the wiki: new approved entries, or approval of confirmed ones.
+
+    Runs over every answered question not distilled yet, so answers recovered from older
+    comments are covered too.
+    """
+    store = ctx.store
+    todo = sorted((q for q in store.questions.values() if q.status == "answered" and q.answer and not q.distilled),
+                  key=lambda q: q.id)
+    done: list[str] = []
+    system = profile("distiller")["system"]
+    for start in range(0, len(todo), DISTILL_BATCH):
+        batch = todo[start:start + DISTILL_BATCH]
+        parts = []
+        for q in batch:
+            parts += [f"### {q.id} ({q.domain})", f"Question: {q.question}", f"Answer by {q.answered_by}: {q.answer}",
+                      "Entries the question was about:"]
+            parts += [f"- {e.id} [{e.status.value}] {e.title}: {e.statement}"
+                      for e in (store.entries.get(i) for i in q.entry_ids) if e] or ["- none"]
+            parts.append("")
+        try:
+            res = await ctx.llm.structured(agent="distiller", system=system, prompt="\n".join(parts),
+                                           schema=DistillResult, weight="heavy")
+        except Exception as exc:
+            ctx.report.errors.append(f"learner: distilling answers {batch[0].id}..: {exc}")
+            continue
+        by_id = {d.question_id: d for d in res.items}
+        for q in batch:
+            d = by_id.get(q.id)
+            if d is None:
+                continue  # retried next run
+            q.distilled = True
+            if d.action == "confirm":
+                ids = [i for i in q.entry_ids if i in store.entries
+                       and store.entries[i].status == EntryStatus.PROPOSED]
+                for i in ids:
+                    e = store.entries[i]
+                    e.status = EntryStatus.APPROVED
+                    e.verified_by = list(dict.fromkeys([*e.verified_by, f"{q.answered_by} via {q.id}"]))
+                    e.touch(ctx.run_id)
+                    ctx.report.updated.append(i)
+                if ids:
+                    done.append(f"{q.id} confirmed {', '.join(ids)}")
+            elif d.action == "add" and d.statement.strip():
+                if any(e.statement.strip().lower() == d.statement.strip().lower() for e in store.entries.values()):
+                    continue
+                eid = store.next_entry_id(q.domain, d.type)
+                store.entries[eid] = KnowledgeEntry(
+                    id=eid, type=d.type, domain=q.domain, title=(d.title or q.question)[:120].strip(),
+                    statement=d.statement.strip(), keys=ctx.extract_keys(d.statement, q.answer or "")[:25],
+                    confidence=0.95, status=EntryStatus.APPROVED, verified_by=[q.answered_by or "reviewer"],
+                    evidence=[Evidence(source_id=f"review:{q.id}", source_system="reviewer",
+                                       location=q.answered_by or "PR comment", title=f"Answer to {q.id}",
+                                       quote=(q.answer or "")[:300], retrieved_at=utcnow())],
+                    first_run=ctx.run_id, last_run=ctx.run_id,
+                )
+                q.knowledge_ids = [*q.knowledge_ids, eid]
+                ctx.report.added.append(eid)
+                done.append(f"{q.id} added {eid}")
+    return done
+
+
 def approve_merged(ctx: RunContext, merged: list[dict]) -> None:
     done = set(ctx.store.state.get("merged_processed", []))
     branch_entries = ctx.store.state.get("branch_entries", {})
@@ -273,6 +339,8 @@ async def run(ctx: RunContext, state: dict) -> dict:
                         ctx.report.rulings_applied.append(msg)
             seen.add(c["id"])
     ctx.store.state["seen_comments"] = sorted(seen)
+    if not ctx.settings.dry_run_learning:
+        ctx.report.rulings_applied += await distill_answers(ctx)
     ctx.log.info("learner: %d approvals on merge, %d reviewer actions",
                  len(ctx.report.approved_on_merge), len(ctx.report.rulings_applied))
     touched = {ctx.store.entries[i].domain for i in ctx.report.approved_on_merge if i in ctx.store.entries}

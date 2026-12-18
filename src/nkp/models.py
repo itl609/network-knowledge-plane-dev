@@ -138,6 +138,8 @@ class OpenQuestion(BaseModel):
     answered_by: str | None = None
     raised_run: str | None = None
     answered_run: str | None = None
+    distilled: bool = False  # the answer has been turned into wiki entries/approvals
+    knowledge_ids: list[str] = Field(default_factory=list)  # entries created from the answer
     created_at: datetime = Field(default_factory=utcnow)
 
 

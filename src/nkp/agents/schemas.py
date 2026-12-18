@@ -90,6 +90,20 @@ class ReviewInterpretation(_Closed):
     actions: list[ReviewAction]
 
 
+class DistilledAnswer(_Closed):
+    question_id: str
+    action: Literal["add", "confirm", "none"] = Field(
+        description="add: the answer holds knowledge the wiki lacks; confirm: it only confirms the "
+                    "question's entries; none: nothing for the wiki (e.g. a duplicate verdict)")
+    type: Literal["fact", "relationship", "rule", "practice", "decision", "definition", "lesson", "issue"] = "fact"
+    title: str = Field(default="", description="Short noun phrase, max 12 words (for add)")
+    statement: str = Field(default="", description="One to three standalone sentences (for add)")
+
+
+class DistillResult(_Closed):
+    items: list[DistilledAnswer]
+
+
 # ---------------------------------------------------------------- Scribe / Publisher
 class DomainSummary(_Closed):
     summary: str = Field(description="Three to six sentences describing the domain from the entries")

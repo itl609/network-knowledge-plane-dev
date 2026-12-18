@@ -158,6 +158,30 @@ def render_domain(domain: str, store: KnowledgeStore) -> str:
     else:
         out += ["_None._", ""]
 
+    answered = sorted((q for q in store.questions.values() if q.domain == domain and q.status == "answered"),
+                      key=lambda q: q.id)
+    if answered:
+        out += ["## Answered questions", ""]
+        for q in answered:
+            made = f" → {', '.join(_link(i, store) for i in q.knowledge_ids)}" if q.knowledge_ids else ""
+            out += [f"- **{q.id}**: {q.question}",
+                    f"    - **Answer** ({q.answered_by or 'reviewer'}): {q.answer or '_no text recorded_'}{made}"]
+        out.append("")
+
+    rejected = sorted((e for e in entries if e.status == EntryStatus.REJECTED), key=lambda e: e.id)
+    if rejected:
+        out += ["## Rejected by reviewers", "", "Kept so the agents do not propose them again.", ""]
+        out += [f"- ~~{e.id} · {e.title}~~" + (f" ({'; '.join(e.verified_by)})" if e.verified_by else "")
+                for e in rejected]
+        out.append("")
+
+    rulings = sorted((r for r in store.rulings.values() if r.scope == domain and not r.question_id),
+                     key=lambda r: r.id)
+    if rulings:
+        out += ["## Reviewer rulings", "", "Rules the agents follow in every run.", ""]
+        out += [f"- **{r.id}**: {r.text} _({r.source})_" for r in rulings]
+        out.append("")
+
     if superseded:
         out += ["## Superseded", ""]
         for e in superseded:

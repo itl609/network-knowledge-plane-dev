@@ -82,3 +82,30 @@ def test_seen_comments_are_replayed_for_missed_actions(mini_env, fake_llm):
     # a second run changes nothing more
     r4 = asyncio.run(run_once(mini_env, llm=fake_llm, github=FakeGitHub("main", [comment]), run_id="run-4"))
     assert not r4.rulings_applied
+
+
+def test_answers_become_wiki_knowledge(mini_env, fake_llm):
+    q = _setup(mini_env, fake_llm)
+    store = KnowledgeStore.load(mini_env.wiki_path)
+    target = next(e for e in store.entries.values() if e.status.value == "proposed")
+    other = next(x for x in store.open_questions() if x.id != q.id)
+    other.entry_ids = [target.id]
+    store.save()
+    comment = {"id": "ic-20", "author": "ismail", "at": "2026-12-18T16:00:00Z",
+               "body": f"{q.id}: Greylisted exchanges need Planning Forum review before any upgrade is ordered.\n"
+                       f"{other.id}: Confirmed, this is correct.\n"
+                       "ruling: Metro GEA upgrades trigger at 80%."}
+    r = asyncio.run(run_once(mini_env, llm=fake_llm, github=FakeGitHub("main", [comment]), run_id="run-3"))
+    store = KnowledgeStore.load(mini_env.wiki_path)
+    new_ids = store.questions[q.id].knowledge_ids
+    assert new_ids and store.entries[new_ids[0]].status.value == "approved"
+    assert store.entries[new_ids[0]].evidence[0].source_system == "reviewer"
+    assert store.entries[target.id].status.value == "approved"
+    assert store.questions[other.id].distilled
+    page = (mini_env.wiki_path / "domains" / "METRO.md").read_text()
+    assert "## Answered questions" in page and f"→ [[METRO#^{new_ids[0]}" in page
+    assert "## Reviewer rulings" not in page or "80%" in page
+    assert "scribe" in r.notes[-1]
+    # nothing is distilled twice
+    r4 = asyncio.run(run_once(mini_env, llm=fake_llm, github=FakeGitHub("main", [comment]), run_id="run-4"))
+    assert not r4.added
